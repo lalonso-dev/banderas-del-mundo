@@ -1,0 +1,57 @@
+/* Ajustes de Leaflet para que el mapa se sienta como el resto de la app: calcomanías y botones grandes. */
+.leaflet-container {
+  font-family: inherit;
+}
+
+/* Botones de zoom: de 52 px para dedos pequeños. */
+.leaflet-container .leaflet-bar {
+  border: 3px solid #17203d;
+  border-radius: 16px;
+  box-shadow: 3px 3px 0 #17203d;
+  overflow: hidden;
+}
+.leaflet-container .leaflet-bar a {
+  width: 52px;
+  height: 52px;
+  line-height: 50px;
+  font-size: 30px;
+  font-weight: 900;
+  color: #17203d;
+  background-color: #ffffff;
+  border-bottom: 2px solid #17203d;
+}
+.leaflet-container .leaflet-bar a:last-child {
+  border-bottom: 0;
+}
+.leaflet-container .leaflet-bar a:hover {
+  background-color: #f3ead6;
+}
+.leaflet-container .leaflet-bar a:focus-visible {
+  outline-offset: -6px;
+}
+.leaflet-container .leaflet-disabled {
+  color: #6b7390;
+  cursor: not-allowed;
+}
+
+/* Banderas sobre el mapa: calcomanías chicas. */
+.flag-marker {
+  background: none;
+  border: 0;
+}
+.flag-marker img {
+  display: block;
+  width: 40px;
+  height: 30px;
+  margin: 2px;
+  object-fit: cover;
+  background: #ffffff;
+  border: 2px solid #17203d;
+  border-radius: 6px;
+  box-shadow: 2px 2px 0 #17203d;
+}
+.flag-marker.is-selected img {
+  transform: scale(1.5);
+  border-width: 3px;
+  box-shadow: 3px 3px 0 #17203d;
+}

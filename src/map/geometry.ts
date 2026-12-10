@@ -29,6 +29,45 @@ export function unwrapAntimeridian(geometry: Geometry): Geometry {
   }
 }
 
+type Polygon = Position[][]
+
+function polygonsOf(geometry: Geometry): Polygon[] {
+  if (geometry.type === 'Polygon') return [geometry.coordinates]
+  if (geometry.type === 'MultiPolygon') return geometry.coordinates
+  return []
+}
+
+const shiftPolygon = (poly: Polygon, delta: number): Polygon =>
+  poly.map((ring) => ring.map(([lng, ...rest]) => [lng + delta, ...rest]))
+
+function lngRange(poly: Polygon): [min: number, max: number] {
+  let min = Infinity
+  let max = -Infinity
+  for (const [lng] of poly[0] ?? []) {
+    if (lng < min) min = lng
+    if (lng > max) max = lng
+  }
+  return [min, max]
+}
+
+/**
+ * Piezas que hay que repetir al otro lado del mapa para que no falten en los bordes.
+ * Un mapa plano tiene borde en ±180°, pero Chukotka (Rusia) y Fiyi lo cruzan, y Samoa, Tonga o las
+ * Chatham (Nueva Zelanda) quedan del lado contrario a su vecindario. Devuelve solo las piezas
+ * que cruzan (corridas -360°) o que son del Pacífico occidental y quedaron en longitudes negativas
+ * (corridas +360°).
+ */
+export function edgeCopies(geometry: Geometry, wrapsPacific: boolean): Geometry[] {
+  const west: Polygon[] = []
+  const east: Polygon[] = []
+  for (const poly of polygonsOf(geometry)) {
+    const [min, max] = lngRange(poly)
+    if (max > 180) west.push(shiftPolygon(poly, -360))
+    else if (wrapsPacific && max < 0 && min > -180) east.push(shiftPolygon(poly, 360))
+  }
+  return [west, east].filter((p) => p.length > 0).map((coordinates) => ({ type: 'MultiPolygon', coordinates }))
+}
+
 interface Box {
   minLng: number
   maxLng: number

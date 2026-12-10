@@ -29,11 +29,27 @@ export interface MapCircle {
   label: string
 }
 
+/** Bandera sobre el mapa. Aparece solo a partir de `minZoom` (o siempre si es el país elegido). */
+export interface MapMarker {
+  id: string
+  center: LatLng
+  imageUrl: string
+  label: string
+  minZoom: number
+}
+
 export interface MapViewProps {
+  /** Varias piezas pueden compartir `id` (copias en los bordes del mapa): se eligen y se resaltan juntas. */
   features: MapFeature[]
   /** Países sin polígono en los datos: se dibujan como círculo. */
   circles?: MapCircle[]
-  /** Encuadre. Si se omite, se ajusta a todo lo dibujado. */
+  markers?: MapMarker[]
+  /** País elegido: se dibuja con `selectedStyle` sin volver a encuadrar el mapa. */
+  selectedId?: string | null
+  selectedStyle?: MapFeatureStyle
+  /** Límite de arrastre. */
+  maxBounds?: LatLngBounds
+  /** Encuadre. Cambiar el valor (aunque sea igual) vuelve a encuadrar. Si se omite, se ajusta a todo lo dibujado. */
   fitBounds?: LatLngBounds
   /** Zoom máximo al encuadrar, para que un país diminuto no llene la pantalla. */
   maxZoom?: number
