@@ -18,6 +18,9 @@ To update antislop later: `npx antislop-ai --update`, or run `npx antislop-ai` a
 
 App web (PWA) educativa para que un niño aprenda las banderas del mundo. Interfaz en español de México, táctil, poco texto. Sin backend, sin login, sin analytics, sin anuncios. Único enlace externo permitido: "Ver en Google Maps".
 
+### Retomar el trabajo
+Al iniciar una sesión o tras compactar el contexto, leer `MEMORIA.md` (estado de las fases, decisiones del usuario, pendientes y siguiente paso). Cuando el usuario pida compactar, actualizar `MEMORIA.md` y hacer commit antes.
+
 ### Stack
 Vite + React 19 + TypeScript + Tailwind CSS 4 + React Router. Mapa con Leaflet directo (no react-leaflet, por licencia Hippocratic-2.1) detrás de una capa `MapProvider`. Pruebas con Vitest. Scripts con `tsx`.
 
