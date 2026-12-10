@@ -21,6 +21,7 @@ Revisado en la Fase 1 (diciembre de 2026) contra los paquetes instalados en `nod
 | leaflet | BSD-2-Clause |
 | topojson-client | ISC |
 | tailwindcss, @tailwindcss/vite | MIT |
+| @fontsource-variable/nunito (tipografía Nunito, Vernon Adams y colaboradores) | OFL-1.1, se sirve desde el propio paquete |
 
 ## Herramientas de desarrollo (no se distribuyen)
 
@@ -30,4 +31,4 @@ vite, @vitejs/plugin-react, vitest, tsx, typescript, oxlint (MIT); `@resvg/resvg
 
 - No se usa `react-leaflet` porque su licencia (Hippocratic-2.1) no es de código abierto según la OSI. Se usa Leaflet directo.
 - Si más adelante se activan los tiles de OpenStreetMap en el mini-mapa, hay que mostrar la atribución "© OpenStreetMap contributors" y respetar su política de uso de tiles.
-- Pendientes de revisar al instalarse: fuente tipográfica redondeada (Fase 2) e iconos de la PWA (Fase 5).
+- Los iconos de la interfaz son SVG propios del proyecto. Pendiente de la Fase 5: iconos de la PWA.

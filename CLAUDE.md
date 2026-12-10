@@ -31,7 +31,7 @@ Vite + React 19 + TypeScript + Tailwind CSS 4 + React Router. Mapa con Leaflet d
 - Alcance: 195 países (miembros de la ONU según el dataset, que incluye Ciudad del Vaticano, más Palestina). Sin Taiwán, Kosovo ni territorios. Cualquier ambigüedad (territorios, reconocimiento disputado, capitales disputadas) se pregunta al responsable, no se decide solo.
 - Fuentes: `world-countries` (ODbL), `world-atlas` 50m, `flag-icons`. Detalle y licencias en `CREDITS.md`.
 - Nombres, idiomas y monedas salen de `Intl.DisplayNames('es-MX')` con overrides explícitos en `scripts/build-data.ts`. Las capitales están en `scripts/data/capitals-es.ts` (tabla manual; un test exige que cubra exactamente los 195 países).
-- Colores de bandera: se extraen los fills del SVG (`scripts/lib/colors.ts`), se renderiza con resvg para medir el área real (`scripts/lib/flags.ts`) y se nombran en español por distancia en Lab. Umbral de 1% del área. Un color en `flag.colors` siempre trae el hex exacto del SVG.
+- Colores de bandera: se extraen los fills del SVG (`scripts/lib/colors.ts`), se renderiza con resvg para medir el área real (`scripts/lib/flags.ts`) y se nombran en español por distancia en Lab. Un color entra a `flag.colors` si cubre al menos 4% de la bandera, o entre 1% y 4% si es muy vivo (el sol de Filipinas, la estrella de Marruecos); así se descartan tonos apagados de los escudos. Cada color trae el hex exacto del SVG.
 - Estrellas en bandera: lista curada en `scripts/data/flag-features.ts`.
 - `geo.hasPolygon = false` significa que el país no está en el TopoJSON de 50m y el mapa lo dibuja como círculo (hoy solo Tuvalu).
 - Seis continentes escolares (`ContinentId`): América se divide en norteamérica (incluye Centroamérica y el Caribe) y sudamérica. Un color por continente, consistente en chips, mapa y fichas.
@@ -49,9 +49,24 @@ Vite + React 19 + TypeScript + Tailwind CSS 4 + React Router. Mapa con Leaflet d
 - Todo control interactivo es `button` o `a`, con nombre accesible, foco visible y operable con teclado. Respetar `prefers-reduced-motion`.
 - Imágenes con `alt`, `width` y `height`. Estados vacío, carga y error en toda vista con datos.
 
+### Dirección visual (decisiones y razones)
+Design Read: app educativa de banderas para un niño en tableta, estilo atlas infantil con calcomanías, dial ENERGY 3 / RHYTHM 2 / MOTION 1. No hay `DESIGN.md`; la dirección sale del brief del proyecto.
+- Papel crema `#fff8ec` y tinta azul marino `#17203d` (contraste 15:1): se siente a atlas impreso y deja que las banderas sean lo más colorido de la pantalla.
+- Un color por continente (`src/lib/continents.ts`, única fuente): es el sistema de datos que pide el brief, no decoración. El texto sobre esos colores siempre es tinta (contraste 4.6 a 8.0). Neutros: papel y tinta. Acento: tinta sólida en el botón principal.
+- Calcomanía (`sticker`: borde de tinta de 3 px y sombra dura sin desenfoque): es el motivo de identidad y marca lo que se puede tocar. Sin degradados, brillos ni vidrio.
+- Nunito Variable local (`@fontsource-variable/nunito`, OFL): letras redondas y abiertas para lectores nuevos, con ñ y acentos completos.
+- Radios: tarjetas 24 px, botones 16 px, banderas 8 px, solo los chips son píldora.
+- Iconos propios en `src/components/Icons.tsx`, cada uno con función: bocina (leer en voz alta), estrella (filtro), marca de selección, chincheta (Google Maps), flecha de volver.
+- Movimiento: solo el desplazamiento al presionar o pasar el cursor, apagado con `prefers-reduced-motion`.
+- Mapas sin tiles (océano plano): funcionan sin internet y no muestran nombres que arruinen los juegos.
+- Logo: pendiente. Hoy el nombre del producto va como texto en el encabezado.
+
+### Mapa
+`src/map/types.ts` define el contrato `MapViewProps`; `MapProvider` elige la implementación (hoy `leaflet/LeafletMap.tsx`, cargada con `lazy`). `useWorldGeo` descarga el TopoJSON una vez. `geometry.ts` desenvuelve el antimeridiano (Natural Earth corta Rusia y Fiyi en ±180° y un mapa plano dibujaría una raya) y calcula el encuadre de un país ignorando territorios lejanos (Guayana Francesa, Aleutianas).
+
 ### Estado de las fases
-1. Setup, datos, colores y pruebas: hecha (pantalla temporal de revisión en `src/App.tsx`).
-2. Explorar y Ficha de país: pendiente.
+1. Setup, datos, colores y pruebas: hecha.
+2. Explorar y Ficha de país: hecha (filtros en la URL, voz, mini-mapa, vecinos, progreso mínimo en `src/state/progress.ts`).
 3. Mapa mundial: pendiente.
 4. Juegos: pendiente.
 5. Progreso y PWA offline: pendiente.
