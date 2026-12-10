@@ -1,0 +1,11710 @@
+[
+ {
+  "iso2": "AF",
+  "iso3": "AFG",
+  "ccn3": "004",
+  "nameEs": "Afganistán",
+  "nameOfficialEs": "República Islámica de Afganistán",
+  "capitalEs": "Kabul",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   33,
+   65
+  ],
+  "areaKm2": 652230,
+  "borders": [
+   "CN",
+   "IR",
+   "PK",
+   "TJ",
+   "TM",
+   "UZ"
+  ],
+  "languagesEs": [
+   "darí",
+   "pastún",
+   "turcomano"
+  ],
+  "currencyEs": [
+   {
+    "code": "AFN",
+    "name": "afgani afgano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/af.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.358
+    },
+    {
+     "name": "verde",
+     "hex": "#009900",
+     "weight": 0.358
+    },
+    {
+     "name": "rojo",
+     "hex": "#bf0000",
+     "weight": 0.278
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 65
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AL",
+  "iso3": "ALB",
+  "ccn3": "008",
+  "nameEs": "Albania",
+  "nameOfficialEs": "República de Albania",
+  "capitalEs": "Tirana",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   41,
+   20
+  ],
+  "areaKm2": 28748,
+  "borders": [
+   "GR",
+   "ME",
+   "MK"
+  ],
+  "languagesEs": [
+   "albanés"
+  ],
+  "currencyEs": [
+   {
+    "code": "ALL",
+    "name": "lek albanés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/al.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ff0000",
+     "weight": 0.894
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.106
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "DE",
+  "iso3": "DEU",
+  "ccn3": "276",
+  "nameEs": "Alemania",
+  "nameOfficialEs": "República Federal de Alemania",
+  "capitalEs": "Berlín",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   51,
+   9
+  ],
+  "areaKm2": 357114,
+  "borders": [
+   "AT",
+   "BE",
+   "CH",
+   "CZ",
+   "DK",
+   "FR",
+   "LU",
+   "NL",
+   "PL"
+  ],
+  "languagesEs": [
+   "alemán"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/de.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffce00",
+     "weight": 0.333
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#dd0000",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AD",
+  "iso3": "AND",
+  "ccn3": "020",
+  "nameEs": "Andorra",
+  "nameOfficialEs": "Principado de Andorra",
+  "capitalEs": "Andorra la Vieja",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   42.5,
+   1.5
+  ],
+  "areaKm2": 468,
+  "borders": [
+   "ES",
+   "FR"
+  ],
+  "languagesEs": [
+   "catalán"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ad.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d0103a",
+     "weight": 0.347
+    },
+    {
+     "name": "azul",
+     "hex": "#0018a8",
+     "weight": 0.33
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fedf00",
+     "weight": 0.277
+    },
+    {
+     "name": "café",
+     "hex": "#c7b37f",
+     "weight": 0.046
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 121
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AO",
+  "iso3": "AGO",
+  "ccn3": "024",
+  "nameEs": "Angola",
+  "nameOfficialEs": "República de Angola",
+  "capitalEs": "Luanda",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   -12.5,
+   18.5
+  ],
+  "areaKm2": 1246700,
+  "borders": [
+   "CD",
+   "CG",
+   "NA",
+   "ZM"
+  ],
+  "languagesEs": [
+   "portugués"
+  ],
+  "currencyEs": [
+   {
+    "code": "AOA",
+    "name": "kuanza angoleño"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ao.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#cc092f",
+     "weight": 0.487
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.478
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcb00",
+     "weight": 0.035
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 8
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AG",
+  "iso3": "ATG",
+  "ccn3": "028",
+  "nameEs": "Antigua y Barbuda",
+  "nameOfficialEs": "Antigua y Barbuda",
+  "capitalEs": "Saint John",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   17.05,
+   -61.8
+  ],
+  "areaKm2": 442,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XCD",
+    "name": "dólar del Caribe Oriental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ag.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.516
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.235
+    },
+    {
+     "name": "celeste",
+     "hex": "#0072c6",
+     "weight": 0.106
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.072
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.071
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SA",
+  "iso3": "SAU",
+  "ccn3": "682",
+  "nameEs": "Arabia Saudita",
+  "nameOfficialEs": "Reino de Arabia Saudita",
+  "capitalEs": "Riad",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   25,
+   45
+  ],
+  "areaKm2": 2149690,
+  "borders": [
+   "AE",
+   "IQ",
+   "JO",
+   "KW",
+   "OM",
+   "QA",
+   "YE"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "SAR",
+    "name": "rial saudí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sa.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#165d31",
+     "weight": 0.948
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.052
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 16
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "DZ",
+  "iso3": "DZA",
+  "ccn3": "012",
+  "nameEs": "Argelia",
+  "nameOfficialEs": "República Argelina Democrática y Popular",
+  "capitalEs": "Argel",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   28,
+   3
+  ],
+  "areaKm2": 2381741,
+  "borders": [
+   "LY",
+   "MA",
+   "ML",
+   "MR",
+   "NE",
+   "TN"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "DZD",
+    "name": "dinar argelino"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/dz.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.481
+    },
+    {
+     "name": "verde",
+     "hex": "#006233",
+     "weight": 0.461
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.058
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AR",
+  "iso3": "ARG",
+  "ccn3": "032",
+  "nameEs": "Argentina",
+  "nameOfficialEs": "República Argentina",
+  "capitalEs": "Buenos Aires",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -34,
+   -64
+  ],
+  "areaKm2": 2780400,
+  "borders": [
+   "BO",
+   "BR",
+   "CL",
+   "PY",
+   "UY"
+  ],
+  "languagesEs": [
+   "guaraní",
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "ARS",
+    "name": "peso argentino"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ar.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#74acdf",
+     "weight": 0.69
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.304
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 14
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AM",
+  "iso3": "ARM",
+  "ccn3": "051",
+  "nameEs": "Armenia",
+  "nameOfficialEs": "República de Armenia",
+  "capitalEs": "Ereván",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   40,
+   45
+  ],
+  "areaKm2": 29743,
+  "borders": [
+   "AZ",
+   "GE",
+   "IR",
+   "TR"
+  ],
+  "languagesEs": [
+   "armenio"
+  ],
+  "currencyEs": [
+   {
+    "code": "AMD",
+    "name": "dram armenio"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/am.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0033a0",
+     "weight": 0.333
+    },
+    {
+     "name": "naranja",
+     "hex": "#f2a800",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#d90012",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AU",
+  "iso3": "AUS",
+  "ccn3": "036",
+  "nameEs": "Australia",
+  "nameOfficialEs": "Mancomunidad de Australia",
+  "capitalEs": "Canberra",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -27,
+   133
+  ],
+  "areaKm2": 7692024,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "AUD",
+    "name": "dólar australiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/au.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#012169",
+     "weight": 0.792
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.117
+    },
+    {
+     "name": "rojo",
+     "hex": "#e4002b",
+     "weight": 0.092
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AT",
+  "iso3": "AUT",
+  "ccn3": "040",
+  "nameEs": "Austria",
+  "nameOfficialEs": "República de Austria",
+  "capitalEs": "Viena",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   47.33333333,
+   13.33333333
+  ],
+  "areaKm2": 83871,
+  "borders": [
+   "CH",
+   "CZ",
+   "DE",
+   "HU",
+   "IT",
+   "LI",
+   "SI",
+   "SK"
+  ],
+  "languagesEs": [
+   "alemán austro-bávaro"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/at.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.667
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AZ",
+  "iso3": "AZE",
+  "ccn3": "031",
+  "nameEs": "Azerbaiyán",
+  "nameOfficialEs": "República de Azerbaiyán",
+  "capitalEs": "Bakú",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   40.5,
+   47.5
+  ],
+  "areaKm2": 86600,
+  "borders": [
+   "AM",
+   "GE",
+   "IR",
+   "RU",
+   "TR"
+  ],
+  "languagesEs": [
+   "azerbaiyano",
+   "ruso"
+  ],
+  "currencyEs": [
+   {
+    "code": "AZN",
+    "name": "manat azerbaiyano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/az.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#00b9e4",
+     "weight": 0.338
+    },
+    {
+     "name": "verde",
+     "hex": "#3f9c35",
+     "weight": 0.338
+    },
+    {
+     "name": "rojo",
+     "hex": "#ed2939",
+     "weight": 0.305
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BS",
+  "iso3": "BHS",
+  "ccn3": "044",
+  "nameEs": "Bahamas",
+  "nameOfficialEs": "Commonwealth de las Bahamas",
+  "capitalEs": "Nasáu",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   24.25,
+   -76
+  ],
+  "areaKm2": 13943,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "BSD",
+    "name": "dólar bahameño"
+   },
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bs.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#00778b",
+     "weight": 0.538
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.306
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffc72c",
+     "weight": 0.156
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BD",
+  "iso3": "BGD",
+  "ccn3": "050",
+  "nameEs": "Bangladés",
+  "nameOfficialEs": "República Popular de Bangladesh",
+  "capitalEs": "Daca",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   24,
+   90
+  ],
+  "areaKm2": 147570,
+  "borders": [
+   "IN",
+   "MM"
+  ],
+  "languagesEs": [
+   "bengalí"
+  ],
+  "currencyEs": [
+   {
+    "code": "BDT",
+    "name": "taka bangladesí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bd.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#006a4e",
+     "weight": 0.743
+    },
+    {
+     "name": "rojo",
+     "hex": "#f42a41",
+     "weight": 0.257
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BB",
+  "iso3": "BRB",
+  "ccn3": "052",
+  "nameEs": "Barbados",
+  "nameOfficialEs": "Barbados",
+  "capitalEs": "Bridgetown",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   13.16666666,
+   -59.53333333
+  ],
+  "areaKm2": 430,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "BBD",
+    "name": "dólar barbadense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bb.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#00267f",
+     "weight": 0.679
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffc726",
+     "weight": 0.297
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.024
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BH",
+  "iso3": "BHR",
+  "ccn3": "048",
+  "nameEs": "Baréin",
+  "nameOfficialEs": "Reino de Bahrein",
+  "capitalEs": "Manama",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   26,
+   50.55
+  ],
+  "areaKm2": 765,
+  "borders": [],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "BHD",
+    "name": "dinar bareiní"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bh.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.767
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.233
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BE",
+  "iso3": "BEL",
+  "ccn3": "056",
+  "nameEs": "Bélgica",
+  "nameOfficialEs": "Reino de Bélgica",
+  "capitalEs": "Bruselas",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   50.83333333,
+   4
+  ],
+  "areaKm2": 30528,
+  "borders": [
+   "DE",
+   "FR",
+   "LU",
+   "NL"
+  ],
+  "languagesEs": [
+   "alemán",
+   "francés",
+   "neerlandés"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/be.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffd90c",
+     "weight": 0.333
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#f31830",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BZ",
+  "iso3": "BLZ",
+  "ccn3": "084",
+  "nameEs": "Belice",
+  "nameOfficialEs": "Belice",
+  "capitalEs": "Belmopán",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   17.25,
+   -88.75
+  ],
+  "areaKm2": 22966,
+  "borders": [
+   "GT",
+   "MX"
+  ],
+  "languagesEs": [
+   "criollo beliceño",
+   "inglés",
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "BZD",
+    "name": "dólar beliceño"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bz.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#171696",
+     "weight": 0.646
+    },
+    {
+     "name": "rojo",
+     "hex": "#d90f19",
+     "weight": 0.22
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.091
+    },
+    {
+     "name": "verde",
+     "hex": "#358b03",
+     "weight": 0.02
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 80
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BJ",
+  "iso3": "BEN",
+  "ccn3": "204",
+  "nameEs": "Benín",
+  "nameOfficialEs": "República de Benin",
+  "capitalEs": "Porto Novo",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   9.5,
+   2.25
+  ],
+  "areaKm2": 112622,
+  "borders": [
+   "BF",
+   "NE",
+   "NG",
+   "TG"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bj.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#008751",
+     "weight": 0.4
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.3
+    },
+    {
+     "name": "rojo",
+     "hex": "#e8112d",
+     "weight": 0.3
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BY",
+  "iso3": "BLR",
+  "ccn3": "112",
+  "nameEs": "Bielorrusia",
+  "nameOfficialEs": "República de Belarús",
+  "capitalEs": "Minsk",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   53,
+   28
+  ],
+  "areaKm2": 207600,
+  "borders": [
+   "LT",
+   "LV",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "languagesEs": [
+   "bielorruso",
+   "ruso"
+  ],
+  "currencyEs": [
+   {
+    "code": "BYN",
+    "name": "rublo bielorruso"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/by.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1720",
+     "weight": 0.662
+    },
+    {
+     "name": "verde",
+     "hex": "#007c30",
+     "weight": 0.296
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.042
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BO",
+  "iso3": "BOL",
+  "ccn3": "068",
+  "nameEs": "Bolivia",
+  "nameOfficialEs": "Estado Plurinacional de Bolivia",
+  "capitalEs": "Sucre",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -17,
+   -65
+  ],
+  "areaKm2": 1098581,
+  "borders": [
+   "AR",
+   "BR",
+   "CL",
+   "PE",
+   "PY"
+  ],
+  "languagesEs": [
+   "aimara",
+   "guaraní",
+   "quechua",
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "BOB",
+    "name": "boliviano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bo.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d52b1e",
+     "weight": 0.349
+    },
+    {
+     "name": "verde",
+     "hex": "#007934",
+     "weight": 0.345
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffe000",
+     "weight": 0.297
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 546
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BA",
+  "iso3": "BIH",
+  "ccn3": "070",
+  "nameEs": "Bosnia y Herzegovina",
+  "nameOfficialEs": "Bosnia y Herzegovina",
+  "capitalEs": "Sarajevo",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   44,
+   18
+  ],
+  "areaKm2": 51209,
+  "borders": [
+   "HR",
+   "ME",
+   "RS"
+  ],
+  "languagesEs": [
+   "bosnio",
+   "croata",
+   "serbio"
+  ],
+  "currencyEs": [
+   {
+    "code": "BAM",
+    "name": "marco convertible de Bosnia y Herzegovina"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ba.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#000099",
+     "weight": 0.578
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcc00",
+     "weight": 0.382
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.04
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BW",
+  "iso3": "BWA",
+  "ccn3": "072",
+  "nameEs": "Botsuana",
+  "nameOfficialEs": "República de Botswana",
+  "capitalEs": "Gaborone",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -22,
+   24
+  ],
+  "areaKm2": 582000,
+  "borders": [
+   "NA",
+   "ZA",
+   "ZM",
+   "ZW"
+  ],
+  "languagesEs": [
+   "inglés",
+   "setsuana"
+  ],
+  "currencyEs": [
+   {
+    "code": "BWP",
+    "name": "pula botsuano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bw.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#6da9d2",
+     "weight": 0.667
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.222
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.111
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BR",
+  "iso3": "BRA",
+  "ccn3": "076",
+  "nameEs": "Brasil",
+  "nameOfficialEs": "República Federativa del Brasil",
+  "capitalEs": "Brasilia",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -10,
+   -55
+  ],
+  "areaKm2": 8515767,
+  "borders": [
+   "AR",
+   "BO",
+   "CO",
+   "GY",
+   "PE",
+   "PY",
+   "SR",
+   "UY",
+   "VE"
+  ],
+  "languagesEs": [
+   "portugués"
+  ],
+  "currencyEs": [
+   {
+    "code": "BRL",
+    "name": "real brasileño"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/br.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#229e45",
+     "weight": 0.641
+    },
+    {
+     "name": "amarillo",
+     "hex": "#f8e509",
+     "weight": 0.218
+    },
+    {
+     "name": "azul",
+     "hex": "#2b49a3",
+     "weight": 0.137
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 25
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BN",
+  "iso3": "BRN",
+  "ccn3": "096",
+  "nameEs": "Brunéi",
+  "nameOfficialEs": "Nación de Brunei, Morada de la Paz",
+  "capitalEs": "Bandar Seri Begawan",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   4.5,
+   114.66666666
+  ],
+  "areaKm2": 5765,
+  "borders": [
+   "MY"
+  ],
+  "languagesEs": [
+   "malayo"
+  ],
+  "currencyEs": [
+   {
+    "code": "BND",
+    "name": "dólar bruneano"
+   },
+   {
+    "code": "SGD",
+    "name": "dólar singapurense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bn.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#f7e017",
+     "weight": 0.575
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.208
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.16
+    },
+    {
+     "name": "rojo",
+     "hex": "#cf1126",
+     "weight": 0.057
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 27
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BG",
+  "iso3": "BGR",
+  "ccn3": "100",
+  "nameEs": "Bulgaria",
+  "nameOfficialEs": "República de Bulgaria",
+  "capitalEs": "Sofía",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   43,
+   25
+  ],
+  "areaKm2": 110879,
+  "borders": [
+   "GR",
+   "MK",
+   "RO",
+   "RS",
+   "TR"
+  ],
+  "languagesEs": [
+   "búlgaro"
+  ],
+  "currencyEs": [
+   {
+    "code": "BGN",
+    "name": "leva búlgara"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bg.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#d62612",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#00966e",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BF",
+  "iso3": "BFA",
+  "ccn3": "854",
+  "nameEs": "Burkina Faso",
+  "nameOfficialEs": "Burkina Faso",
+  "capitalEs": "Uagadugú",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   13,
+   -2
+  ],
+  "areaKm2": 272967,
+  "borders": [
+   "BJ",
+   "CI",
+   "GH",
+   "ML",
+   "NE",
+   "TG"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bf.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#009e49",
+     "weight": 0.492
+    },
+    {
+     "name": "rojo",
+     "hex": "#ef2b2d",
+     "weight": 0.49
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.018
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BI",
+  "iso3": "BDI",
+  "ccn3": "108",
+  "nameEs": "Burundi",
+  "nameOfficialEs": "República de Burundi",
+  "capitalEs": "Gitega",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -3.5,
+   30
+  ],
+  "areaKm2": 27834,
+  "borders": [
+   "CD",
+   "RW",
+   "TZ"
+  ],
+  "languagesEs": [
+   "francés",
+   "kirundi"
+  ],
+  "currencyEs": [
+   {
+    "code": "BIF",
+    "name": "franco burundés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bi.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.409
+    },
+    {
+     "name": "rojo",
+     "hex": "#cf0921",
+     "weight": 0.367
+    },
+    {
+     "name": "verde",
+     "hex": "#18b637",
+     "weight": 0.223
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "BT",
+  "iso3": "BTN",
+  "ccn3": "064",
+  "nameEs": "Bután",
+  "nameOfficialEs": "Reino de Bután",
+  "capitalEs": "Timbu",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   27.5,
+   90.5
+  ],
+  "areaKm2": 38394,
+  "borders": [
+   "CN",
+   "IN"
+  ],
+  "languagesEs": [
+   "dzongkha"
+  ],
+  "currencyEs": [
+   {
+    "code": "BTN",
+    "name": "ngultrum butanés"
+   },
+   {
+    "code": "INR",
+    "name": "rupia india"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/bt.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffd520",
+     "weight": 0.458
+    },
+    {
+     "name": "naranja",
+     "hex": "#ff4e12",
+     "weight": 0.415
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.128
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 75
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CV",
+  "iso3": "CPV",
+  "ccn3": "132",
+  "nameEs": "Cabo Verde",
+  "nameOfficialEs": "República de Cabo Verde",
+  "capitalEs": "Praia",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   16,
+   -24
+  ],
+  "areaKm2": 4033,
+  "borders": [],
+  "languagesEs": [
+   "portugués"
+  ],
+  "currencyEs": [
+   {
+    "code": "CVE",
+    "name": "escudo de Cabo Verde"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cv.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#081873",
+     "weight": 0.771
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.135
+    },
+    {
+     "name": "rojo",
+     "hex": "#de3929",
+     "weight": 0.075
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffce08",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KH",
+  "iso3": "KHM",
+  "ccn3": "116",
+  "nameEs": "Camboya",
+  "nameOfficialEs": "Reino de Camboya",
+  "capitalEs": "Nom Pen",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   13,
+   105
+  ],
+  "areaKm2": 181035,
+  "borders": [
+   "LA",
+   "TH",
+   "VN"
+  ],
+  "languagesEs": [
+   "jemer"
+  ],
+  "currencyEs": [
+   {
+    "code": "KHR",
+    "name": "riel camboyano"
+   },
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kh.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#032ea1",
+     "weight": 0.56
+    },
+    {
+     "name": "rojo",
+     "hex": "#e00025",
+     "weight": 0.413
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.027
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 49
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CM",
+  "iso3": "CMR",
+  "ccn3": "120",
+  "nameEs": "Camerún",
+  "nameOfficialEs": "República de Camerún",
+  "capitalEs": "Yaundé",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   6,
+   12
+  ],
+  "areaKm2": 475442,
+  "borders": [
+   "CF",
+   "CG",
+   "GA",
+   "GQ",
+   "NG",
+   "TD"
+  ],
+  "languagesEs": [
+   "inglés",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XAF",
+    "name": "franco CFA de África Central"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cm.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.344
+    },
+    {
+     "name": "verde",
+     "hex": "#007a5e",
+     "weight": 0.335
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.321
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CA",
+  "iso3": "CAN",
+  "ccn3": "124",
+  "nameEs": "Canadá",
+  "nameOfficialEs": "Canadá",
+  "capitalEs": "Ottawa",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   60,
+   -95
+  ],
+  "areaKm2": 9984670,
+  "borders": [
+   "US"
+  ],
+  "languagesEs": [
+   "inglés",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "CAD",
+    "name": "dólar canadiense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ca.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d52b1e",
+     "weight": 0.57
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.43
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "QA",
+  "iso3": "QAT",
+  "ccn3": "634",
+  "nameEs": "Catar",
+  "nameOfficialEs": "Estado de Qatar",
+  "capitalEs": "Doha",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   25.5,
+   51.25
+  ],
+  "areaKm2": 11586,
+  "borders": [
+   "SA"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "QAR",
+    "name": "rial catarí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/qa.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#8d1b3d",
+     "weight": 0.681
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.319
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TD",
+  "iso3": "TCD",
+  "ccn3": "148",
+  "nameEs": "Chad",
+  "nameOfficialEs": "República de Chad",
+  "capitalEs": "Yamena",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   15,
+   19
+  ],
+  "areaKm2": 1284000,
+  "borders": [
+   "CF",
+   "CM",
+   "LY",
+   "NE",
+   "NG",
+   "SD"
+  ],
+  "languagesEs": [
+   "árabe",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XAF",
+    "name": "franco CFA de África Central"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/td.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fecb00",
+     "weight": 0.333
+    },
+    {
+     "name": "azul",
+     "hex": "#002664",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#c60c30",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CZ",
+  "iso3": "CZE",
+  "ccn3": "203",
+  "nameEs": "Chequia",
+  "nameOfficialEs": "República Checa",
+  "capitalEs": "Praga",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   49.75,
+   15.5
+  ],
+  "areaKm2": 78865,
+  "borders": [
+   "AT",
+   "DE",
+   "PL",
+   "SK"
+  ],
+  "languagesEs": [
+   "checo",
+   "eslovaco"
+  ],
+  "currencyEs": [
+   {
+    "code": "CZK",
+    "name": "corona checa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cz.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.361
+    },
+    {
+     "name": "rojo",
+     "hex": "#d7141a",
+     "weight": 0.361
+    },
+    {
+     "name": "azul",
+     "hex": "#11457e",
+     "weight": 0.279
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CL",
+  "iso3": "CHL",
+  "ccn3": "152",
+  "nameEs": "Chile",
+  "nameOfficialEs": "República de Chile",
+  "capitalEs": "Santiago",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -30,
+   -71
+  ],
+  "areaKm2": 756102,
+  "borders": [
+   "AR",
+   "BO",
+   "PE"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "CLP",
+    "name": "peso chileno"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cl.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d52b1e",
+     "weight": 0.504
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.328
+    },
+    {
+     "name": "azul",
+     "hex": "#0039a6",
+     "weight": 0.169
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CN",
+  "iso3": "CHN",
+  "ccn3": "156",
+  "nameEs": "China",
+  "nameOfficialEs": "República Popular de China",
+  "capitalEs": "Pekín",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   35,
+   105
+  ],
+  "areaKm2": 9706961,
+  "borders": [
+   "AF",
+   "BT",
+   "IN",
+   "KG",
+   "KP",
+   "KZ",
+   "LA",
+   "MM",
+   "MN",
+   "NP",
+   "PK",
+   "RU",
+   "TJ",
+   "VN"
+  ],
+  "languagesEs": [
+   "chino"
+  ],
+  "currencyEs": [
+   {
+    "code": "CNY",
+    "name": "yuan renminbi"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cn.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ee1c25",
+     "weight": 0.98
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffff00",
+     "weight": 0.02
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 1
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CY",
+  "iso3": "CYP",
+  "ccn3": "196",
+  "nameEs": "Chipre",
+  "nameOfficialEs": "República de Chipre",
+  "capitalEs": "Nicosia",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   35,
+   33
+  ],
+  "areaKm2": 9251,
+  "borders": [],
+  "languagesEs": [
+   "griego",
+   "turco"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cy.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.9
+    },
+    {
+     "name": "naranja",
+     "hex": "#d47600",
+     "weight": 0.096
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "VA",
+  "iso3": "VAT",
+  "ccn3": "336",
+  "nameEs": "Ciudad del Vaticano",
+  "nameOfficialEs": "Ciudad del Vaticano",
+  "capitalEs": "Ciudad del Vaticano",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   41.9,
+   12.45
+  ],
+  "areaKm2": 0.44,
+  "borders": [
+   "IT"
+  ],
+  "languagesEs": [
+   "italiano",
+   "latín"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/va.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffe000",
+     "weight": 0.523
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.449
+    },
+    {
+     "name": "gris",
+     "hex": "#bdbec0",
+     "weight": 0.015
+    },
+    {
+     "name": "café",
+     "hex": "#a88d37",
+     "weight": 0.013
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 204
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CO",
+  "iso3": "COL",
+  "ccn3": "170",
+  "nameEs": "Colombia",
+  "nameOfficialEs": "República de Colombia",
+  "capitalEs": "Bogotá",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   4,
+   -72
+  ],
+  "areaKm2": 1141748,
+  "borders": [
+   "BR",
+   "EC",
+   "PA",
+   "PE",
+   "VE"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "COP",
+    "name": "peso colombiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/co.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffcd00",
+     "weight": 0.5
+    },
+    {
+     "name": "azul",
+     "hex": "#003087",
+     "weight": 0.25
+    },
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.25
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KM",
+  "iso3": "COM",
+  "ccn3": "174",
+  "nameEs": "Comoras",
+  "nameOfficialEs": "Unión de las Comoras",
+  "capitalEs": "Moroni",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -12.16666666,
+   44.25
+  ],
+  "areaKm2": 1862,
+  "borders": [],
+  "languagesEs": [
+   "árabe",
+   "francés",
+   "comorense"
+  ],
+  "currencyEs": [
+   {
+    "code": "KMF",
+    "name": "franco comorense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/km.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#009639",
+     "weight": 0.238
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffd100",
+     "weight": 0.219
+    },
+    {
+     "name": "azul",
+     "hex": "#003da5",
+     "weight": 0.219
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.177
+    },
+    {
+     "name": "rojo",
+     "hex": "#ef3340",
+     "weight": 0.147
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KP",
+  "iso3": "PRK",
+  "ccn3": "408",
+  "nameEs": "Corea del Norte",
+  "nameOfficialEs": "República Popular Democrática de Corea",
+  "capitalEs": "Pionyang",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   40,
+   127
+  ],
+  "areaKm2": 120538,
+  "borders": [
+   "CN",
+   "KR",
+   "RU"
+  ],
+  "languagesEs": [
+   "coreano"
+  ],
+  "currencyEs": [
+   {
+    "code": "KPW",
+    "name": "won norcoreano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kp.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ec1d25",
+     "weight": 0.535
+    },
+    {
+     "name": "azul",
+     "hex": "#034da2",
+     "weight": 0.34
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.125
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KR",
+  "iso3": "KOR",
+  "ccn3": "410",
+  "nameEs": "Corea del Sur",
+  "nameOfficialEs": "República de Corea",
+  "capitalEs": "Seúl",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   37,
+   127.5
+  ],
+  "areaKm2": 100210,
+  "borders": [
+   "KP"
+  ],
+  "languagesEs": [
+   "coreano"
+  ],
+  "currencyEs": [
+   {
+    "code": "KRW",
+    "name": "won surcoreano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kr.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.785
+    },
+    {
+     "name": "azul",
+     "hex": "#0047a0",
+     "weight": 0.073
+    },
+    {
+     "name": "rojo",
+     "hex": "#cd2e3a",
+     "weight": 0.073
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.069
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CI",
+  "iso3": "CIV",
+  "ccn3": "384",
+  "nameEs": "Costa de Marfil",
+  "nameOfficialEs": "República de Côte d'Ivoire",
+  "capitalEs": "Yamusukro",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8,
+   -5
+  ],
+  "areaKm2": 322463,
+  "borders": [
+   "BF",
+   "GH",
+   "GN",
+   "LR",
+   "ML"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ci.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "naranja",
+     "hex": "#ff8200",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#009a44",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CR",
+  "iso3": "CRI",
+  "ccn3": "188",
+  "nameEs": "Costa Rica",
+  "nameOfficialEs": "República de Costa Rica",
+  "capitalEs": "San José",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   10,
+   -84
+  ],
+  "areaKm2": 51100,
+  "borders": [
+   "NI",
+   "PA"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "CRC",
+    "name": "colón costarricense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cr.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#001489",
+     "weight": 0.338
+    },
+    {
+     "name": "rojo",
+     "hex": "#da291c",
+     "weight": 0.338
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.324
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "HR",
+  "iso3": "HRV",
+  "ccn3": "191",
+  "nameEs": "Croacia",
+  "nameOfficialEs": "República de Croacia",
+  "capitalEs": "Zagreb",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   45.16666666,
+   15.5
+  ],
+  "areaKm2": 56594,
+  "borders": [
+   "BA",
+   "HU",
+   "ME",
+   "RS",
+   "SI"
+  ],
+  "languagesEs": [
+   "croata"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/hr.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ff0000",
+     "weight": 0.348
+    },
+    {
+     "name": "azul",
+     "hex": "#171796",
+     "weight": 0.343
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.295
+    },
+    {
+     "name": "celeste",
+     "hex": "#0093dd",
+     "weight": 0.013
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 42
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CU",
+  "iso3": "CUB",
+  "ccn3": "192",
+  "nameEs": "Cuba",
+  "nameOfficialEs": "República de Cuba",
+  "capitalEs": "La Habana",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   21.5,
+   -80
+  ],
+  "areaKm2": 109884,
+  "borders": [],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "CUC",
+    "name": "peso cubano convertible"
+   },
+   {
+    "code": "CUP",
+    "name": "peso cubano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cu.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#002a8f",
+     "weight": 0.438
+    },
+    {
+     "name": "rojo",
+     "hex": "#cb1515",
+     "weight": 0.305
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.257
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "DK",
+  "iso3": "DNK",
+  "ccn3": "208",
+  "nameEs": "Dinamarca",
+  "nameOfficialEs": "Reino de Dinamarca",
+  "capitalEs": "Copenhague",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   56,
+   10
+  ],
+  "areaKm2": 43094,
+  "borders": [
+   "DE"
+  ],
+  "languagesEs": [
+   "danés"
+  ],
+  "currencyEs": [
+   {
+    "code": "DKK",
+    "name": "corona danesa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/dk.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.761
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.239
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "DM",
+  "iso3": "DMA",
+  "ccn3": "212",
+  "nameEs": "Dominica",
+  "nameOfficialEs": "Mancomunidad de Dominica",
+  "capitalEs": "Roseau",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   15.41666666,
+   -61.33333333
+  ],
+  "areaKm2": 751,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XCD",
+    "name": "dólar del Caribe Oriental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/dm.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#046a38",
+     "weight": 0.584
+    },
+    {
+     "name": "rojo",
+     "hex": "#d50032",
+     "weight": 0.127
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.097
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.096
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffd600",
+     "weight": 0.088
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 105
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "EC",
+  "iso3": "ECU",
+  "ccn3": "218",
+  "nameEs": "Ecuador",
+  "nameOfficialEs": "República del Ecuador",
+  "capitalEs": "Quito",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -2,
+   -77.5
+  ],
+  "areaKm2": 276841,
+  "borders": [
+   "CO",
+   "PE"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ec.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffe800",
+     "weight": 0.443
+    },
+    {
+     "name": "rojo",
+     "hex": "#da0010",
+     "weight": 0.278
+    },
+    {
+     "name": "azul",
+     "hex": "#00148e",
+     "weight": 0.19
+    },
+    {
+     "name": "café",
+     "hex": "#984000",
+     "weight": 0.034
+    },
+    {
+     "name": "celeste",
+     "hex": "#a7cfff",
+     "weight": 0.023
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.01
+    },
+    {
+     "name": "verde",
+     "hex": "#afff7b",
+     "weight": 0.01
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 112
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "EG",
+  "iso3": "EGY",
+  "ccn3": "818",
+  "nameEs": "Egipto",
+  "nameOfficialEs": "República Árabe de Egipto",
+  "capitalEs": "El Cairo",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   27,
+   30
+  ],
+  "areaKm2": 1002450,
+  "borders": [
+   "IL",
+   "LY",
+   "PS",
+   "SD"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "EGP",
+    "name": "libra egipcia"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/eg.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.343
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.343
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.303
+    },
+    {
+     "name": "amarillo",
+     "hex": "#c09300",
+     "weight": 0.011
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 23
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SV",
+  "iso3": "SLV",
+  "ccn3": "222",
+  "nameEs": "El Salvador",
+  "nameOfficialEs": "República de El Salvador",
+  "capitalEs": "San Salvador",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   13.83333333,
+   -88.91666666
+  ],
+  "areaKm2": 21041,
+  "borders": [
+   "GT",
+   "HN"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sv.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0f47af",
+     "weight": 0.687
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.305
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 533
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "AE",
+  "iso3": "ARE",
+  "ccn3": "784",
+  "nameEs": "Emiratos Árabes Unidos",
+  "nameOfficialEs": "Emiratos Árabes Unidos",
+  "capitalEs": "Abu Dabi",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   24,
+   54
+  ],
+  "areaKm2": 83600,
+  "borders": [
+   "OM",
+   "SA"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "AED",
+    "name": "dírham de los Emiratos Árabes Unidos"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ae.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.344
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.219
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.219
+    },
+    {
+     "name": "verde",
+     "hex": "#00843d",
+     "weight": 0.219
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ER",
+  "iso3": "ERI",
+  "ccn3": "232",
+  "nameEs": "Eritrea",
+  "nameOfficialEs": "Estado de Eritrea",
+  "capitalEs": "Asmara",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   15,
+   39
+  ],
+  "areaKm2": 117600,
+  "borders": [
+   "DJ",
+   "ET",
+   "SD"
+  ],
+  "languagesEs": [
+   "árabe",
+   "inglés",
+   "tigriña"
+  ],
+  "currencyEs": [
+   {
+    "code": "ERN",
+    "name": "nakfa eritreo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/er.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#e4002b",
+     "weight": 0.405
+    },
+    {
+     "name": "celeste",
+     "hex": "#418fde",
+     "weight": 0.262
+    },
+    {
+     "name": "verde",
+     "hex": "#43b02a",
+     "weight": 0.262
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffc72c",
+     "weight": 0.071
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SK",
+  "iso3": "SVK",
+  "ccn3": "703",
+  "nameEs": "Eslovaquia",
+  "nameOfficialEs": "República Eslovaca",
+  "capitalEs": "Bratislava",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   48.66666666,
+   19.5
+  ],
+  "areaKm2": 49037,
+  "borders": [
+   "AT",
+   "CZ",
+   "HU",
+   "PL",
+   "UA"
+  ],
+  "languagesEs": [
+   "eslovaco"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sk.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ee1c25",
+     "weight": 0.399
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.338
+    },
+    {
+     "name": "azul",
+     "hex": "#0b4ea2",
+     "weight": 0.263
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SI",
+  "iso3": "SVN",
+  "ccn3": "705",
+  "nameEs": "Eslovenia",
+  "nameOfficialEs": "República de Eslovenia",
+  "capitalEs": "Liubliana",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   46.11666666,
+   14.81666666
+  ],
+  "areaKm2": 20273,
+  "borders": [
+   "AT",
+   "HR",
+   "HU",
+   "IT"
+  ],
+  "languagesEs": [
+   "esloveno"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/si.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0000bf",
+     "weight": 0.344
+    },
+    {
+     "name": "rojo",
+     "hex": "#d50000",
+     "weight": 0.342
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.314
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 9
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ES",
+  "iso3": "ESP",
+  "ccn3": "724",
+  "nameEs": "España",
+  "nameOfficialEs": "Reino de España",
+  "capitalEs": "Madrid",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   40,
+   -4
+  ],
+  "areaKm2": 505992,
+  "borders": [
+   "AD",
+   "FR",
+   "MA",
+   "PT"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/es.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#aa151b",
+     "weight": 0.539
+    },
+    {
+     "name": "amarillo",
+     "hex": "#f1bf00",
+     "weight": 0.455
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 280
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "US",
+  "iso3": "USA",
+  "ccn3": "840",
+  "nameEs": "Estados Unidos",
+  "nameOfficialEs": "Estados Unidos de América",
+  "capitalEs": "Washington D. C.",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   38,
+   -97
+  ],
+  "areaKm2": 9372610,
+  "borders": [
+   "CA",
+   "MX"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/us.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#bd3d44",
+     "weight": 0.342
+    },
+    {
+     "name": "azul",
+     "hex": "#192f5d",
+     "weight": 0.334
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.323
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "EE",
+  "iso3": "EST",
+  "ccn3": "233",
+  "nameEs": "Estonia",
+  "nameOfficialEs": "República de Estonia",
+  "capitalEs": "Tallin",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   59,
+   26
+  ],
+  "areaKm2": 45227,
+  "borders": [
+   "LV",
+   "RU"
+  ],
+  "languagesEs": [
+   "estonio"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ee.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "celeste",
+     "hex": "#0072ce",
+     "weight": 0.333
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SZ",
+  "iso3": "SWZ",
+  "ccn3": "748",
+  "nameEs": "Eswatini",
+  "nameOfficialEs": "Reino de eSwatini",
+  "capitalEs": "Mbabane",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -26.5,
+   31.5
+  ],
+  "areaKm2": 17364,
+  "borders": [
+   "MZ",
+   "ZA"
+  ],
+  "languagesEs": [
+   "inglés",
+   "siswati"
+  ],
+  "currencyEs": [
+   {
+    "code": "SZL",
+    "name": "lilangeni esuatiní"
+   },
+   {
+    "code": "ZAR",
+    "name": "rand sudafricano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sz.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#3e5eb9",
+     "weight": 0.391
+    },
+    {
+     "name": "rojo",
+     "hex": "#b10c0c",
+     "weight": 0.325
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffd900",
+     "weight": 0.12
+    },
+    {
+     "name": "negro",
+     "hex": "#000000",
+     "weight": 0.09
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.059
+    },
+    {
+     "name": "gris",
+     "hex": "#b3b3b3",
+     "weight": 0.015
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 16
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ET",
+  "iso3": "ETH",
+  "ccn3": "231",
+  "nameEs": "Etiopía",
+  "nameOfficialEs": "República Democrática Federal de Etiopía",
+  "capitalEs": "Adís Abeba",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   8,
+   38
+  ],
+  "areaKm2": 1104300,
+  "borders": [
+   "DJ",
+   "ER",
+   "KE",
+   "SD",
+   "SO",
+   "SS"
+  ],
+  "languagesEs": [
+   "amárico"
+  ],
+  "currencyEs": [
+   {
+    "code": "ETB",
+    "name": "bir etíope"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/et.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#078930",
+     "weight": 0.34
+    },
+    {
+     "name": "rojo",
+     "hex": "#da121a",
+     "weight": 0.339
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcdd09",
+     "weight": 0.259
+    },
+    {
+     "name": "azul",
+     "hex": "#0f47af",
+     "weight": 0.063
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PH",
+  "iso3": "PHL",
+  "ccn3": "608",
+  "nameEs": "Filipinas",
+  "nameOfficialEs": "República de las Filipinas",
+  "capitalEs": "Manila",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   13,
+   122
+  ],
+  "areaKm2": 342353,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "filipino"
+  ],
+  "currencyEs": [
+   {
+    "code": "PHP",
+    "name": "peso filipino"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ph.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.353
+    },
+    {
+     "name": "azul",
+     "hex": "#0038a8",
+     "weight": 0.352
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.257
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.037
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "FI",
+  "iso3": "FIN",
+  "ccn3": "246",
+  "nameEs": "Finlandia",
+  "nameOfficialEs": "República de Finlandia",
+  "capitalEs": "Helsinki",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   64,
+   26
+  ],
+  "areaKm2": 338424,
+  "borders": [
+   "NO",
+   "RU",
+   "SE"
+  ],
+  "languagesEs": [
+   "finés",
+   "sueco"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/fi.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.589
+    },
+    {
+     "name": "azul",
+     "hex": "#002f6c",
+     "weight": 0.411
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "FJ",
+  "iso3": "FJI",
+  "ccn3": "242",
+  "nameEs": "Fiyi",
+  "nameOfficialEs": "República de Fiji",
+  "capitalEs": "Suva",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -18,
+   175
+  ],
+  "areaKm2": 18272,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "fiyiano",
+   "hindi fiyiano"
+  ],
+  "currencyEs": [
+   {
+    "code": "FJD",
+    "name": "dólar fiyiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/fj.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#68bfe5",
+     "weight": 0.721
+    },
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.121
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.099
+    },
+    {
+     "name": "azul",
+     "hex": "#012169",
+     "weight": 0.052
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 97
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "FR",
+  "iso3": "FRA",
+  "ccn3": "250",
+  "nameEs": "Francia",
+  "nameOfficialEs": "República francés",
+  "capitalEs": "París",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   46,
+   2
+  ],
+  "areaKm2": 551695,
+  "borders": [
+   "AD",
+   "BE",
+   "CH",
+   "DE",
+   "ES",
+   "IT",
+   "LU",
+   "MC"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/fr.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#002654",
+     "weight": 0.333
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GA",
+  "iso3": "GAB",
+  "ccn3": "266",
+  "nameEs": "Gabón",
+  "nameOfficialEs": "República de Gabón",
+  "capitalEs": "Libreville",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   -1,
+   11.75
+  ],
+  "areaKm2": 267668,
+  "borders": [
+   "CG",
+   "CM",
+   "GQ"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XAF",
+    "name": "franco CFA de África Central"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ga.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.333
+    },
+    {
+     "name": "celeste",
+     "hex": "#3a75c4",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#009e60",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GM",
+  "iso3": "GMB",
+  "ccn3": "270",
+  "nameEs": "Gambia",
+  "nameOfficialEs": "República de Gambia",
+  "capitalEs": "Banjul",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   13.46666666,
+   -16.56666666
+  ],
+  "areaKm2": 10689,
+  "borders": [
+   "SN"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "GMD",
+    "name": "dalasi gambiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gm.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0c1c8c",
+     "weight": 0.286
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.286
+    },
+    {
+     "name": "verde",
+     "hex": "#3a7728",
+     "weight": 0.286
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.143
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GE",
+  "iso3": "GEO",
+  "ccn3": "268",
+  "nameEs": "Georgia",
+  "nameOfficialEs": "Georgia",
+  "capitalEs": "Tiflis",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   42,
+   43.5
+  ],
+  "areaKm2": 69700,
+  "borders": [
+   "AM",
+   "AZ",
+   "RU",
+   "TR"
+  ],
+  "languagesEs": [
+   "georgiano"
+  ],
+  "currencyEs": [
+   {
+    "code": "GEL",
+    "name": "lari georgiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ge.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.63
+    },
+    {
+     "name": "rojo",
+     "hex": "#ff0000",
+     "weight": 0.37
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GH",
+  "iso3": "GHA",
+  "ccn3": "288",
+  "nameEs": "Ghana",
+  "nameOfficialEs": "República de Ghana",
+  "capitalEs": "Acra",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8,
+   -2
+  ],
+  "areaKm2": 238533,
+  "borders": [
+   "BF",
+   "CI",
+   "TG"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "GHS",
+    "name": "cedi ghanés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gh.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.337
+    },
+    {
+     "name": "verde",
+     "hex": "#006b3f",
+     "weight": 0.337
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.304
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.023
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GD",
+  "iso3": "GRD",
+  "ccn3": "308",
+  "nameEs": "Granada",
+  "nameOfficialEs": "Granada",
+  "capitalEs": "Saint George",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   12.11666666,
+   -61.66666666
+  ],
+  "areaKm2": 344,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XCD",
+    "name": "dólar del Caribe Oriental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gd.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.437
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.299
+    },
+    {
+     "name": "verde",
+     "hex": "#007a5e",
+     "weight": 0.264
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GR",
+  "iso3": "GRC",
+  "ccn3": "300",
+  "nameEs": "Grecia",
+  "nameOfficialEs": "República Helénica",
+  "capitalEs": "Atenas",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   39,
+   22
+  ],
+  "areaKm2": 131990,
+  "borders": [
+   "AL",
+   "BG",
+   "MK",
+   "TR"
+  ],
+  "languagesEs": [
+   "griego"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gr.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0d5eaf",
+     "weight": 0.565
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.435
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 12
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GT",
+  "iso3": "GTM",
+  "ccn3": "320",
+  "nameEs": "Guatemala",
+  "nameOfficialEs": "República de Guatemala",
+  "capitalEs": "Ciudad de Guatemala",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   15.5,
+   -90.25
+  ],
+  "areaKm2": 108889,
+  "borders": [
+   "BZ",
+   "HN",
+   "MX",
+   "SV"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "GTQ",
+    "name": "quetzal guatemalteco"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gt.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#4997d0",
+     "weight": 0.684
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.293
+    },
+    {
+     "name": "café",
+     "hex": "#f9f0aa",
+     "weight": 0.014
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 113
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GN",
+  "iso3": "GIN",
+  "ccn3": "324",
+  "nameEs": "Guinea",
+  "nameOfficialEs": "República de Guinea",
+  "capitalEs": "Conakri",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   11,
+   -10
+  ],
+  "areaKm2": 245857,
+  "borders": [
+   "CI",
+   "GW",
+   "LR",
+   "ML",
+   "SL",
+   "SN"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "GNF",
+    "name": "franco guineano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gn.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#009460",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GQ",
+  "iso3": "GNQ",
+  "ccn3": "226",
+  "nameEs": "Guinea Ecuatorial",
+  "nameOfficialEs": "República de Guinea Ecuatorial",
+  "capitalEs": "Malabo",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   2,
+   10
+  ],
+  "areaKm2": 28051,
+  "borders": [
+   "CM",
+   "GA"
+  ],
+  "languagesEs": [
+   "francés",
+   "portugués",
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "XAF",
+    "name": "franco CFA de África Central"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gq.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#3e9a00",
+     "weight": 0.311
+    },
+    {
+     "name": "rojo",
+     "hex": "#e32118",
+     "weight": 0.307
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.242
+    },
+    {
+     "name": "celeste",
+     "hex": "#0073ce",
+     "weight": 0.139
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 15
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GW",
+  "iso3": "GNB",
+  "ccn3": "624",
+  "nameEs": "Guinea-Bisáu",
+  "nameOfficialEs": "República de Guinea-Bissau",
+  "capitalEs": "Bisáu",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   12,
+   -15
+  ],
+  "areaKm2": 36125,
+  "borders": [
+   "GN",
+   "SN"
+  ],
+  "languagesEs": [
+   "portugués",
+   "criollo de Alta Guinea"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gw.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.331
+    },
+    {
+     "name": "verde",
+     "hex": "#009e49",
+     "weight": 0.331
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.319
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.02
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GY",
+  "iso3": "GUY",
+  "ccn3": "328",
+  "nameEs": "Guyana",
+  "nameOfficialEs": "República Cooperativa de Guyana",
+  "capitalEs": "Georgetown",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   5,
+   -59
+  ],
+  "areaKm2": 214969,
+  "borders": [
+   "BR",
+   "SR",
+   "VE"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "GYD",
+    "name": "dólar guyanés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gy.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#2a936a",
+     "weight": 0.534
+    },
+    {
+     "name": "rojo",
+     "hex": "#be1e2d",
+     "weight": 0.188
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffc20e",
+     "weight": 0.176
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.066
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.037
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "HT",
+  "iso3": "HTI",
+  "ccn3": "332",
+  "nameEs": "Haití",
+  "nameOfficialEs": "República de Haití",
+  "capitalEs": "Puerto Príncipe",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   19,
+   -72.41666666
+  ],
+  "areaKm2": 27750,
+  "borders": [
+   "DO"
+  ],
+  "languagesEs": [
+   "francés",
+   "haitiano"
+  ],
+  "currencyEs": [
+   {
+    "code": "HTG",
+    "name": "gourde haitiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ht.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#00209f",
+     "weight": 0.488
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.487
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.021
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 93
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "HN",
+  "iso3": "HND",
+  "ccn3": "340",
+  "nameEs": "Honduras",
+  "nameOfficialEs": "República de Honduras",
+  "capitalEs": "Tegucigalpa",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   15,
+   -86.5
+  ],
+  "areaKm2": 112492,
+  "borders": [
+   "GT",
+   "NI",
+   "SV"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "HNL",
+    "name": "lempira hondureño"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/hn.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0d3b99",
+     "weight": 0.684
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.316
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "HU",
+  "iso3": "HUN",
+  "ccn3": "348",
+  "nameEs": "Hungría",
+  "nameOfficialEs": "Hungría",
+  "capitalEs": "Budapest",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   47,
+   20
+  ],
+  "areaKm2": 93028,
+  "borders": [
+   "AT",
+   "HR",
+   "RO",
+   "RS",
+   "SI",
+   "SK",
+   "UA"
+  ],
+  "languagesEs": [
+   "húngaro"
+  ],
+  "currencyEs": [
+   {
+    "code": "HUF",
+    "name": "forinto húngaro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/hu.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce2939",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#477050",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IN",
+  "iso3": "IND",
+  "ccn3": "356",
+  "nameEs": "India",
+  "nameOfficialEs": "República de la India",
+  "capitalEs": "Nueva Delhi",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   20,
+   77
+  ],
+  "areaKm2": 3287590,
+  "borders": [
+   "BD",
+   "BT",
+   "CN",
+   "MM",
+   "NP",
+   "PK"
+  ],
+  "languagesEs": [
+   "inglés",
+   "hindi",
+   "tamil"
+  ],
+  "currencyEs": [
+   {
+    "code": "INR",
+    "name": "rupia india"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/in.svg",
+   "colors": [
+    {
+     "name": "naranja",
+     "hex": "#ff9933",
+     "weight": 0.344
+    },
+    {
+     "name": "verde",
+     "hex": "#128807",
+     "weight": 0.344
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.307
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 8
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ID",
+  "iso3": "IDN",
+  "ccn3": "360",
+  "nameEs": "Indonesia",
+  "nameOfficialEs": "República de Indonesia",
+  "capitalEs": "Yakarta",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   -5,
+   120
+  ],
+  "areaKm2": 1904569,
+  "borders": [
+   "MY",
+   "PG",
+   "TL"
+  ],
+  "languagesEs": [
+   "indonesio"
+  ],
+  "currencyEs": [
+   {
+    "code": "IDR",
+    "name": "rupia indonesia"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/id.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.5
+    },
+    {
+     "name": "rojo",
+     "hex": "#e70011",
+     "weight": 0.5
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IQ",
+  "iso3": "IRQ",
+  "ccn3": "368",
+  "nameEs": "Irak",
+  "nameOfficialEs": "República de Irak",
+  "capitalEs": "Bagdad",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   33,
+   44
+  ],
+  "areaKm2": 438317,
+  "borders": [
+   "IR",
+   "JO",
+   "KW",
+   "SA",
+   "SY",
+   "TR"
+  ],
+  "languagesEs": [
+   "árabe",
+   "arameo",
+   "kurdo sorani"
+  ],
+  "currencyEs": [
+   {
+    "code": "IQD",
+    "name": "dinar iraquí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/iq.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.34
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.34
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.301
+    },
+    {
+     "name": "verde",
+     "hex": "#007a3d",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IR",
+  "iso3": "IRN",
+  "ccn3": "364",
+  "nameEs": "Irán",
+  "nameOfficialEs": "República Islámica de Irán",
+  "capitalEs": "Teherán",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   32,
+   53
+  ],
+  "areaKm2": 1648195,
+  "borders": [
+   "AF",
+   "AM",
+   "AZ",
+   "IQ",
+   "PK",
+   "TM",
+   "TR"
+  ],
+  "languagesEs": [
+   "persa"
+  ],
+  "currencyEs": [
+   {
+    "code": "IRR",
+    "name": "rial iraní"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ir.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.342
+    },
+    {
+     "name": "rojo",
+     "hex": "#da0000",
+     "weight": 0.33
+    },
+    {
+     "name": "verde",
+     "hex": "#239f40",
+     "weight": 0.327
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 164
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IE",
+  "iso3": "IRL",
+  "ccn3": "372",
+  "nameEs": "Irlanda",
+  "nameOfficialEs": "República de Irlanda",
+  "capitalEs": "Dublín",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   53,
+   -8
+  ],
+  "areaKm2": 70273,
+  "borders": [
+   "GB"
+  ],
+  "languagesEs": [
+   "inglés",
+   "irlandés"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ie.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "naranja",
+     "hex": "#ff883e",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#169b62",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IS",
+  "iso3": "ISL",
+  "ccn3": "352",
+  "nameEs": "Islandia",
+  "nameOfficialEs": "Islandia",
+  "capitalEs": "Reikiavik",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   65,
+   -18
+  ],
+  "areaKm2": 103000,
+  "borders": [],
+  "languagesEs": [
+   "islandés"
+  ],
+  "currencyEs": [
+   {
+    "code": "ISK",
+    "name": "corona islandesa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/is.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#003897",
+     "weight": 0.648
+    },
+    {
+     "name": "rojo",
+     "hex": "#d72828",
+     "weight": 0.185
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.167
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MH",
+  "iso3": "MHL",
+  "ccn3": "584",
+  "nameEs": "Islas Marshall",
+  "nameOfficialEs": "República de las Islas Marshall",
+  "capitalEs": "Majuro",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   9,
+   168
+  ],
+  "areaKm2": 181,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "marshalés"
+  ],
+  "currencyEs": [
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mh.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#003893",
+     "weight": 0.72
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.183
+    },
+    {
+     "name": "naranja",
+     "hex": "#dd7500",
+     "weight": 0.098
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SB",
+  "iso3": "SLB",
+  "ccn3": "090",
+  "nameEs": "Islas Salomón",
+  "nameOfficialEs": "islas Salomón",
+  "capitalEs": "Honiara",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -8,
+   159
+  ],
+  "areaKm2": 28896,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "SBD",
+    "name": "dólar salomonense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sb.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0051ba",
+     "weight": 0.578
+    },
+    {
+     "name": "verde",
+     "hex": "#215b33",
+     "weight": 0.292
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcc00",
+     "weight": 0.099
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.031
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IL",
+  "iso3": "ISR",
+  "ccn3": "376",
+  "nameEs": "Israel",
+  "nameOfficialEs": "Estado de Israel",
+  "capitalEs": "Jerusalén",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   31.47,
+   35.13
+  ],
+  "areaKm2": 20770,
+  "borders": [
+   "EG",
+   "JO",
+   "LB",
+   "PS",
+   "SY"
+  ],
+  "languagesEs": [
+   "árabe",
+   "hebreo"
+  ],
+  "currencyEs": [
+   {
+    "code": "ILS",
+    "name": "nuevo séquel israelí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/il.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.711
+    },
+    {
+     "name": "azul",
+     "hex": "#0038b8",
+     "weight": 0.289
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "IT",
+  "iso3": "ITA",
+  "ccn3": "380",
+  "nameEs": "Italia",
+  "nameOfficialEs": "República Italiana",
+  "capitalEs": "Roma",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   42.83333333,
+   12.83333333
+  ],
+  "areaKm2": 301336,
+  "borders": [
+   "AT",
+   "CH",
+   "FR",
+   "SI",
+   "SM",
+   "VA"
+  ],
+  "languagesEs": [
+   "italiano"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/it.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce2b37",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#009246",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "JM",
+  "iso3": "JAM",
+  "ccn3": "388",
+  "nameEs": "Jamaica",
+  "nameOfficialEs": "Jamaica",
+  "capitalEs": "Kingston",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   18.25,
+   -77.5
+  ],
+  "areaKm2": 10991,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "patois jamaiquino"
+  ],
+  "currencyEs": [
+   {
+    "code": "JMD",
+    "name": "dólar jamaicano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/jm.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.336
+    },
+    {
+     "name": "verde",
+     "hex": "#007749",
+     "weight": 0.336
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffb81c",
+     "weight": 0.328
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "JP",
+  "iso3": "JPN",
+  "ccn3": "392",
+  "nameEs": "Japón",
+  "nameOfficialEs": "Japón",
+  "capitalEs": "Tokio",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   36,
+   138
+  ],
+  "areaKm2": 377930,
+  "borders": [],
+  "languagesEs": [
+   "japonés"
+  ],
+  "currencyEs": [
+   {
+    "code": "JPY",
+    "name": "yen japonés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/jp.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.776
+    },
+    {
+     "name": "rojo",
+     "hex": "#bc002d",
+     "weight": 0.224
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "JO",
+  "iso3": "JOR",
+  "ccn3": "400",
+  "nameEs": "Jordania",
+  "nameOfficialEs": "Reino Hachemita de Jordania",
+  "capitalEs": "Amán",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   31,
+   36
+  ],
+  "areaKm2": 89342,
+  "borders": [
+   "IL",
+   "IQ",
+   "PS",
+   "SA",
+   "SY"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "JOD",
+    "name": "dinar jordano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/jo.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.367
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.253
+    },
+    {
+     "name": "verde",
+     "hex": "#007a3d",
+     "weight": 0.253
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.127
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KZ",
+  "iso3": "KAZ",
+  "ccn3": "398",
+  "nameEs": "Kazajistán",
+  "nameOfficialEs": "República de Kazajstán",
+  "capitalEs": "Astaná",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   48,
+   68
+  ],
+  "areaKm2": 2724900,
+  "borders": [
+   "CN",
+   "KG",
+   "RU",
+   "TM",
+   "UZ"
+  ],
+  "languagesEs": [
+   "kazajo",
+   "ruso"
+  ],
+  "currencyEs": [
+   {
+    "code": "KZT",
+    "name": "tenge kazajo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kz.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#00abc2",
+     "weight": 0.932
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffec2d",
+     "weight": 0.068
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 8
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KE",
+  "iso3": "KEN",
+  "ccn3": "404",
+  "nameEs": "Kenia",
+  "nameOfficialEs": "República de Kenya",
+  "capitalEs": "Nairobi",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   1,
+   38
+  ],
+  "areaKm2": 580367,
+  "borders": [
+   "ET",
+   "SO",
+   "SS",
+   "TZ",
+   "UG"
+  ],
+  "languagesEs": [
+   "inglés",
+   "suajili"
+  ],
+  "currencyEs": [
+   {
+    "code": "KES",
+    "name": "chelín keniano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ke.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.315
+    },
+    {
+     "name": "verde",
+     "hex": "#006600",
+     "weight": 0.306
+    },
+    {
+     "name": "rojo",
+     "hex": "#bb0000",
+     "weight": 0.291
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.089
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KG",
+  "iso3": "KGZ",
+  "ccn3": "417",
+  "nameEs": "Kirguistán",
+  "nameOfficialEs": "República Kirguisa",
+  "capitalEs": "Biskek",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   41,
+   75
+  ],
+  "areaKm2": 199951,
+  "borders": [
+   "CN",
+   "KZ",
+   "TJ",
+   "UZ"
+  ],
+  "languagesEs": [
+   "kirguís",
+   "ruso"
+  ],
+  "currencyEs": [
+   {
+    "code": "KGS",
+    "name": "som kirguís"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kg.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ff0000",
+     "weight": 0.955
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffff00",
+     "weight": 0.045
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KI",
+  "iso3": "KIR",
+  "ccn3": "296",
+  "nameEs": "Kiribati",
+  "nameOfficialEs": "República Independiente y Soberano de Kiribati",
+  "capitalEs": "Tarawa Sur",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   1.41666666,
+   173
+  ],
+  "areaKm2": 811,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "gilbertés"
+  ],
+  "currencyEs": [
+   {
+    "code": "AUD",
+    "name": "dólar australiano"
+   },
+   {
+    "code": "KID",
+    "name": "KID"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ki.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#e73e2d",
+     "weight": 0.503
+    },
+    {
+     "name": "azul",
+     "hex": "#005989",
+     "weight": 0.218
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.202
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fec74a",
+     "weight": 0.07
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 26
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KW",
+  "iso3": "KWT",
+  "ccn3": "414",
+  "nameEs": "Kuwait",
+  "nameOfficialEs": "Estado de Kuwait",
+  "capitalEs": "Ciudad de Kuwait",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   29.5,
+   45.75
+  ],
+  "areaKm2": 17818,
+  "borders": [
+   "IQ",
+   "SA"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "KWD",
+    "name": "dinar kuwaití"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kw.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.271
+    },
+    {
+     "name": "verde",
+     "hex": "#007a3d",
+     "weight": 0.271
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.248
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.21
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LA",
+  "iso3": "LAO",
+  "ccn3": "418",
+  "nameEs": "Laos",
+  "nameOfficialEs": "República Democrática Popular Lao",
+  "capitalEs": "Vientián",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   18,
+   105
+  ],
+  "areaKm2": 236800,
+  "borders": [
+   "CN",
+   "KH",
+   "MM",
+   "TH",
+   "VN"
+  ],
+  "languagesEs": [
+   "lao"
+  ],
+  "currencyEs": [
+   {
+    "code": "LAK",
+    "name": "kip laosiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/la.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.505
+    },
+    {
+     "name": "azul",
+     "hex": "#002868",
+     "weight": 0.39
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.106
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LS",
+  "iso3": "LSO",
+  "ccn3": "426",
+  "nameEs": "Lesoto",
+  "nameOfficialEs": "Reino de Lesotho",
+  "capitalEs": "Maseru",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -29.5,
+   28.5
+  ],
+  "areaKm2": 30355,
+  "borders": [
+   "ZA"
+  ],
+  "languagesEs": [
+   "inglés",
+   "sesotho del sur"
+  ],
+  "currencyEs": [
+   {
+    "code": "LSL",
+    "name": "loti lesotense"
+   },
+   {
+    "code": "ZAR",
+    "name": "rand sudafricano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ls.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.36
+    },
+    {
+     "name": "azul",
+     "hex": "#00209f",
+     "weight": 0.306
+    },
+    {
+     "name": "verde",
+     "hex": "#009543",
+     "weight": 0.306
+    },
+    {
+     "name": "negro",
+     "hex": "#000000",
+     "weight": 0.027
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LV",
+  "iso3": "LVA",
+  "ccn3": "428",
+  "nameEs": "Letonia",
+  "nameOfficialEs": "República de Letonia",
+  "capitalEs": "Riga",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   57,
+   25
+  ],
+  "areaKm2": 64559,
+  "borders": [
+   "BY",
+   "EE",
+   "LT",
+   "RU"
+  ],
+  "languagesEs": [
+   "letón"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lv.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#981e32",
+     "weight": 0.803
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.197
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LB",
+  "iso3": "LBN",
+  "ccn3": "422",
+  "nameEs": "Líbano",
+  "nameOfficialEs": "República Libanesa",
+  "capitalEs": "Beirut",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   33.83333333,
+   35.83333333
+  ],
+  "areaKm2": 10452,
+  "borders": [
+   "IL",
+   "SY"
+  ],
+  "languagesEs": [
+   "árabe",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "LBP",
+    "name": "libra libanesa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lb.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ee161f",
+     "weight": 0.515
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.404
+    },
+    {
+     "name": "verde",
+     "hex": "#00a850",
+     "weight": 0.082
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LR",
+  "iso3": "LBR",
+  "ccn3": "430",
+  "nameEs": "Liberia",
+  "nameOfficialEs": "República de Liberia",
+  "capitalEs": "Monrovia",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   6.5,
+   -9.5
+  ],
+  "areaKm2": 111369,
+  "borders": [
+   "CI",
+   "GN",
+   "SL"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "LRD",
+    "name": "dólar liberiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lr.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#bf0a30",
+     "weight": 0.439
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.422
+    },
+    {
+     "name": "azul",
+     "hex": "#00205b",
+     "weight": 0.138
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LY",
+  "iso3": "LBY",
+  "ccn3": "434",
+  "nameEs": "Libia",
+  "nameOfficialEs": "Estado de Libia",
+  "capitalEs": "Trípoli",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   25,
+   17
+  ],
+  "areaKm2": 1759540,
+  "borders": [
+   "DZ",
+   "EG",
+   "NE",
+   "SD",
+   "TD",
+   "TN"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "LYD",
+    "name": "dinar libio"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ly.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.483
+    },
+    {
+     "name": "rojo",
+     "hex": "#e70013",
+     "weight": 0.253
+    },
+    {
+     "name": "verde",
+     "hex": "#239e46",
+     "weight": 0.253
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.012
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LI",
+  "iso3": "LIE",
+  "ccn3": "438",
+  "nameEs": "Liechtenstein",
+  "nameOfficialEs": "Principado de Liechtenstein",
+  "capitalEs": "Vaduz",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   47.26666666,
+   9.53333333
+  ],
+  "areaKm2": 160,
+  "borders": [
+   "AT",
+   "CH"
+  ],
+  "languagesEs": [
+   "alemán"
+  ],
+  "currencyEs": [
+   {
+    "code": "CHF",
+    "name": "franco suizo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/li.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.522
+    },
+    {
+     "name": "azul",
+     "hex": "#002b7f",
+     "weight": 0.466
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 31
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LT",
+  "iso3": "LTU",
+  "ccn3": "440",
+  "nameEs": "Lituania",
+  "nameOfficialEs": "República de Lituania",
+  "capitalEs": "Vilna",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   56,
+   24
+  ],
+  "areaKm2": 65300,
+  "borders": [
+   "BY",
+   "LV",
+   "PL",
+   "RU"
+  ],
+  "languagesEs": [
+   "lituano"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lt.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fdb913",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#c1272d",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#006a44",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LU",
+  "iso3": "LUX",
+  "ccn3": "442",
+  "nameEs": "Luxemburgo",
+  "nameOfficialEs": "Gran Ducado de Luxemburgo",
+  "capitalEs": "Luxemburgo",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   49.75,
+   6.16666666
+  ],
+  "areaKm2": 2586,
+  "borders": [
+   "BE",
+   "DE",
+   "FR"
+  ],
+  "languagesEs": [
+   "alemán",
+   "francés",
+   "luxemburgués"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lu.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "celeste",
+     "hex": "#00a1de",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ed2939",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MK",
+  "iso3": "MKD",
+  "ccn3": "807",
+  "nameEs": "Macedonia del Norte",
+  "nameOfficialEs": "República de Macedonia del Norte",
+  "capitalEs": "Skopie",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   41.83333333,
+   22
+  ],
+  "areaKm2": 25713,
+  "borders": [
+   "AL",
+   "BG",
+   "GR",
+   "RS"
+  ],
+  "languagesEs": [
+   "macedonio"
+  ],
+  "currencyEs": [
+   {
+    "code": "MKD",
+    "name": "dinar macedonio"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mk.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d20000",
+     "weight": 0.679
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffe600",
+     "weight": 0.321
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MG",
+  "iso3": "MDG",
+  "ccn3": "450",
+  "nameEs": "Madagascar",
+  "nameOfficialEs": "República de Madagascar",
+  "capitalEs": "Antananarivo",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -20,
+   47
+  ],
+  "areaKm2": 587041,
+  "borders": [],
+  "languagesEs": [
+   "francés",
+   "malgache"
+  ],
+  "currencyEs": [
+   {
+    "code": "MGA",
+    "name": "ariari malgache"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mg.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#fc3d32",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#007e3a",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MY",
+  "iso3": "MYS",
+  "ccn3": "458",
+  "nameEs": "Malasia",
+  "nameOfficialEs": "Malasia",
+  "capitalEs": "Kuala Lumpur",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   2.5,
+   112.5
+  ],
+  "areaKm2": 330803,
+  "borders": [
+   "BN",
+   "ID",
+   "TH"
+  ],
+  "languagesEs": [
+   "inglés",
+   "malayo"
+  ],
+  "currencyEs": [
+   {
+    "code": "MYR",
+    "name": "ringit malasio"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/my.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#cc0000",
+     "weight": 0.354
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.346
+    },
+    {
+     "name": "azul",
+     "hex": "#000066",
+     "weight": 0.274
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcc00",
+     "weight": 0.027
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 17
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MW",
+  "iso3": "MWI",
+  "ccn3": "454",
+  "nameEs": "Malaui",
+  "nameOfficialEs": "República de Malawi",
+  "capitalEs": "Lilongüe",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -13.5,
+   34
+  ],
+  "areaKm2": 118484,
+  "borders": [
+   "MZ",
+   "TZ",
+   "ZM"
+  ],
+  "languagesEs": [
+   "inglés",
+   "nyanja"
+  ],
+  "currencyEs": [
+   {
+    "code": "MWK",
+    "name": "kwacha malauí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mw.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#f41408",
+     "weight": 0.388
+    },
+    {
+     "name": "verde",
+     "hex": "#21873b",
+     "weight": 0.351
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.261
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MV",
+  "iso3": "MDV",
+  "ccn3": "462",
+  "nameEs": "Maldivas",
+  "nameOfficialEs": "República de las Maldivas",
+  "capitalEs": "Malé",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   3.25,
+   73
+  ],
+  "areaKm2": 300,
+  "borders": [],
+  "languagesEs": [
+   "divehi"
+  ],
+  "currencyEs": [
+   {
+    "code": "MVR",
+    "name": "rupia de Maldivas"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mv.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.692
+    },
+    {
+     "name": "verde",
+     "hex": "#007e3a",
+     "weight": 0.296
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.013
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ML",
+  "iso3": "MLI",
+  "ccn3": "466",
+  "nameEs": "Mali",
+  "nameOfficialEs": "República de Malí",
+  "capitalEs": "Bamako",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   17,
+   -4
+  ],
+  "areaKm2": 1240192,
+  "borders": [
+   "BF",
+   "CI",
+   "DZ",
+   "GN",
+   "MR",
+   "NE",
+   "SN"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ml.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#14b53a",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MT",
+  "iso3": "MLT",
+  "ccn3": "470",
+  "nameEs": "Malta",
+  "nameOfficialEs": "República de Malta",
+  "capitalEs": "La Valeta",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   35.83333333,
+   14.58333333
+  ],
+  "areaKm2": 316,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "maltés"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mt.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#cf142b",
+     "weight": 0.527
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.473
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 40
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MA",
+  "iso3": "MAR",
+  "ccn3": "504",
+  "nameEs": "Marruecos",
+  "nameOfficialEs": "Reino de Marruecos",
+  "capitalEs": "Rabat",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   32,
+   -5
+  ],
+  "areaKm2": 446550,
+  "borders": [
+   "DZ",
+   "ES"
+  ],
+  "languagesEs": [
+   "árabe",
+   "bereber"
+  ],
+  "currencyEs": [
+   {
+    "code": "MAD",
+    "name": "dírham marroquí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ma.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c1272d",
+     "weight": 0.985
+    },
+    {
+     "name": "verde",
+     "hex": "#006233",
+     "weight": 0.015
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 1
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MU",
+  "iso3": "MUS",
+  "ccn3": "480",
+  "nameEs": "Mauricio",
+  "nameOfficialEs": "República de Mauricio",
+  "capitalEs": "Port Louis",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -20.28333333,
+   57.55
+  ],
+  "areaKm2": 2040,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "francés",
+   "criollo mauriciano"
+  ],
+  "currencyEs": [
+   {
+    "code": "MUR",
+    "name": "rupia mauriciana"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mu.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffcd00",
+     "weight": 0.25
+    },
+    {
+     "name": "azul",
+     "hex": "#151f6d",
+     "weight": 0.25
+    },
+    {
+     "name": "rojo",
+     "hex": "#ee2737",
+     "weight": 0.25
+    },
+    {
+     "name": "verde",
+     "hex": "#00a04d",
+     "weight": 0.25
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MR",
+  "iso3": "MRT",
+  "ccn3": "478",
+  "nameEs": "Mauritania",
+  "nameOfficialEs": "República Islámica de Mauritania",
+  "capitalEs": "Nuakchot",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   20,
+   -12
+  ],
+  "areaKm2": 1030700,
+  "borders": [
+   "DZ",
+   "ML",
+   "SN"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "MRU",
+    "name": "uguiya mauritano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mr.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#00a95c",
+     "weight": 0.657
+    },
+    {
+     "name": "rojo",
+     "hex": "#d01c1f",
+     "weight": 0.292
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffd700",
+     "weight": 0.052
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MX",
+  "iso3": "MEX",
+  "ccn3": "484",
+  "nameEs": "México",
+  "nameOfficialEs": "Estados Unidos Mexicanos",
+  "capitalEs": "Ciudad de México",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "North America",
+  "latlng": [
+   23,
+   -102
+  ],
+  "areaKm2": 1964375,
+  "borders": [
+   "BZ",
+   "GT",
+   "US"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "MXN",
+    "name": "peso mexicano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mx.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#006847",
+     "weight": 0.339
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.336
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.288
+    },
+    {
+     "name": "café",
+     "hex": "#c6c7a6",
+     "weight": 0.028
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 370
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "FM",
+  "iso3": "FSM",
+  "ccn3": "583",
+  "nameEs": "Micronesia",
+  "nameOfficialEs": "Estados Federados de Micronesia",
+  "capitalEs": "Palikir",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   6.91666666,
+   158.25
+  ],
+  "areaKm2": 702,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [],
+  "flag": {
+   "svg": "/flags/4x3/fm.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#6797d6",
+     "weight": 0.968
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.032
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MD",
+  "iso3": "MDA",
+  "ccn3": "498",
+  "nameEs": "Moldavia",
+  "nameOfficialEs": "República de Moldova",
+  "capitalEs": "Chisináu",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   47,
+   29
+  ],
+  "areaKm2": 33846,
+  "borders": [
+   "RO",
+   "UA"
+  ],
+  "languagesEs": [
+   "rumano"
+  ],
+  "currencyEs": [
+   {
+    "code": "MDL",
+    "name": "leu moldavo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/md.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#cc092f",
+     "weight": 0.375
+    },
+    {
+     "name": "azul",
+     "hex": "#0046ae",
+     "weight": 0.34
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffd200",
+     "weight": 0.203
+    },
+    {
+     "name": "café",
+     "hex": "#a77b3b",
+     "weight": 0.067
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 41
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MC",
+  "iso3": "MCO",
+  "ccn3": "492",
+  "nameEs": "Mónaco",
+  "nameOfficialEs": "Principado de Mónaco",
+  "capitalEs": "Mónaco",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   43.73333333,
+   7.4
+  ],
+  "areaKm2": 2.02,
+  "borders": [
+   "FR"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mc.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.5
+    },
+    {
+     "name": "rojo",
+     "hex": "#f31830",
+     "weight": 0.5
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MN",
+  "iso3": "MNG",
+  "ccn3": "496",
+  "nameEs": "Mongolia",
+  "nameOfficialEs": "Mongolia",
+  "capitalEs": "Ulán Bator",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "latlng": [
+   46,
+   105
+  ],
+  "areaKm2": 1564110,
+  "borders": [
+   "CN",
+   "RU"
+  ],
+  "languagesEs": [
+   "mongol"
+  ],
+  "currencyEs": [
+   {
+    "code": "MNT",
+    "name": "tugrik mongol"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mn.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#da2032",
+     "weight": 0.631
+    },
+    {
+     "name": "celeste",
+     "hex": "#0066b3",
+     "weight": 0.369
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 10
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ME",
+  "iso3": "MNE",
+  "ccn3": "499",
+  "nameEs": "Montenegro",
+  "nameOfficialEs": "Montenegro",
+  "capitalEs": "Podgorica",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   42.5,
+   19.3
+  ],
+  "areaKm2": 13812,
+  "borders": [
+   "AL",
+   "BA",
+   "HR",
+   "RS"
+  ],
+  "languagesEs": [
+   "serbio (Montenegro)"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/me.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c40308",
+     "weight": 0.735
+    },
+    {
+     "name": "amarillo",
+     "hex": "#d3ae3b",
+     "weight": 0.229
+    },
+    {
+     "name": "café",
+     "hex": "#b96b29",
+     "weight": 0.028
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 114
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MZ",
+  "iso3": "MOZ",
+  "ccn3": "508",
+  "nameEs": "Mozambique",
+  "nameOfficialEs": "República de Mozambique",
+  "capitalEs": "Maputo",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -18.25,
+   35
+  ],
+  "areaKm2": 801590,
+  "borders": [
+   "MW",
+   "SZ",
+   "TZ",
+   "ZA",
+   "ZM",
+   "ZW"
+  ],
+  "languagesEs": [
+   "portugués"
+  ],
+  "currencyEs": [
+   {
+    "code": "MZN",
+    "name": "metical mozambiqueño"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mz.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fce100",
+     "weight": 0.284
+    },
+    {
+     "name": "verde",
+     "hex": "#007168",
+     "weight": 0.278
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.222
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.194
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.023
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 9
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "MM",
+  "iso3": "MMR",
+  "ccn3": "104",
+  "nameEs": "Myanmar",
+  "nameOfficialEs": "República de la Unión de Myanmar",
+  "capitalEs": "Naipyidó",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   22,
+   98
+  ],
+  "areaKm2": 676578,
+  "borders": [
+   "BD",
+   "CN",
+   "IN",
+   "LA",
+   "TH"
+  ],
+  "languagesEs": [
+   "birmano"
+  ],
+  "currencyEs": [
+   {
+    "code": "MMK",
+    "name": "kiat de Myanmar"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/mm.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fecb00",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ea2839",
+     "weight": 0.316
+    },
+    {
+     "name": "verde",
+     "hex": "#34b233",
+     "weight": 0.25
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.101
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NA",
+  "iso3": "NAM",
+  "ccn3": "516",
+  "nameEs": "Namibia",
+  "nameOfficialEs": "República de Namibia",
+  "capitalEs": "Windhoek",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -22,
+   17
+  ],
+  "areaKm2": 825615,
+  "borders": [
+   "AO",
+   "BW",
+   "ZA",
+   "ZM"
+  ],
+  "languagesEs": [
+   "afrikáans",
+   "alemán",
+   "inglés",
+   "herero",
+   "joisán",
+   "kwangali",
+   "lozi",
+   "ndonga",
+   "setsuana"
+  ],
+  "currencyEs": [
+   {
+    "code": "NAD",
+    "name": "dólar namibio"
+   },
+   {
+    "code": "ZAR",
+    "name": "rand sudafricano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/na.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.364
+    },
+    {
+     "name": "verde",
+     "hex": "#009a44",
+     "weight": 0.301
+    },
+    {
+     "name": "azul",
+     "hex": "#002f6c",
+     "weight": 0.249
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.067
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcd00",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NR",
+  "iso3": "NRU",
+  "ccn3": "520",
+  "nameEs": "Nauru",
+  "nameOfficialEs": "República de Nauru",
+  "capitalEs": "Yaren",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   -0.53333333,
+   166.91666666
+  ],
+  "areaKm2": 21,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "nauruano"
+  ],
+  "currencyEs": [
+   {
+    "code": "AUD",
+    "name": "dólar australiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/nr.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#002170",
+     "weight": 0.889
+    },
+    {
+     "name": "naranja",
+     "hex": "#ffb20d",
+     "weight": 0.085
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.027
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NP",
+  "iso3": "NPL",
+  "ccn3": "524",
+  "nameEs": "Nepal",
+  "nameOfficialEs": "República Democrática Federal de Nepal",
+  "capitalEs": "Katmandú",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   28,
+   84
+  ],
+  "areaKm2": 147181,
+  "borders": [
+   "CN",
+   "IN"
+  ],
+  "languagesEs": [
+   "nepalí"
+  ],
+  "currencyEs": [
+   {
+    "code": "NPR",
+    "name": "rupia nepalí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/np.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce0000",
+     "weight": 0.667
+    },
+    {
+     "name": "azul",
+     "hex": "#000063",
+     "weight": 0.201
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.132
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NI",
+  "iso3": "NIC",
+  "ccn3": "558",
+  "nameEs": "Nicaragua",
+  "nameOfficialEs": "República de Nicaragua",
+  "capitalEs": "Managua",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   13,
+   -85
+  ],
+  "areaKm2": 130373,
+  "borders": [
+   "CR",
+   "HN"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "NIO",
+    "name": "córdoba nicaragüense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ni.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0067c6",
+     "weight": 0.682
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.314
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 48
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NE",
+  "iso3": "NER",
+  "ccn3": "562",
+  "nameEs": "Níger",
+  "nameOfficialEs": "República de Níger",
+  "capitalEs": "Niamey",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   16,
+   8
+  ],
+  "areaKm2": 1267000,
+  "borders": [
+   "BF",
+   "BJ",
+   "DZ",
+   "LY",
+   "ML",
+   "NG",
+   "TD"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ne.svg",
+   "colors": [
+    {
+     "name": "naranja",
+     "hex": "#e05206",
+     "weight": 0.38
+    },
+    {
+     "name": "verde",
+     "hex": "#0db02b",
+     "weight": 0.335
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.285
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NG",
+  "iso3": "NGA",
+  "ccn3": "566",
+  "nameEs": "Nigeria",
+  "nameOfficialEs": "República Federal de Nigeria",
+  "capitalEs": "Abuya",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   10,
+   8
+  ],
+  "areaKm2": 923768,
+  "borders": [
+   "BJ",
+   "CM",
+   "NE",
+   "TD"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "NGN",
+    "name": "naira nigeriano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ng.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#008753",
+     "weight": 0.667
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NO",
+  "iso3": "NOR",
+  "ccn3": "578",
+  "nameEs": "Noruega",
+  "nameOfficialEs": "Reino de Noruega",
+  "capitalEs": "Oslo",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   62,
+   10
+  ],
+  "areaKm2": 323802,
+  "borders": [
+   "FI",
+   "RU",
+   "SE"
+  ],
+  "languagesEs": [
+   "noruego nynorsk",
+   "noruego bokmal",
+   "sami"
+  ],
+  "currencyEs": [
+   {
+    "code": "NOK",
+    "name": "corona noruega"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/no.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ba0c2f",
+     "weight": 0.637
+    },
+    {
+     "name": "azul",
+     "hex": "#00205b",
+     "weight": 0.194
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.169
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NZ",
+  "iso3": "NZL",
+  "ccn3": "554",
+  "nameEs": "Nueva Zelanda",
+  "nameOfficialEs": "nueva Zelanda",
+  "capitalEs": "Wellington",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "latlng": [
+   -41,
+   174
+  ],
+  "areaKm2": 270467,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "maorí",
+   "lengua de señas de Nueva Zelanda"
+  ],
+  "currencyEs": [
+   {
+    "code": "NZD",
+    "name": "dólar neozelandés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/nz.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#012169",
+     "weight": 0.832
+    },
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.095
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.074
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "OM",
+  "iso3": "OMN",
+  "ccn3": "512",
+  "nameEs": "Omán",
+  "nameOfficialEs": "Sultanato de Omán",
+  "capitalEs": "Mascate",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   21,
+   57
+  ],
+  "areaKm2": 309500,
+  "borders": [
+   "AE",
+   "SA",
+   "YE"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "OMR",
+    "name": "rial omaní"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/om.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ef2d29",
+     "weight": 0.5
+    },
+    {
+     "name": "verde",
+     "hex": "#009025",
+     "weight": 0.251
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.249
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 78
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "NL",
+  "iso3": "NLD",
+  "ccn3": "528",
+  "nameEs": "Países Bajos",
+  "nameOfficialEs": "Países Bajos",
+  "capitalEs": "Ámsterdam",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   52.5,
+   5.75
+  ],
+  "areaKm2": 41850,
+  "borders": [
+   "BE",
+   "DE"
+  ],
+  "languagesEs": [
+   "neerlandés"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/nl.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#21468b",
+     "weight": 0.333
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ae1c28",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PK",
+  "iso3": "PAK",
+  "ccn3": "586",
+  "nameEs": "Pakistán",
+  "nameOfficialEs": "República Islámica de Pakistán",
+  "capitalEs": "Islamabad",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   30,
+   70
+  ],
+  "areaKm2": 881912,
+  "borders": [
+   "AF",
+   "CN",
+   "IN",
+   "IR"
+  ],
+  "languagesEs": [
+   "inglés",
+   "urdu"
+  ],
+  "currencyEs": [
+   {
+    "code": "PKR",
+    "name": "rupia pakistaní"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pk.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#01411c",
+     "weight": 0.739
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.261
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PW",
+  "iso3": "PLW",
+  "ccn3": "585",
+  "nameEs": "Palaos",
+  "nameOfficialEs": "República de Palau",
+  "capitalEs": "Ngerulmud",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "latlng": [
+   7.5,
+   134.5
+  ],
+  "areaKm2": 459,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "palauano"
+  ],
+  "currencyEs": [
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pw.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#4aadd6",
+     "weight": 0.819
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffde00",
+     "weight": 0.181
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PS",
+  "iso3": "PSE",
+  "ccn3": "275",
+  "nameEs": "Palestina",
+  "nameOfficialEs": "Estado de Palestina",
+  "capitalEs": "Ramala",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   31.9,
+   35.2
+  ],
+  "areaKm2": 6220,
+  "borders": [
+   "EG",
+   "IL",
+   "JO"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "EGP",
+    "name": "libra egipcia"
+   },
+   {
+    "code": "ILS",
+    "name": "nuevo séquel israelí"
+   },
+   {
+    "code": "JOD",
+    "name": "dinar jordano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ps.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000000",
+     "weight": 0.279
+    },
+    {
+     "name": "verde",
+     "hex": "#009639",
+     "weight": 0.279
+    },
+    {
+     "name": "rojo",
+     "hex": "#ed2e38",
+     "weight": 0.246
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.195
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PA",
+  "iso3": "PAN",
+  "ccn3": "591",
+  "nameEs": "Panamá",
+  "nameOfficialEs": "República de Panamá",
+  "capitalEs": "Ciudad de Panamá",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Central America",
+  "latlng": [
+   9,
+   -80
+  ],
+  "areaKm2": 75417,
+  "borders": [
+   "CO",
+   "CR"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "PAB",
+    "name": "balboa panameño"
+   },
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pa.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.462
+    },
+    {
+     "name": "azul",
+     "hex": "#072357",
+     "weight": 0.29
+    },
+    {
+     "name": "rojo",
+     "hex": "#da121a",
+     "weight": 0.248
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PG",
+  "iso3": "PNG",
+  "ccn3": "598",
+  "nameEs": "Papúa Nueva Guinea",
+  "nameOfficialEs": "Estado Independiente de Papúa Nueva Guinea",
+  "capitalEs": "Port Moresby",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -6,
+   147
+  ],
+  "areaKm2": 462840,
+  "borders": [
+   "ID"
+  ],
+  "languagesEs": [
+   "inglés",
+   "hiri motu",
+   "tok pisin"
+  ],
+  "currencyEs": [
+   {
+    "code": "PGK",
+    "name": "kina papú"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pg.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.49
+    },
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.445
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcd00",
+     "weight": 0.055
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.01
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PY",
+  "iso3": "PRY",
+  "ccn3": "600",
+  "nameEs": "Paraguay",
+  "nameOfficialEs": "República de Paraguay",
+  "capitalEs": "Asunción",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -23,
+   -58
+  ],
+  "areaKm2": 406752,
+  "borders": [
+   "AR",
+   "BO",
+   "BR"
+  ],
+  "languagesEs": [
+   "guaraní",
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "PYG",
+    "name": "guaraní paraguayo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/py.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0038a8",
+     "weight": 0.341
+    },
+    {
+     "name": "rojo",
+     "hex": "#d52b1e",
+     "weight": 0.341
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.318
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 151
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PE",
+  "iso3": "PER",
+  "ccn3": "604",
+  "nameEs": "Perú",
+  "nameOfficialEs": "República de Perú",
+  "capitalEs": "Lima",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -10,
+   -76
+  ],
+  "areaKm2": 1285216,
+  "borders": [
+   "BO",
+   "BR",
+   "CL",
+   "CO",
+   "EC"
+  ],
+  "languagesEs": [
+   "aimara",
+   "quechua",
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "PEN",
+    "name": "sol peruano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pe.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d91023",
+     "weight": 0.667
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PL",
+  "iso3": "POL",
+  "ccn3": "616",
+  "nameEs": "Polonia",
+  "nameOfficialEs": "República de Polonia",
+  "capitalEs": "Varsovia",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Central Europe",
+  "latlng": [
+   52,
+   20
+  ],
+  "areaKm2": 312679,
+  "borders": [
+   "BY",
+   "CZ",
+   "DE",
+   "LT",
+   "RU",
+   "SK",
+   "UA"
+  ],
+  "languagesEs": [
+   "polaco"
+  ],
+  "currencyEs": [
+   {
+    "code": "PLN",
+    "name": "esloti polaco"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pl.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.5
+    },
+    {
+     "name": "rojo",
+     "hex": "#dc143c",
+     "weight": 0.5
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "PT",
+  "iso3": "PRT",
+  "ccn3": "620",
+  "nameEs": "Portugal",
+  "nameOfficialEs": "República Portuguesa",
+  "capitalEs": "Lisboa",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   39.5,
+   -8
+  ],
+  "areaKm2": 92090,
+  "borders": [
+   "ES"
+  ],
+  "languagesEs": [
+   "portugués"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/pt.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ff0000",
+     "weight": 0.608
+    },
+    {
+     "name": "verde",
+     "hex": "#006600",
+     "weight": 0.376
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.011
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 34
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "GB",
+  "iso3": "GBR",
+  "ccn3": "826",
+  "nameEs": "Reino Unido",
+  "nameOfficialEs": "Reino Unido de Gran Bretaña e Irlanda del Norte",
+  "capitalEs": "Londres",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   54,
+   -2
+  ],
+  "areaKm2": 242900,
+  "borders": [
+   "IE"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "GBP",
+    "name": "libra esterlina"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/gb.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.441
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.338
+    },
+    {
+     "name": "azul",
+     "hex": "#012169",
+     "weight": 0.221
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CF",
+  "iso3": "CAF",
+  "ccn3": "140",
+  "nameEs": "República Centroafricana",
+  "nameOfficialEs": "República Centroafricana",
+  "capitalEs": "Bangui",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   7,
+   21
+  ],
+  "areaKm2": 622984,
+  "borders": [
+   "CD",
+   "CG",
+   "CM",
+   "SD",
+   "SS",
+   "TD"
+  ],
+  "languagesEs": [
+   "francés",
+   "sango"
+  ],
+  "currencyEs": [
+   {
+    "code": "XAF",
+    "name": "franco CFA de África Central"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cf.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffce00",
+     "weight": 0.216
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.207
+    },
+    {
+     "name": "verde",
+     "hex": "#289728",
+     "weight": 0.207
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.191
+    },
+    {
+     "name": "azul",
+     "hex": "#003082",
+     "weight": 0.18
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CG",
+  "iso3": "COG",
+  "ccn3": "178",
+  "nameEs": "República del Congo",
+  "nameOfficialEs": "República del Congo",
+  "capitalEs": "Brazzaville",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   -1,
+   15
+  ],
+  "areaKm2": 342000,
+  "borders": [
+   "AO",
+   "CD",
+   "CF",
+   "CM",
+   "GA"
+  ],
+  "languagesEs": [
+   "francés",
+   "kongo",
+   "lingala"
+  ],
+  "currencyEs": [
+   {
+    "code": "XAF",
+    "name": "franco CFA de África Central"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cg.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffd100",
+     "weight": 0.367
+    },
+    {
+     "name": "rojo",
+     "hex": "#dc241f",
+     "weight": 0.316
+    },
+    {
+     "name": "verde",
+     "hex": "#009739",
+     "weight": 0.316
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CD",
+  "iso3": "COD",
+  "ccn3": "180",
+  "nameEs": "República Democrática del Congo",
+  "nameOfficialEs": "República Democrática del Congo",
+  "capitalEs": "Kinsasa",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   0,
+   25
+  ],
+  "areaKm2": 2344858,
+  "borders": [
+   "AO",
+   "BI",
+   "CF",
+   "CG",
+   "RW",
+   "SS",
+   "TZ",
+   "UG",
+   "ZM"
+  ],
+  "languagesEs": [
+   "francés",
+   "kongo",
+   "lingala",
+   "luba-lulua",
+   "suajili"
+  ],
+  "currencyEs": [
+   {
+    "code": "CDF",
+    "name": "franco congoleño"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/cd.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#007fff",
+     "weight": 0.689
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1021",
+     "weight": 0.203
+    },
+    {
+     "name": "amarillo",
+     "hex": "#f7d618",
+     "weight": 0.108
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "DO",
+  "iso3": "DOM",
+  "ccn3": "214",
+  "nameEs": "República Dominicana",
+  "nameOfficialEs": "República Dominicana",
+  "capitalEs": "Santo Domingo",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   19,
+   -70.66666666
+  ],
+  "areaKm2": 48671,
+  "borders": [
+   "HT"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "DOP",
+    "name": "peso dominicano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/do.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.347
+    },
+    {
+     "name": "azul",
+     "hex": "#002d62",
+     "weight": 0.345
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.305
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 81
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "RW",
+  "iso3": "RWA",
+  "ccn3": "646",
+  "nameEs": "Ruanda",
+  "nameOfficialEs": "República de Rwanda",
+  "capitalEs": "Kigali",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -2,
+   30
+  ],
+  "areaKm2": 26338,
+  "borders": [
+   "BI",
+   "CD",
+   "TZ",
+   "UG"
+  ],
+  "languagesEs": [
+   "inglés",
+   "francés",
+   "kinyarwanda"
+  ],
+  "currencyEs": [
+   {
+    "code": "RWF",
+    "name": "franco ruandés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/rw.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#00a1de",
+     "weight": 0.48
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fad201",
+     "weight": 0.262
+    },
+    {
+     "name": "verde",
+     "hex": "#20603d",
+     "weight": 0.258
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "RO",
+  "iso3": "ROU",
+  "ccn3": "642",
+  "nameEs": "Rumania",
+  "nameOfficialEs": "Rumania",
+  "capitalEs": "Bucarest",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   46,
+   25
+  ],
+  "areaKm2": 238391,
+  "borders": [
+   "BG",
+   "HU",
+   "MD",
+   "RS",
+   "UA"
+  ],
+  "languagesEs": [
+   "rumano"
+  ],
+  "currencyEs": [
+   {
+    "code": "RON",
+    "name": "leu rumano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ro.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.333
+    },
+    {
+     "name": "azul",
+     "hex": "#002b7f",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "RU",
+  "iso3": "RUS",
+  "ccn3": "643",
+  "nameEs": "Rusia",
+  "nameOfficialEs": "Federación de Rusia",
+  "capitalEs": "Moscú",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   60,
+   100
+  ],
+  "areaKm2": 17098242,
+  "borders": [
+   "AZ",
+   "BY",
+   "CN",
+   "EE",
+   "FI",
+   "GE",
+   "KP",
+   "KZ",
+   "LT",
+   "LV",
+   "MN",
+   "NO",
+   "PL",
+   "UA"
+  ],
+  "languagesEs": [
+   "ruso"
+  ],
+  "currencyEs": [
+   {
+    "code": "RUB",
+    "name": "rublo ruso"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ru.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#0039a6",
+     "weight": 0.333
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#d52b1e",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "WS",
+  "iso3": "WSM",
+  "ccn3": "882",
+  "nameEs": "Samoa",
+  "nameOfficialEs": "Estado Independiente de Samoa",
+  "capitalEs": "Apia",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -13.58333333,
+   -172.33333333
+  ],
+  "areaKm2": 2842,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "samoano"
+  ],
+  "currencyEs": [
+   {
+    "code": "WST",
+    "name": "tala samoano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ws.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.76
+    },
+    {
+     "name": "azul",
+     "hex": "#002b7f",
+     "weight": 0.23
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.01
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "KN",
+  "iso3": "KNA",
+  "ccn3": "659",
+  "nameEs": "San Cristóbal y Nieves",
+  "nameOfficialEs": "Federación de San Cristóbal y Nevis",
+  "capitalEs": "Basseterre",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   17.33333333,
+   -62.75
+  ],
+  "areaKm2": 261,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XCD",
+    "name": "dólar del Caribe Oriental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/kn.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.329
+    },
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.299
+    },
+    {
+     "name": "verde",
+     "hex": "#009739",
+     "weight": 0.285
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffcd00",
+     "weight": 0.067
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SM",
+  "iso3": "SMR",
+  "ccn3": "674",
+  "nameEs": "San Marino",
+  "nameOfficialEs": "Serenísima República de San Marino",
+  "capitalEs": "San Marino",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "latlng": [
+   43.76666666,
+   12.41666666
+  ],
+  "areaKm2": 61,
+  "borders": [
+   "IT"
+  ],
+  "languagesEs": [
+   "italiano"
+  ],
+  "currencyEs": [
+   {
+    "code": "EUR",
+    "name": "euro"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sm.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.478
+    },
+    {
+     "name": "celeste",
+     "hex": "#19b6ef",
+     "weight": 0.457
+    },
+    {
+     "name": "verde",
+     "hex": "#4fd46b",
+     "weight": 0.033
+    },
+    {
+     "name": "amarillo",
+     "hex": "#e9bf00",
+     "weight": 0.015
+    },
+    {
+     "name": "gris",
+     "hex": "#a9a9a9",
+     "weight": 0.01
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 51
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "VC",
+  "iso3": "VCT",
+  "ccn3": "670",
+  "nameEs": "San Vicente y las Granadinas",
+  "nameOfficialEs": "San Vicente y las Granadinas",
+  "capitalEs": "Kingstown",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   13.25,
+   -61.2
+  ],
+  "areaKm2": 389,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XCD",
+    "name": "dólar del Caribe Oriental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/vc.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#fcd022",
+     "weight": 0.467
+    },
+    {
+     "name": "verde",
+     "hex": "#007c2e",
+     "weight": 0.296
+    },
+    {
+     "name": "azul",
+     "hex": "#002674",
+     "weight": 0.237
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LC",
+  "iso3": "LCA",
+  "ccn3": "662",
+  "nameEs": "Santa Lucía",
+  "nameOfficialEs": "Santa Lucía",
+  "capitalEs": "Castries",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   13.88333333,
+   -60.96666666
+  ],
+  "areaKm2": 616,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XCD",
+    "name": "dólar del Caribe Oriental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lc.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#65cfff",
+     "weight": 0.81
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffce00",
+     "weight": 0.099
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.05
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.041
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ST",
+  "iso3": "STP",
+  "ccn3": "678",
+  "nameEs": "Santo Tomé y Príncipe",
+  "nameOfficialEs": "República Democrática de Santo Tomé y Príncipe",
+  "capitalEs": "Santo Tomé",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   1,
+   7
+  ],
+  "areaKm2": 964,
+  "borders": [],
+  "languagesEs": [
+   "portugués"
+  ],
+  "currencyEs": [
+   {
+    "code": "STN",
+    "name": "dobra santotomense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/st.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#12ad2b",
+     "weight": 0.519
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffce00",
+     "weight": 0.26
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.191
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.029
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SN",
+  "iso3": "SEN",
+  "ccn3": "686",
+  "nameEs": "Senegal",
+  "nameOfficialEs": "República de Senegal",
+  "capitalEs": "Dakar",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   14,
+   -14
+  ],
+  "areaKm2": 196722,
+  "borders": [
+   "GM",
+   "GN",
+   "GW",
+   "ML",
+   "MR"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sn.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#00853f",
+     "weight": 0.353
+    },
+    {
+     "name": "rojo",
+     "hex": "#e31b23",
+     "weight": 0.336
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fdef42",
+     "weight": 0.311
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "RS",
+  "iso3": "SRB",
+  "ccn3": "688",
+  "nameEs": "Serbia",
+  "nameOfficialEs": "República de Serbia",
+  "capitalEs": "Belgrado",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Southeast Europe",
+  "latlng": [
+   44,
+   21
+  ],
+  "areaKm2": 88361,
+  "borders": [
+   "BA",
+   "BG",
+   "HR",
+   "HU",
+   "ME",
+   "MK",
+   "RO"
+  ],
+  "languagesEs": [
+   "serbio"
+  ],
+  "currencyEs": [
+   {
+    "code": "RSD",
+    "name": "dinar serbio"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/rs.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.378
+    },
+    {
+     "name": "rojo",
+     "hex": "#c6363c",
+     "weight": 0.352
+    },
+    {
+     "name": "azul",
+     "hex": "#0c4076",
+     "weight": 0.264
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 266
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SC",
+  "iso3": "SYC",
+  "ccn3": "690",
+  "nameEs": "Seychelles",
+  "nameOfficialEs": "República de las Seychelles",
+  "capitalEs": "Victoria",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -4.58333333,
+   55.66666666
+  ],
+  "areaKm2": 452,
+  "borders": [],
+  "languagesEs": [
+   "criollo seychelense",
+   "inglés",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "SCR",
+    "name": "rupia seychellense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sc.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#d92223",
+     "weight": 0.337
+    },
+    {
+     "name": "verde",
+     "hex": "#007a39",
+     "weight": 0.169
+    },
+    {
+     "name": "azul",
+     "hex": "#003d88",
+     "weight": 0.168
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd955",
+     "weight": 0.164
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.162
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SL",
+  "iso3": "SLE",
+  "ccn3": "694",
+  "nameEs": "Sierra Leona",
+  "nameOfficialEs": "República de Sierra Leona",
+  "capitalEs": "Freetown",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8.5,
+   -11.5
+  ],
+  "areaKm2": 71740,
+  "borders": [
+   "GN",
+   "LR"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "SLL",
+    "name": "leones (1964—2022)"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sl.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "celeste",
+     "hex": "#0072c6",
+     "weight": 0.333
+    },
+    {
+     "name": "verde",
+     "hex": "#1eb53a",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SG",
+  "iso3": "SGP",
+  "ccn3": "702",
+  "nameEs": "Singapur",
+  "nameOfficialEs": "República de Singapur",
+  "capitalEs": "Singapur",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   1.36666666,
+   103.8
+  ],
+  "areaKm2": 710,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "malayo",
+   "tamil",
+   "chino"
+  ],
+  "currencyEs": [
+   {
+    "code": "SGD",
+    "name": "dólar singapurense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sg.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.534
+    },
+    {
+     "name": "rojo",
+     "hex": "#ed2939",
+     "weight": 0.466
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SY",
+  "iso3": "SYR",
+  "ccn3": "760",
+  "nameEs": "Siria",
+  "nameOfficialEs": "República Árabe Siria",
+  "capitalEs": "Damasco",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   35,
+   38
+  ],
+  "areaKm2": 185180,
+  "borders": [
+   "IL",
+   "IQ",
+   "JO",
+   "LB",
+   "TR"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "SYP",
+    "name": "libra siria"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sy.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000000",
+     "weight": 0.34
+    },
+    {
+     "name": "verde",
+     "hex": "#007a3d",
+     "weight": 0.34
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.279
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.04
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SO",
+  "iso3": "SOM",
+  "ccn3": "706",
+  "nameEs": "Somalia",
+  "nameOfficialEs": "República Federal de Somalia",
+  "capitalEs": "Mogadiscio",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   10,
+   49
+  ],
+  "areaKm2": 637657,
+  "borders": [
+   "DJ",
+   "ET",
+   "KE"
+  ],
+  "languagesEs": [
+   "árabe",
+   "somalí"
+  ],
+  "currencyEs": [
+   {
+    "code": "SOS",
+    "name": "chelín somalí"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/so.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#40a6ff",
+     "weight": 0.947
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.053
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "LK",
+  "iso3": "LKA",
+  "ccn3": "144",
+  "nameEs": "Sri Lanka",
+  "nameOfficialEs": "República Democrática Socialista de Sri Lanka",
+  "capitalEs": "Colombo",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "latlng": [
+   7,
+   81
+  ],
+  "areaKm2": 65610,
+  "borders": [
+   "IN"
+  ],
+  "languagesEs": [
+   "cingalés",
+   "tamil"
+  ],
+  "currencyEs": [
+   {
+    "code": "LKR",
+    "name": "rupia esrilanquesa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/lk.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#8d2029",
+     "weight": 0.442
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffb700",
+     "weight": 0.303
+    },
+    {
+     "name": "verde",
+     "hex": "#005641",
+     "weight": 0.133
+    },
+    {
+     "name": "naranja",
+     "hex": "#ff5b00",
+     "weight": 0.123
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 12
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ZA",
+  "iso3": "ZAF",
+  "ccn3": "710",
+  "nameEs": "Sudáfrica",
+  "nameOfficialEs": "República de Sudáfrica",
+  "capitalEs": "Pretoria",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "latlng": [
+   -29,
+   24
+  ],
+  "areaKm2": 1221037,
+  "borders": [
+   "BW",
+   "LS",
+   "MZ",
+   "NA",
+   "SZ",
+   "ZW"
+  ],
+  "languagesEs": [
+   "afrikáans",
+   "inglés",
+   "ndebele meridional",
+   "sotho septentrional",
+   "sesotho del sur",
+   "siswati",
+   "setsuana",
+   "tsonga",
+   "venda",
+   "xhosa",
+   "zulú"
+  ],
+  "currencyEs": [
+   {
+    "code": "ZAR",
+    "name": "rand sudafricano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/za.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#007847",
+     "weight": 0.34
+    },
+    {
+     "name": "azul",
+     "hex": "#000c8a",
+     "weight": 0.203
+    },
+    {
+     "name": "rojo",
+     "hex": "#e1392d",
+     "weight": 0.203
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.106
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.098
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffb915",
+     "weight": 0.051
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SD",
+  "iso3": "SDN",
+  "ccn3": "729",
+  "nameEs": "Sudán",
+  "nameOfficialEs": "República de Sudán",
+  "capitalEs": "Jartum",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   15,
+   30
+  ],
+  "areaKm2": 1886068,
+  "borders": [
+   "CF",
+   "EG",
+   "ER",
+   "ET",
+   "LY",
+   "SS",
+   "TD"
+  ],
+  "languagesEs": [
+   "árabe",
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "SDG",
+    "name": "libra sudanesa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sd.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.28
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.278
+    },
+    {
+     "name": "verde",
+     "hex": "#007229",
+     "weight": 0.248
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.194
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SS",
+  "iso3": "SSD",
+  "ccn3": "728",
+  "nameEs": "Sudán del Sur",
+  "nameOfficialEs": "República de Sudán del Sur",
+  "capitalEs": "Yuba",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "latlng": [
+   7,
+   30
+  ],
+  "areaKm2": 619745,
+  "borders": [
+   "CD",
+   "CF",
+   "ET",
+   "KE",
+   "SD",
+   "UG"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "SSP",
+    "name": "libra sursudanesa"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ss.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#00b6f2",
+     "weight": 0.308
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.248
+    },
+    {
+     "name": "verde",
+     "hex": "#078930",
+     "weight": 0.248
+    },
+    {
+     "name": "rojo",
+     "hex": "#da121a",
+     "weight": 0.127
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.05
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcdd09",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 6
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SE",
+  "iso3": "SWE",
+  "ccn3": "752",
+  "nameEs": "Suecia",
+  "nameOfficialEs": "Reino de Suecia",
+  "capitalEs": "Estocolmo",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "latlng": [
+   62,
+   15
+  ],
+  "areaKm2": 450295,
+  "borders": [
+   "FI",
+   "NO"
+  ],
+  "languagesEs": [
+   "sueco"
+  ],
+  "currencyEs": [
+   {
+    "code": "SEK",
+    "name": "corona sueca"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/se.svg",
+   "colors": [
+    {
+     "name": "azul",
+     "hex": "#005293",
+     "weight": 0.684
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fecb00",
+     "weight": 0.316
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "CH",
+  "iso3": "CHE",
+  "ccn3": "756",
+  "nameEs": "Suiza",
+  "nameOfficialEs": "Confederación Suiza",
+  "capitalEs": "Berna",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "latlng": [
+   47,
+   8
+  ],
+  "areaKm2": 41284,
+  "borders": [
+   "AT",
+   "DE",
+   "FR",
+   "IT",
+   "LI"
+  ],
+  "languagesEs": [
+   "francés",
+   "alemán suizo",
+   "italiano",
+   "retorrománico"
+  ],
+  "currencyEs": [
+   {
+    "code": "CHF",
+    "name": "franco suizo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ch.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#ff0000",
+     "weight": 0.864
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.136
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "SR",
+  "iso3": "SUR",
+  "ccn3": "740",
+  "nameEs": "Surinam",
+  "nameOfficialEs": "República de Suriname",
+  "capitalEs": "Paramaribo",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   4,
+   -56
+  ],
+  "areaKm2": 163820,
+  "borders": [
+   "BR",
+   "GY"
+  ],
+  "languagesEs": [
+   "neerlandés"
+  ],
+  "currencyEs": [
+   {
+    "code": "SRD",
+    "name": "dólar surinamés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/sr.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#377e3f",
+     "weight": 0.415
+    },
+    {
+     "name": "rojo",
+     "hex": "#b40a2d",
+     "weight": 0.376
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.178
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ecc81d",
+     "weight": 0.031
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TH",
+  "iso3": "THA",
+  "ccn3": "764",
+  "nameEs": "Tailandia",
+  "nameOfficialEs": "Reino de Tailandia",
+  "capitalEs": "Bangkok",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   15,
+   100
+  ],
+  "areaKm2": 513120,
+  "borders": [
+   "KH",
+   "LA",
+   "MM",
+   "MY"
+  ],
+  "languagesEs": [
+   "tailandés"
+  ],
+  "currencyEs": [
+   {
+    "code": "THB",
+    "name": "baht tailandés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/th.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#a51931",
+     "weight": 0.348
+    },
+    {
+     "name": "azul",
+     "hex": "#2d2a4a",
+     "weight": 0.333
+    },
+    {
+     "name": "blanco",
+     "hex": "#f4f5f8",
+     "weight": 0.319
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TZ",
+  "iso3": "TZA",
+  "ccn3": "834",
+  "nameEs": "Tanzania",
+  "nameOfficialEs": "República Unida de Tanzania",
+  "capitalEs": "Dodoma",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -6,
+   35
+  ],
+  "areaKm2": 945087,
+  "borders": [
+   "BI",
+   "CD",
+   "KE",
+   "MW",
+   "MZ",
+   "RW",
+   "UG",
+   "ZM"
+  ],
+  "languagesEs": [
+   "inglés",
+   "suajili"
+  ],
+  "currencyEs": [
+   {
+    "code": "TZS",
+    "name": "chelín tanzano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tz.svg",
+   "colors": [
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.314
+    },
+    {
+     "name": "verde",
+     "hex": "#1eb53a",
+     "weight": 0.288
+    },
+    {
+     "name": "celeste",
+     "hex": "#00a3dd",
+     "weight": 0.285
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fcd116",
+     "weight": 0.113
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TJ",
+  "iso3": "TJK",
+  "ccn3": "762",
+  "nameEs": "Tayikistán",
+  "nameOfficialEs": "República de Tayikistán",
+  "capitalEs": "Dusambé",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   39,
+   71
+  ],
+  "areaKm2": 143100,
+  "borders": [
+   "AF",
+   "CN",
+   "KG",
+   "UZ"
+  ],
+  "languagesEs": [
+   "ruso",
+   "tayiko"
+  ],
+  "currencyEs": [
+   {
+    "code": "TJS",
+    "name": "somoni tayiko"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tj.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.409
+    },
+    {
+     "name": "rojo",
+     "hex": "#cc0000",
+     "weight": 0.29
+    },
+    {
+     "name": "verde",
+     "hex": "#006600",
+     "weight": 0.29
+    },
+    {
+     "name": "amarillo",
+     "hex": "#f8c300",
+     "weight": 0.012
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 8
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TL",
+  "iso3": "TLS",
+  "ccn3": "626",
+  "nameEs": "Timor Oriental",
+  "nameOfficialEs": "República Democrática de Timor-Leste",
+  "capitalEs": "Dili",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   -8.83333333,
+   125.91666666
+  ],
+  "areaKm2": 14874,
+  "borders": [
+   "ID"
+  ],
+  "languagesEs": [
+   "portugués",
+   "tetun"
+  ],
+  "currencyEs": [
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tl.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#cb000f",
+     "weight": 0.641
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.223
+    },
+    {
+     "name": "amarillo",
+     "hex": "#f8c00c",
+     "weight": 0.116
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.02
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TG",
+  "iso3": "TGO",
+  "ccn3": "768",
+  "nameEs": "Togo",
+  "nameOfficialEs": "República de Togo",
+  "capitalEs": "Lomé",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "latlng": [
+   8,
+   1.16666666
+  ],
+  "areaKm2": 56785,
+  "borders": [
+   "BF",
+   "BJ",
+   "GH"
+  ],
+  "languagesEs": [
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "XOF",
+    "name": "franco CFA de África Occidental"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tg.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#006a4e",
+     "weight": 0.422
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffce00",
+     "weight": 0.303
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.256
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.019
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 5
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TO",
+  "iso3": "TON",
+  "ccn3": "776",
+  "nameEs": "Tonga",
+  "nameOfficialEs": "Reino de Tonga",
+  "capitalEs": "Nukualofa",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -20,
+   -175
+  ],
+  "areaKm2": 747,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "tongano"
+  ],
+  "currencyEs": [
+   {
+    "code": "TOP",
+    "name": "paanga tongano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/to.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#c10000",
+     "weight": 0.874
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.126
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TT",
+  "iso3": "TTO",
+  "ccn3": "780",
+  "nameEs": "Trinidad y Tobago",
+  "nameOfficialEs": "República de Trinidad y Tobago",
+  "capitalEs": "Puerto España",
+  "continent": "norteamerica",
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "latlng": [
+   11,
+   -61
+  ],
+  "areaKm2": 5130,
+  "borders": [],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "TTD",
+    "name": "dólar de Trinidad y Tobago"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tt.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#da1a35",
+     "weight": 0.744
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.186
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.07
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TN",
+  "iso3": "TUN",
+  "ccn3": "788",
+  "nameEs": "Túnez",
+  "nameOfficialEs": "República de Túnez",
+  "capitalEs": "Túnez",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "latlng": [
+   34,
+   9
+  ],
+  "areaKm2": 163610,
+  "borders": [
+   "DZ",
+   "LY"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "TND",
+    "name": "dinar tunecino"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tn.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#e70013",
+     "weight": 0.907
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.093
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TM",
+  "iso3": "TKM",
+  "ccn3": "795",
+  "nameEs": "Turkmenistán",
+  "nameOfficialEs": "Turkmenistán",
+  "capitalEs": "Asjabad",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   40,
+   60
+  ],
+  "areaKm2": 488100,
+  "borders": [
+   "AF",
+   "IR",
+   "KZ",
+   "UZ"
+  ],
+  "languagesEs": [
+   "ruso",
+   "turcomano"
+  ],
+  "currencyEs": [
+   {
+    "code": "TMT",
+    "name": "manat turcomano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tm.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#00843d",
+     "weight": 0.932
+    },
+    {
+     "name": "rojo",
+     "hex": "#d22630",
+     "weight": 0.062
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 161
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TR",
+  "iso3": "TUR",
+  "ccn3": "792",
+  "nameEs": "Turquía",
+  "nameOfficialEs": "República de Turquía",
+  "capitalEs": "Ankara",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   39,
+   35
+  ],
+  "areaKm2": 783562,
+  "borders": [
+   "AM",
+   "AZ",
+   "BG",
+   "GE",
+   "GR",
+   "IQ",
+   "IR",
+   "SY"
+  ],
+  "languagesEs": [
+   "turco"
+  ],
+  "currencyEs": [
+   {
+    "code": "TRY",
+    "name": "lira turca"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tr.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#e30a17",
+     "weight": 0.941
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.059
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "TV",
+  "iso3": "TUV",
+  "ccn3": "798",
+  "nameEs": "Tuvalu",
+  "nameOfficialEs": "Tuvalu",
+  "capitalEs": "Funafuti",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "latlng": [
+   -8,
+   178
+  ],
+  "areaKm2": 26,
+  "borders": [],
+  "languagesEs": [
+   "inglés",
+   "tuvaluano"
+  ],
+  "currencyEs": [
+   {
+    "code": "AUD",
+    "name": "dólar australiano"
+   },
+   {
+    "code": "TVD",
+    "name": "TVD"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/tv.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#009fca",
+     "weight": 0.75
+    },
+    {
+     "name": "rojo",
+     "hex": "#c8102e",
+     "weight": 0.092
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.075
+    },
+    {
+     "name": "azul",
+     "hex": "#012169",
+     "weight": 0.051
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fff40d",
+     "weight": 0.032
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": false
+  }
+ },
+ {
+  "iso2": "UA",
+  "iso3": "UKR",
+  "ccn3": "804",
+  "nameEs": "Ucrania",
+  "nameOfficialEs": "Ucrania",
+  "capitalEs": "Kiev",
+  "continent": "europa",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "latlng": [
+   49,
+   32
+  ],
+  "areaKm2": 603500,
+  "borders": [
+   "BY",
+   "HU",
+   "MD",
+   "PL",
+   "RO",
+   "RU",
+   "SK"
+  ],
+  "languagesEs": [
+   "ucraniano"
+  ],
+  "currencyEs": [
+   {
+    "code": "UAH",
+    "name": "grivna ucraniana"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ua.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffd700",
+     "weight": 0.5
+    },
+    {
+     "name": "azul",
+     "hex": "#0057b8",
+     "weight": 0.5
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "UG",
+  "iso3": "UGA",
+  "ccn3": "800",
+  "nameEs": "Uganda",
+  "nameOfficialEs": "República de Uganda",
+  "capitalEs": "Kampala",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   1,
+   32
+  ],
+  "areaKm2": 241550,
+  "borders": [
+   "CD",
+   "KE",
+   "RW",
+   "SS",
+   "TZ"
+  ],
+  "languagesEs": [
+   "inglés",
+   "suajili"
+  ],
+  "currencyEs": [
+   {
+    "code": "UGX",
+    "name": "chelín ugandés"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ug.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffe700",
+     "weight": 0.339
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.311
+    },
+    {
+     "name": "rojo",
+     "hex": "#de3908",
+     "weight": 0.309
+    },
+    {
+     "name": "blanco",
+     "hex": "#fffdff",
+     "weight": 0.036
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 20
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "UY",
+  "iso3": "URY",
+  "ccn3": "858",
+  "nameEs": "Uruguay",
+  "nameOfficialEs": "República Oriental del Uruguay",
+  "capitalEs": "Montevideo",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   -33,
+   -56
+  ],
+  "areaKm2": 181034,
+  "borders": [
+   "AR",
+   "BR"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "UYU",
+    "name": "peso uruguayo"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/uy.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.618
+    },
+    {
+     "name": "azul",
+     "hex": "#0038a8",
+     "weight": 0.373
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 9
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "UZ",
+  "iso3": "UZB",
+  "ccn3": "860",
+  "nameEs": "Uzbekistán",
+  "nameOfficialEs": "República de Uzbekistán",
+  "capitalEs": "Taskent",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "latlng": [
+   41,
+   64
+  ],
+  "areaKm2": 447400,
+  "borders": [
+   "AF",
+   "KG",
+   "KZ",
+   "TJ",
+   "TM"
+  ],
+  "languagesEs": [
+   "ruso",
+   "uzbeko"
+  ],
+  "currencyEs": [
+   {
+    "code": "UZS",
+    "name": "som uzbeko"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/uz.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#1eb53a",
+     "weight": 0.331
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.326
+    },
+    {
+     "name": "celeste",
+     "hex": "#0099b5",
+     "weight": 0.314
+    },
+    {
+     "name": "rojo",
+     "hex": "#ce1126",
+     "weight": 0.029
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "VU",
+  "iso3": "VUT",
+  "ccn3": "548",
+  "nameEs": "Vanuatu",
+  "nameOfficialEs": "República de Vanuatu",
+  "capitalEs": "Port Vila",
+  "continent": "oceania",
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "latlng": [
+   -16,
+   167
+  ],
+  "areaKm2": 12189,
+  "borders": [],
+  "languagesEs": [
+   "bislama",
+   "inglés",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "VUV",
+    "name": "vatu vanuatense"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/vu.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#009543",
+     "weight": 0.327
+    },
+    {
+     "name": "rojo",
+     "hex": "#d21034",
+     "weight": 0.326
+    },
+    {
+     "name": "negro",
+     "hex": "#000000",
+     "weight": 0.244
+    },
+    {
+     "name": "amarillo",
+     "hex": "#fdce12",
+     "weight": 0.104
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 7
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "VE",
+  "iso3": "VEN",
+  "ccn3": "862",
+  "nameEs": "Venezuela",
+  "nameOfficialEs": "República Bolivariana de Venezuela",
+  "capitalEs": "Caracas",
+  "continent": "sudamerica",
+  "region": "Americas",
+  "subregion": "South America",
+  "latlng": [
+   8,
+   -66
+  ],
+  "areaKm2": 916445,
+  "borders": [
+   "BR",
+   "CO",
+   "GY"
+  ],
+  "languagesEs": [
+   "español"
+  ],
+  "currencyEs": [
+   {
+    "code": "VES",
+    "name": "bolívar venezolano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ve.svg",
+   "colors": [
+    {
+     "name": "amarillo",
+     "hex": "#ffcc00",
+     "weight": 0.338
+    },
+    {
+     "name": "rojo",
+     "hex": "#cf142b",
+     "weight": 0.338
+    },
+    {
+     "name": "azul",
+     "hex": "#00247d",
+     "weight": 0.316
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "VN",
+  "iso3": "VNM",
+  "ccn3": "704",
+  "nameEs": "Vietnam",
+  "nameOfficialEs": "República Socialista de Vietnam",
+  "capitalEs": "Hanói",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "latlng": [
+   16.16666666,
+   107.83333333
+  ],
+  "areaKm2": 331212,
+  "borders": [
+   "CN",
+   "KH",
+   "LA"
+  ],
+  "languagesEs": [
+   "vietnamita"
+  ],
+  "currencyEs": [
+   {
+    "code": "VND",
+    "name": "dong vietnamita"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/vn.svg",
+   "colors": [
+    {
+     "name": "rojo",
+     "hex": "#da251d",
+     "weight": 0.929
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffff00",
+     "weight": 0.071
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 2
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "YE",
+  "iso3": "YEM",
+  "ccn3": "887",
+  "nameEs": "Yemen",
+  "nameOfficialEs": "República de Yemen",
+  "capitalEs": "Saná",
+  "continent": "asia",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "latlng": [
+   15,
+   48
+  ],
+  "areaKm2": 527968,
+  "borders": [
+   "OM",
+   "SA"
+  ],
+  "languagesEs": [
+   "árabe"
+  ],
+  "currencyEs": [
+   {
+    "code": "YER",
+    "name": "rial yemení"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/ye.svg",
+   "colors": [
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.333
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.333
+    },
+    {
+     "name": "rojo",
+     "hex": "#f10600",
+     "weight": 0.333
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": true,
+    "zones": 3
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "DJ",
+  "iso3": "DJI",
+  "ccn3": "262",
+  "nameEs": "Yibuti",
+  "nameOfficialEs": "República de Djibouti",
+  "capitalEs": "Yibuti",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   11.5,
+   43
+  ],
+  "areaKm2": 23200,
+  "borders": [
+   "ER",
+   "ET",
+   "SO"
+  ],
+  "languagesEs": [
+   "árabe",
+   "francés"
+  ],
+  "currencyEs": [
+   {
+    "code": "DJF",
+    "name": "franco yibutiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/dj.svg",
+   "colors": [
+    {
+     "name": "celeste",
+     "hex": "#6ab2e7",
+     "weight": 0.364
+    },
+    {
+     "name": "verde",
+     "hex": "#12ad2b",
+     "weight": 0.361
+    },
+    {
+     "name": "blanco",
+     "hex": "#fffefe",
+     "weight": 0.268
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": true,
+    "zones": 4
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ZM",
+  "iso3": "ZMB",
+  "ccn3": "894",
+  "nameEs": "Zambia",
+  "nameOfficialEs": "República de Zambia",
+  "capitalEs": "Lusaka",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -15,
+   30
+  ],
+  "areaKm2": 752612,
+  "borders": [
+   "AO",
+   "BW",
+   "CD",
+   "MW",
+   "MZ",
+   "NA",
+   "TZ",
+   "ZW"
+  ],
+  "languagesEs": [
+   "inglés"
+  ],
+  "currencyEs": [
+   {
+    "code": "ZMW",
+    "name": "kwacha zambiano"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/zm.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#198a00",
+     "weight": 0.739
+    },
+    {
+     "name": "naranja",
+     "hex": "#ef7d00",
+     "weight": 0.092
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.084
+    },
+    {
+     "name": "rojo",
+     "hex": "#de2010",
+     "weight": 0.084
+    }
+   ],
+   "hasStars": false,
+   "coloring": {
+    "simple": false,
+    "zones": 16
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ },
+ {
+  "iso2": "ZW",
+  "iso3": "ZWE",
+  "ccn3": "716",
+  "nameEs": "Zimbabue",
+  "nameOfficialEs": "República de Zimbabue",
+  "capitalEs": "Harare",
+  "continent": "africa",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "latlng": [
+   -20,
+   30
+  ],
+  "areaKm2": 390757,
+  "borders": [
+   "BW",
+   "MZ",
+   "ZA",
+   "ZM"
+  ],
+  "languagesEs": [
+   "chibarwe",
+   "inglés",
+   "kalanga",
+   "joisán",
+   "ndau",
+   "ndebele septentrional",
+   "nyanja",
+   "shona",
+   "sesotho del sur",
+   "tonga",
+   "setsuana",
+   "tsonga",
+   "venda",
+   "xhosa",
+   "lengua de señas de Zimbabue"
+  ],
+  "currencyEs": [
+   {
+    "code": "BWP",
+    "name": "pula botsuano"
+   },
+   {
+    "code": "CNY",
+    "name": "yuan renminbi"
+   },
+   {
+    "code": "EUR",
+    "name": "euro"
+   },
+   {
+    "code": "GBP",
+    "name": "libra esterlina"
+   },
+   {
+    "code": "INR",
+    "name": "rupia india"
+   },
+   {
+    "code": "JPY",
+    "name": "yen japonés"
+   },
+   {
+    "code": "USD",
+    "name": "dólar estadounidense"
+   },
+   {
+    "code": "ZAR",
+    "name": "rand sudafricano"
+   },
+   {
+    "code": "ZWB",
+    "name": "ZWB"
+   }
+  ],
+  "flag": {
+   "svg": "/flags/4x3/zw.svg",
+   "colors": [
+    {
+     "name": "verde",
+     "hex": "#006400",
+     "weight": 0.274
+    },
+    {
+     "name": "amarillo",
+     "hex": "#ffd200",
+     "weight": 0.215
+    },
+    {
+     "name": "blanco",
+     "hex": "#ffffff",
+     "weight": 0.215
+    },
+    {
+     "name": "rojo",
+     "hex": "#d40000",
+     "weight": 0.198
+    },
+    {
+     "name": "negro",
+     "hex": "#000001",
+     "weight": 0.098
+    }
+   ],
+   "hasStars": true,
+   "coloring": {
+    "simple": false,
+    "zones": 11
+   }
+  },
+  "geo": {
+   "hasPolygon": true
+  }
+ }
+]
