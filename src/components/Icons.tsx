@@ -1,0 +1,52 @@
+interface IconProps {
+  className?: string
+}
+
+const base = { viewBox: '0 0 24 24', 'aria-hidden': true, focusable: false, fill: 'none', stroke: 'currentColor', strokeWidth: 2.5, strokeLinecap: 'round', strokeLinejoin: 'round' } as const
+
+/** Bocina: el botón que lee el nombre en voz alta. */
+export function SpeakerIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" fill="currentColor" />
+      <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+    </svg>
+  )
+}
+
+/** Estrella: filtro de banderas que tienen estrellas. */
+export function StarIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="m12 3.5 2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6-4.4-4.2 6-.8L12 3.5Z" fill="currentColor" />
+    </svg>
+  )
+}
+
+/** Marca de selección. */
+export function CheckIcon({ className }: IconProps) {
+  return (
+    <svg {...base} strokeWidth={3.5} className={className}>
+      <path d="m5 12.5 4.5 4.5L19 7.5" />
+    </svg>
+  )
+}
+
+/** Chincheta de mapa: abre el lugar en Google Maps. */
+export function PinIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 1 0-13 0c0 5.4 6.5 11 6.5 11Z" fill="currentColor" />
+      <circle cx="12" cy="10" r="2.3" fill="var(--color-paper)" stroke="none" />
+    </svg>
+  )
+}
+
+/** Volver a la lista. */
+export function ChevronLeftIcon({ className }: IconProps) {
+  return (
+    <svg {...base} strokeWidth={3.5} className={className}>
+      <path d="m14.5 5.5-6.5 6.5 6.5 6.5" />
+    </svg>
+  )
+}
