@@ -4,7 +4,13 @@ import { deltaE, extractFills, hexToLab, hexToName, rgbToLab, type Lab } from '.
 
 const RENDER_WIDTH = 96
 /** Un color cuenta como parte de la paleta si cubre al menos esta fracción de la bandera. */
-export const MIN_COLOR_SHARE = 0.01
+export const MIN_COLOR_SHARE = 0.04
+/**
+ * Los detalles pequeños (el sol de Filipinas, la estrella de Marruecos) entran si cubren al menos
+ * esta fracción y además son colores vivos. Así quedan fuera los tonos apagados de los escudos.
+ */
+export const MIN_DETAIL_SHARE = 0.01
+const MIN_DETAIL_CHROMA = 40
 /** Distancia máxima (Lab) para asignar un píxel a un color declarado en el SVG. */
 const SNAP_DELTA_E = 14
 
@@ -67,7 +73,11 @@ export function measureColors(svg: string, declared: Map<string, number>): FlagC
   const all = [...byName.entries()]
     .map(([name, e]) => ({ name, hex: e.hex, weight: Math.round((e.total / counted) * 1000) / 1000 }))
     .sort((a, b) => b.weight - a.weight || a.name.localeCompare(b.name, 'es'))
-  const main = all.filter((c) => c.weight >= MIN_COLOR_SHARE)
+  const main = all.filter(
+    (c) =>
+      c.weight >= MIN_COLOR_SHARE ||
+      (c.weight >= MIN_DETAIL_SHARE && c.name !== 'blanco' && Math.hypot(hexToLab(c.hex).a, hexToLab(c.hex).b) >= MIN_DETAIL_CHROMA),
+  )
   return main.length > 0 ? main : all.slice(0, 1)
 }
 

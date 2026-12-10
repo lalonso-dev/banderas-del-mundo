@@ -92,7 +92,7 @@ type ChromaticName = Exclude<ColorName, 'blanco' | 'negro' | 'gris'>
 const REFERENCES: Record<ChromaticName, string[]> = {
   rojo: ['#ce1126', '#e4002b', '#d21034', '#bd3d44', '#ff0000', '#c8102e', '#8a1538', '#dd0000', '#bc002d', '#da291c', '#ef2b2d'],
   naranja: ['#ff8200', '#f77f00', '#ff9933', '#ff6600', '#ffa500', '#e8731a'],
-  amarillo: ['#ffce00', '#fcd116', '#ffd100', '#ffff00', '#fdd835', '#f1bf00', '#ffc400', '#f9d616', '#ffd700'],
+  amarillo: ['#b8a030', '#a08c2c', '#c9b037', '#ffce00', '#fcd116', '#ffd100', '#ffff00', '#fdd835', '#f1bf00', '#ffc400', '#f9d616', '#ffd700'],
   verde: ['#006a4e', '#009739', '#007a3d', '#008000', '#00a550', '#078930', '#169b62', '#00a651', '#006233', '#009a44', '#2e8b57', '#3d8e33', '#78be20', '#8dc63f', '#00ff00'],
   celeste: ['#75aadb', '#5bc2e7', '#41b6e6', '#4189dd', '#009fe3', '#74acdf', '#00a3dd', '#87ceeb'],
   azul: ['#0033a0', '#002868', '#012169', '#00205b', '#0038a8', '#0057b8', '#003893', '#0000ff', '#002395', '#0039a6', '#003580', '#10069f'],

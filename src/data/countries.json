@@ -758,11 +758,6 @@
      "name": "rojo",
      "hex": "#ed2939",
      "weight": 0.305
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.019
     }
    ],
    "hasStars": true,
@@ -922,11 +917,6 @@
      "name": "amarillo",
      "hex": "#ffc726",
      "weight": 0.297
-    },
-    {
-     "name": "negro",
-     "hex": "#000001",
-     "weight": 0.024
     }
    ],
    "hasStars": false,
@@ -1890,11 +1880,6 @@
      "name": "rojo",
      "hex": "#e00025",
      "weight": 0.413
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.027
     }
    ],
    "hasStars": false,
@@ -2400,22 +2385,12 @@
     {
      "name": "amarillo",
      "hex": "#ffe000",
-     "weight": 0.523
+     "weight": 0.536
     },
     {
      "name": "blanco",
      "hex": "#ffffff",
      "weight": 0.449
-    },
-    {
-     "name": "gris",
-     "hex": "#bdbec0",
-     "weight": 0.015
-    },
-    {
-     "name": "café",
-     "hex": "#a88d37",
-     "weight": 0.013
     }
    ],
    "hasStars": false,
@@ -3080,16 +3055,6 @@
      "weight": 0.034
     },
     {
-     "name": "celeste",
-     "hex": "#a7cfff",
-     "weight": 0.023
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.01
-    },
-    {
      "name": "verde",
      "hex": "#afff7b",
      "weight": 0.01
@@ -3695,11 +3660,6 @@
      "name": "blanco",
      "hex": "#ffffff",
      "weight": 0.059
-    },
-    {
-     "name": "gris",
-     "hex": "#b3b3b3",
-     "weight": 0.015
     }
    ],
    "hasStars": false,
@@ -4235,11 +4195,6 @@
      "name": "amarillo",
      "hex": "#fcd116",
      "weight": 0.304
-    },
-    {
-     "name": "negro",
-     "hex": "#000001",
-     "weight": 0.023
     }
    ],
    "hasStars": true,
@@ -4402,11 +4357,6 @@
      "name": "blanco",
      "hex": "#ffffff",
      "weight": 0.293
-    },
-    {
-     "name": "café",
-     "hex": "#f9f0aa",
-     "weight": 0.014
     }
    ],
    "hasStars": false,
@@ -4590,11 +4540,6 @@
      "name": "rojo",
      "hex": "#ce1126",
      "weight": 0.319
-    },
-    {
-     "name": "negro",
-     "hex": "#000001",
-     "weight": 0.02
     }
    ],
    "hasStars": true,
@@ -4658,11 +4603,6 @@
      "name": "blanco",
      "hex": "#ffffff",
      "weight": 0.066
-    },
-    {
-     "name": "negro",
-     "hex": "#000001",
-     "weight": 0.037
     }
    ],
    "hasStars": false,
@@ -4715,11 +4655,6 @@
      "name": "rojo",
      "hex": "#d21034",
      "weight": 0.487
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.021
     }
    ],
    "hasStars": false,
@@ -5301,11 +5236,6 @@
      "name": "amarillo",
      "hex": "#ffcc00",
      "weight": 0.099
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.031
     }
    ],
    "hasStars": true,
@@ -5832,7 +5762,7 @@
     {
      "name": "amarillo",
      "hex": "#fec74a",
-     "weight": 0.07
+     "weight": 0.078
     }
    ],
    "hasStars": false,
@@ -6016,11 +5946,6 @@
      "name": "verde",
      "hex": "#009543",
      "weight": 0.306
-    },
-    {
-     "name": "negro",
-     "hex": "#000000",
-     "weight": 0.027
     }
    ],
    "hasStars": false,
@@ -6252,11 +6177,6 @@
      "name": "verde",
      "hex": "#239e46",
      "weight": 0.253
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.012
     }
    ],
    "hasStars": true,
@@ -6709,11 +6629,6 @@
      "name": "verde",
      "hex": "#007e3a",
      "weight": 0.296
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.013
     }
    ],
    "hasStars": false,
@@ -7056,11 +6971,6 @@
      "name": "blanco",
      "hex": "#ffffff",
      "weight": 0.288
-    },
-    {
-     "name": "café",
-     "hex": "#c6c7a6",
-     "weight": 0.028
     }
    ],
    "hasStars": false,
@@ -7100,11 +7010,6 @@
      "name": "celeste",
      "hex": "#6797d6",
      "weight": 0.968
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.032
     }
    ],
    "hasStars": true,
@@ -7395,11 +7300,6 @@
      "name": "negro",
      "hex": "#000001",
      "weight": 0.194
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.023
     }
    ],
    "hasStars": true,
@@ -7596,11 +7496,6 @@
      "name": "naranja",
      "hex": "#ffb20d",
      "weight": 0.085
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.027
     }
    ],
    "hasStars": true,
@@ -8352,11 +8247,6 @@
      "name": "amarillo",
      "hex": "#ffcd00",
      "weight": 0.055
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.01
     }
    ],
    "hasStars": true,
@@ -8581,11 +8471,6 @@
      "name": "verde",
      "hex": "#006600",
      "weight": 0.376
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.011
     }
    ],
    "hasStars": false,
@@ -9140,11 +9025,6 @@
      "name": "azul",
      "hex": "#002b7f",
      "weight": 0.23
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.01
     }
    ],
    "hasStars": true,
@@ -9204,11 +9084,6 @@
      "name": "amarillo",
      "hex": "#ffcd00",
      "weight": 0.067
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.019
     }
    ],
    "hasStars": true,
@@ -9270,11 +9145,6 @@
      "name": "amarillo",
      "hex": "#e9bf00",
      "weight": 0.015
-    },
-    {
-     "name": "gris",
-     "hex": "#a9a9a9",
-     "weight": 0.01
     }
    ],
    "hasStars": false,
@@ -9442,11 +9312,6 @@
      "name": "rojo",
      "hex": "#d21034",
      "weight": 0.191
-    },
-    {
-     "name": "negro",
-     "hex": "#000001",
-     "weight": 0.029
     }
    ],
    "hasStars": true,
@@ -10577,11 +10442,6 @@
      "name": "amarillo",
      "hex": "#f8c00c",
      "weight": 0.116
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.02
     }
    ],
    "hasStars": true,
@@ -10640,11 +10500,6 @@
      "name": "rojo",
      "hex": "#d21034",
      "weight": 0.256
-    },
-    {
-     "name": "blanco",
-     "hex": "#ffffff",
-     "weight": 0.019
     }
    ],
    "hasStars": true,
@@ -11101,11 +10956,6 @@
      "name": "rojo",
      "hex": "#de3908",
      "weight": 0.309
-    },
-    {
-     "name": "blanco",
-     "hex": "#fffdff",
-     "weight": 0.036
     }
    ],
    "hasStars": false,
