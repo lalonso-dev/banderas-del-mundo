@@ -67,7 +67,7 @@ export default function CountryPage() {
         className="inline-flex min-h-14 items-center gap-1 text-xl font-extrabold no-underline hover:underline"
       >
         <ChevronLeftIcon className="h-6 w-6" />
-        Todas las banderas
+        {hasHistory ? 'Volver' : 'Todas las banderas'}
       </Link>
 
       <header className="mt-2 grid items-center gap-6 md:grid-cols-2 md:gap-10">

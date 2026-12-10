@@ -1,4 +1,7 @@
-import { Link, Outlet, ScrollRestoration } from 'react-router-dom'
+import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router-dom'
+
+const navLink = ({ isActive }: { isActive: boolean }) =>
+  `inline-flex min-h-14 items-center rounded-full px-5 text-lg font-extrabold no-underline ${isActive ? 'sticker-flat bg-ink text-paper' : 'sticker-flat bg-white'}`
 
 export function Layout() {
   return (
@@ -10,17 +13,26 @@ export function Layout() {
         Saltar al contenido
       </a>
       <header className="border-b-[3px] border-ink bg-white">
-        <div className="mx-auto flex max-w-6xl items-center px-4 py-2 sm:px-6">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-4 py-2 sm:px-6">
           {/* Nombre del producto como texto: el logo definitivo está pendiente de definir. */}
           <Link to="/" className="inline-flex min-h-14 items-center text-2xl font-black tracking-tight sm:text-3xl">
             Banderas del Mundo
           </Link>
+          <nav aria-label="Secciones" className="flex gap-3 pb-2 sm:pb-0">
+            <NavLink to="/" end className={navLink}>
+              Banderas
+            </NavLink>
+            <NavLink to="/mapa" className={navLink}>
+              Mapa
+            </NavLink>
+          </nav>
         </div>
       </header>
       <main id="contenido" tabIndex={-1} className="mx-auto max-w-6xl px-4 pb-16 pt-6 outline-none sm:px-6">
         <Outlet />
       </main>
-      <ScrollRestoration />
+      {/* Clave por ruta: elegir un país o un filtro cambia la URL pero no debe mandar la página arriba. */}
+      <ScrollRestoration getKey={(location) => location.pathname} />
     </>
   )
 }

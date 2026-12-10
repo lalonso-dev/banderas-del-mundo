@@ -1,14 +1,7 @@
 import { CheckIcon, StarIcon } from '../../components/Icons.tsx'
+import { chipClass } from '../../components/chips.ts'
 import { COLOR_SWATCH, CONTINENT_LIST } from '../../lib/continents.ts'
 import { COLOR_NAMES, type ColorName, type ContinentId } from '../../types/country.ts'
-
-const chipBase =
-  'inline-flex min-h-14 items-center gap-2 rounded-full px-5 text-lg font-extrabold select-none ' +
-  'motion-safe:transition-transform active:translate-x-0.5 active:translate-y-0.5'
-
-function chipClass(selected: boolean): string {
-  return `${chipBase} ${selected ? 'sticker -translate-x-0.5 -translate-y-0.5' : 'sticker-flat'}`
-}
 
 export function SearchField({ value, onChange }: { value: string; onChange: (value: string) => void }) {
   return (
@@ -32,20 +25,34 @@ export function SearchField({ value, onChange }: { value: string; onChange: (val
   )
 }
 
-export function ContinentChips({
-  value,
-  onChange,
-}: {
-  value: ContinentId | null
+interface ContinentChipsProps {
+  /** null: ninguno elegido, "todos" marcado. undefined: no hay ninguna marca (por ejemplo, el mapa ya se movió a otro lado). */
+  value: ContinentId | null | undefined
   onChange: (value: ContinentId | null) => void
-}) {
+  legend?: string
+  /** Texto del chip que quita la selección. */
+  allLabel?: string
+  /** 'scroll': una sola fila que se desliza en pantallas angostas, para no comerse la pantalla. */
+  layout?: 'wrap' | 'scroll'
+}
+
+export function ContinentChips({ value, onChange, legend = 'Continente', allLabel = 'Todos', layout = 'wrap' }: ContinentChipsProps) {
+  const row =
+    layout === 'scroll'
+      ? 'mt-2 -mx-4 flex gap-3 overflow-x-auto px-4 pt-1 pr-6 pb-3 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0'
+      : 'mt-2 flex flex-wrap gap-3'
   return (
-    <fieldset>
-      <legend className="text-lg font-extrabold">Continente</legend>
-      <div className="mt-2 flex flex-wrap gap-3">
-        <button type="button" aria-pressed={value === null} onClick={() => onChange(null)} className={`${chipClass(value === null)} bg-white`}>
+    <fieldset className="min-w-0">
+      <legend className="text-lg font-extrabold">{legend}</legend>
+      <div className={row}>
+        <button
+          type="button"
+          aria-pressed={value === null}
+          onClick={() => onChange(null)}
+          className={`${chipClass(value === null)} shrink-0 bg-white`}
+        >
           {value === null && <CheckIcon className="h-5 w-5" />}
-          Todos
+          {allLabel}
         </button>
         {CONTINENT_LIST.map((c) => {
           const selected = value === c.id
@@ -55,7 +62,7 @@ export function ContinentChips({
               type="button"
               aria-pressed={selected}
               onClick={() => onChange(selected ? null : c.id)}
-              className={chipClass(selected)}
+              className={`${chipClass(selected)} shrink-0`}
               style={{ backgroundColor: c.color }}
             >
               {selected && <CheckIcon className="h-5 w-5" />}

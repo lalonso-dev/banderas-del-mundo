@@ -50,3 +50,34 @@ export function ChevronLeftIcon({ className }: IconProps) {
     </svg>
   )
 }
+
+/** Banderín: activa las banderas sobre el mapa. */
+export function FlagIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M6 21V4" />
+      <path d="M6 5h12l-2.5 4 2.5 4H6" fill="currentColor" />
+    </svg>
+  )
+}
+
+/** Cerrar una tarjeta. */
+export function CloseIcon({ className }: IconProps) {
+  return (
+    <svg {...base} strokeWidth={3.5} className={className}>
+      <path d="m6 6 12 12M18 6 6 18" />
+    </svg>
+  )
+}
+
+/** Lista: abre la lista para elegir un país sin usar el mapa. */
+export function ListIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M8.5 6.5H20M8.5 12H20M8.5 17.5H20" />
+      <circle cx="4.5" cy="6.5" r="1" fill="currentColor" />
+      <circle cx="4.5" cy="12" r="1" fill="currentColor" />
+      <circle cx="4.5" cy="17.5" r="1" fill="currentColor" />
+    </svg>
+  )
+}
