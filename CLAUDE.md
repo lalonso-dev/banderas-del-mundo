@@ -67,9 +67,17 @@ Design Read: app educativa de banderas para un niño en tableta, estilo atlas in
 ### Mapa
 `src/map/types.ts` define el contrato `MapViewProps`; `MapProvider` elige la implementación (hoy `leaflet/LeafletMap.tsx`, cargada con `lazy`). `useWorldGeo` descarga el TopoJSON una vez. `geometry.ts` desenvuelve el antimeridiano (Natural Earth corta Rusia y Fiyi en ±180° y un mapa plano dibujaría una raya) y calcula el encuadre de un país ignorando territorios lejanos (Guayana Francesa, Aleutianas).
 
+#### Mapa mundial (`/mapa`)
+- `src/map/world.ts` (lógica pura, con pruebas en `tests/world.test.ts`): encuadres fijos por continente (`CONTINENT_VIEWS`), `buildWorldLayers` (polígonos, círculos para países de menos de 12 000 km² o sin polígono, banderas), `flagMinZoom` (cada bandera aparece al zoom en que cabe sobre su país) y `countryView`.
+- `edgeCopies` (`geometry.ts`) repite del otro lado del borde plano (±180°) las piezas de Chukotka, Fiyi y de las islas del Pacífico en longitudes negativas (Samoa, Tonga, Chatham). Las copias comparten `id` con el original: el mapa las elige y resalta juntas. El límite de arrastre es `WORLD_MAX_BOUNDS`.
+- El contrato `MapViewProps` sumó `markers`, `selectedId`/`selectedStyle` (resalta sin volver a encuadrar) y `maxBounds`. Cambiar `fitBounds` o `maxZoom` vuelve a encuadrar; cambiar `selectedId` no.
+- El país elegido vive en la URL (`/mapa?pais=JP`) con `replace`, para que "volver" desde la ficha conserve la tarjeta. `ScrollRestoration` usa la ruta como clave para que elegir un país no mande la página arriba.
+- Accesibilidad: los polígonos de Leaflet no se recorren con teclado, así que `CountryPicker` (lista con buscador) es la vía equivalente. El mapa responde a flechas y a más/menos; Escape cierra la tarjeta. Botones de zoom de 52 px en `leaflet-map.css`.
+- `scripts/lib/geo.ts` une en un solo MultiPolygon las geometrías de Natural Earth con el mismo código (Australia venía en dos y la segunda pisaba a la primera).
+
 ### Estado de las fases
 1. Setup, datos, colores y pruebas: hecha.
 2. Explorar y Ficha de país: hecha (filtros en la URL, voz, mini-mapa, vecinos, progreso mínimo en `src/state/progress.ts`).
-3. Mapa mundial: pendiente.
+3. Mapa mundial: hecha (continentes, banderas por zoom, tarjeta, lista alternativa).
 4. Juegos: pendiente.
 5. Progreso y PWA offline: pendiente.
