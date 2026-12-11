@@ -81,3 +81,22 @@ export function ListIcon({ className }: IconProps) {
     </svg>
   )
 }
+
+/** Bocina tachada: sonido apagado. */
+export function SpeakerOffIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" fill="currentColor" />
+      <path d="m16 9.5 5 5M21 9.5l-5 5" />
+    </svg>
+  )
+}
+
+/** Flecha que avanza. */
+export function ArrowRightIcon({ className }: IconProps) {
+  return (
+    <svg {...base} strokeWidth={3.5} className={className}>
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  )
+}
