@@ -84,10 +84,11 @@ Design Read: app educativa de banderas para un niño en tableta, estilo atlas in
 - Sonido: `src/lib/sound.ts` sintetiza con WebAudio (sin archivos). "Sonido" apaga efectos y la voz automática; los botones de escuchar siempre funcionan.
 - ¿De qué país es?: 8 preguntas. Fácil: 3 opciones de otros continentes; medio: 4 al azar del grupo elegido; difícil: 4 banderas parecidas (`similarity`: colores compartidos, continente, estrellas).
 - Memorama: fácil 6 parejas bandera con bandera; medio 8 y difícil 12 parejas bandera con nombre. Al voltear una carta se dice su nombre en voz alta. Estrellas por intentos (`starsRatio`).
+- Encuentra en el mapa: 8 preguntas sobre el mapa mundial sin nombres. El nivel limita los países por tamaño (`eligibleTargets`: fácil tercio más grande, medio dos tercios, difícil todos con los chicos como círculos); fácil pinta por continente, medio y difícil en un solo tono, y difícil no muestra la bandera. Tras 2 países equivocados distintos se muestra la respuesta, sin castigo y sin punto de primer intento. Se juega tocando: los polígonos no se recorren con teclado y una lista de nombres anularía el reto.
 
 ### Estado de las fases
 1. Setup, datos, colores y pruebas: hecha.
 2. Explorar y Ficha de país: hecha (filtros en la URL, voz, mini-mapa, vecinos, progreso mínimo en `src/state/progress.ts`).
 3. Mapa mundial: hecha (continentes, banderas por zoom, tarjeta, lista alternativa).
-4. Juegos: en curso. Hechos: ¿De qué país es? y Memorama. En curso: Encuentra en el mapa (lógica lista, falta la pantalla). Faltan Rompecabezas y Colorea la bandera.
+4. Juegos: en curso. Hechos: ¿De qué país es?, Memorama y Encuentra en el mapa: hecha. Faltan Rompecabezas y Colorea la bandera.
 5. Progreso y PWA offline: pendiente.
