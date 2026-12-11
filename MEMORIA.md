@@ -18,14 +18,14 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 
 ## Estado actual
 
-Última actualización: 2026-12-10. Fase 3 lista y commiteada; el último commit está en `git log`.
+Última actualización: 2026-12-11. Fase 3 lista y commiteada; el último commit está en `git log`.
 
 | Fase | Estado |
 |---|---|
 | 1. Setup, datos, colores, pruebas | Hecha y aprobada por el usuario |
 | 2. Explorar y Ficha de país | Hecha (el usuario pidió pasar a la Fase 3, sin cambios) |
 | 3. Mapa mundial interactivo | Hecha (el usuario aprobó pasar a la Fase 4) |
-| 4. Juegos (5) | En curso: ¿De qué país es? y Memorama hechos (falta que el usuario los pruebe). Faltan Encuentra en el mapa, Rompecabezas, Colorea la bandera |
+| 4. Juegos (5) | En curso. Hechos y probados en navegador: ¿De qué país es? y Memorama (el usuario aún debe probarlos). Juego 3, Encuentra en el mapa, EN CURSO: lógica y pruebas listas, falta la pantalla. Faltan Rompecabezas y Colorea la bandera |
 | 5. Progreso/pasaporte y PWA offline | Pendiente |
 
 Verificado hasta ahora: 101 pruebas, `tsc -b`, `npm run lint` y `npm run build` pasan. Recorrido manual en el navegador del panel (375, 768 y escritorio) sin errores de consola.
@@ -106,9 +106,24 @@ Atlas infantil de calcomanías: papel crema `#fff8ec`, tinta `#17203d`, un color
 9. Mapa: los círculos de países chicos se amontonan en Europa y el Caribe con el zoom del mundo (se separan al acercar); la lista alternativa cubre ese caso.
 10. El mapa solo dibuja los 195 países: Groenlandia, Antártida y territorios aparecen como océano (decisión de alcance).
 
-## Siguiente paso: seguir la Fase 4
+## Siguiente paso: terminar el juego 3, Encuentra en el mapa
 
-Pedir al usuario que pruebe ¿De qué país es? y Memorama (`npm run dev`, ruta `/juegos`). Luego, en este orden: Encuentra en el mapa (reusar `MapView` con `selectedId` y `onFeatureClick`, sin nombres en el mapa; ojo con países diminutos y los círculos de `buildWorldLayers`), Rompecabezas (2x2/3x3/4x4, Pointer Events, la bandera partida en piezas con el SVG como fondo), Colorea la bandera (elegir un subconjunto de banderas de franjas simples entre las 119 "simples"; verificación al final). Cada juego: `logic.ts` + prueba + componente + página con `GameShell`, y una entrada en `GAMES` y en `src/routes.tsx`.
+El usuario dijo "sí, siguiente juego" y pidió guardar la memoria antes de compactar. Cuando diga "dónde quedamos", retomar aquí.
+
+**Ya hecho (commiteado al guardar esta memoria):**
+- `src/map/world.ts`: `buildWorldLayers(geo, list, styleFor?)` acepta una función de estilo para pintar los países de otro color (el juego los pinta neutros).
+- `src/games/find-on-map/logic.ts` y `logic.test.ts` (11 pruebas): `eligibleTargets` (fácil = tercio más grande por área, medio = dos tercios, difícil = todos; mínimo 8), `buildTargets`, y el reductor `findReducer` con estados `asking | found | revealed | finished`, `MAX_MISSES = 2` (tras 2 países equivocados distintos se muestra la respuesta sin castigo y no suma punto; tocar dos veces el mismo equivocado cuenta una vez), `lastTap` para resaltar el país tocado.
+
+**Falta (diseño decidido):**
+1. `FindOnMapGame.tsx`: usa `useWorldGeo` (carga: `role="status"`; error: `StateMessage` con "Intentar de nuevo") y `MapView` interactivo con `features/circles` de `buildWorldLayers(geo, countries, styleFor)` (sin `markers`). Estilos: fácil con color de continente (`CONTINENTS[c.continent].color`, pista); medio y difícil neutros (`#eadfc8`, trazo tinta 0.7). Encuadre inicial: `CONTINENT_VIEWS[continent]` o `WORLD_VIEW`, con `maxBounds={WORLD_MAX_BOUNDS}`; un botón "Ver todo el mapa" que reencuadra con un arreglo nuevo. `selectedId = state.lastTap?.iso2` con `selectedStyle`: acierto o revelado verde claro `#c8f2d4`, equivocado amarillo claro `#ffe3a3`, ambos con trazo tinta 3.5.
+2. Encabezado de la pregunta: "Encuentra: {nombre}" con botón de bocina; bandera del país en fácil y medio (no en difícil). Al fallar: "¡Casi! Ese es {país tocado}. Inténtalo otra vez." Al acertar: "¡Muy bien! Es {país}." (voz y `playCorrect` si el sonido está activo). Al revelar: "Mira, ¡está aquí! Es {país}." Botón "Siguiente" o "Ver mis estrellas" (con `scrollIntoView` nearest), como en `WhichCountryGame.tsx`. Progreso "Pregunta n de 8".
+3. `FindOnMapPage.tsx` con `GameShell` (`gameId = 'encuentra-en-el-mapa'`, pistas de nivel: fácil "Países grandes, con colores por continente", medio "Países medianos y grandes, sin colores", difícil "Todos, también los pequeños, sin colores"), ruta `juegos/encuentra-en-el-mapa` en `src/routes.tsx`, entrada en `GAMES` de `src/features/games/GamesPage.tsx` (color de tarjeta distinto, banderas de adorno).
+4. Estrellas: `starsFromRatio(firstTry / total)`, resumen "Encontraste {n} de 8 a la primera."
+5. Verificar en navegador (375 y 768 px): jugar una partida con un fallo, la revelación, un continente elegido, mapa con zoom, sin errores de consola. Actualizar `CLAUDE.md` (sección Juegos) y esta memoria; commits pequeños sin trailer.
+
+**Limitación conocida (decir al usuario en el reporte):** este juego exige tocar o hacer clic en el mapa; los polígonos de Leaflet no se recorren con teclado, y una lista de nombres anularía el reto. El teclado solo mueve y acerca el mapa.
+
+**Después:** Rompecabezas (2x2/3x3/4x4, Pointer Events, la bandera partida en piezas) y Colorea la bandera (subconjunto de banderas de franjas simples entre las 119 "simples", verificación al final). Cada juego: `logic.ts` + prueba + componente + página con `GameShell`, entrada en `GAMES` y en `src/routes.tsx`.
 
 ## Fases siguientes (del plan aprobado)
 
