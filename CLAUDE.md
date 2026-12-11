@@ -90,5 +90,5 @@ Design Read: app educativa de banderas para un niño en tableta, estilo atlas in
 1. Setup, datos, colores y pruebas: hecha.
 2. Explorar y Ficha de país: hecha (filtros en la URL, voz, mini-mapa, vecinos, progreso mínimo en `src/state/progress.ts`).
 3. Mapa mundial: hecha (continentes, banderas por zoom, tarjeta, lista alternativa).
-4. Juegos: en curso. Hechos: ¿De qué país es?, Memorama y Encuentra en el mapa: hecha. Faltan Rompecabezas y Colorea la bandera.
+4. Juegos: en curso. Hechos: ¿De qué país es?, Memorama y Encuentra en el mapa. Faltan Rompecabezas y Colorea la bandera.
 5. Progreso y PWA offline: pendiente.
