@@ -83,13 +83,16 @@ const wrapsPacific = (c: Country) => c.continent === 'oceania'
 /** Países que tienen su copia del otro lado del mapa: sus círculos y banderas también. */
 const copyLng = (c: Country): number | null => (wrapsPacific(c) && c.latlng[1] < 0 ? c.latlng[1] + 360 : null)
 
-export function buildWorldLayers(geo: WorldGeo, list: readonly Country[]): WorldLayers {
+/** Estilo de cada país en el mapa mundial: el color de su continente, salvo que un juego pida otro. */
+export type StyleFor = (country: Country) => MapFeatureStyle
+
+export function buildWorldLayers(geo: WorldGeo, list: readonly Country[], styleFor: StyleFor = (c) => BASE_STYLE(c.continent)): WorldLayers {
   const features: MapFeature[] = []
   const circles: MapCircle[] = []
   const markers: MapMarker[] = []
 
   for (const c of list) {
-    const style = BASE_STYLE(c.continent)
+    const style = styleFor(c)
     const geometry = geo.get(c.iso2)
     if (geometry) {
       features.push({ id: c.iso2, label: c.nameEs, geometry, style })
