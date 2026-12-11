@@ -75,9 +75,19 @@ Design Read: app educativa de banderas para un niño en tableta, estilo atlas in
 - Accesibilidad: los polígonos de Leaflet no se recorren con teclado, así que `CountryPicker` (lista con buscador) es la vía equivalente. El mapa responde a flechas y a más/menos; Escape cierra la tarjeta. Botones de zoom de 52 px en `leaflet-map.css`.
 - `scripts/lib/geo.ts` une en un solo MultiPolygon las geometrías de Natural Earth con el mismo código (Australia venía en dos y la segunda pisaba a la primera).
 
+#### Juegos (`src/games/`)
+- `shared/`: `GameShell` (elegir nivel y continente, jugar, pantalla final con estrellas; suma las estrellas al progreso una sola vez por partida), `SoundToggle`, `random.ts` (`Rng` inyectable y `seededRng` para pruebas), `pool.ts`, `stars.ts` (`starsFromRatio`: terminar siempre da al menos 1 estrella) y `types.ts` (`Level`, `GameConfig`).
+- Cada juego: `logic.ts` puro con `logic.test.ts` (reductor o funciones sin React), el componente de la partida y una página que arma `GameShell`. La partida recibe `config` y llama `finish({ stars, summary })` desde un manejador de evento, nunca desde un efecto.
+- Un juego nuevo se agrega en `src/routes.tsx` (ruta `juegos/<nombre>`) y en `GAMES` de `src/features/games/GamesPage.tsx`; el hub solo lista juegos que existen.
+- Retroalimentación: nunca negativa ("¡Casi! Inténtalo otra vez."). Una opción equivocada se atenúa y se puede seguir intentando. Los controles inactivos usan `aria-disabled`, no `disabled`, para no sacar el foco del teclado.
+- Los juegos de adivinar no revelan la respuesta en el `alt`: `flagColorsAlt` describe solo los colores.
+- Sonido: `src/lib/sound.ts` sintetiza con WebAudio (sin archivos). "Sonido" apaga efectos y la voz automática; los botones de escuchar siempre funcionan.
+- ¿De qué país es?: 8 preguntas. Fácil: 3 opciones de otros continentes; medio: 4 al azar del grupo elegido; difícil: 4 banderas parecidas (`similarity`: colores compartidos, continente, estrellas).
+- Memorama: fácil 6 parejas bandera con bandera; medio 8 y difícil 12 parejas bandera con nombre. Al voltear una carta se dice su nombre en voz alta. Estrellas por intentos (`starsRatio`).
+
 ### Estado de las fases
 1. Setup, datos, colores y pruebas: hecha.
 2. Explorar y Ficha de país: hecha (filtros en la URL, voz, mini-mapa, vecinos, progreso mínimo en `src/state/progress.ts`).
 3. Mapa mundial: hecha (continentes, banderas por zoom, tarjeta, lista alternativa).
-4. Juegos: pendiente.
+4. Juegos: en curso. Hechos: ¿De qué país es? y Memorama. Faltan Encuentra en el mapa, Rompecabezas y Colorea la bandera.
 5. Progreso y PWA offline: pendiente.

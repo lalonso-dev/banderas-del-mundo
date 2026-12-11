@@ -24,11 +24,11 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 |---|---|
 | 1. Setup, datos, colores, pruebas | Hecha y aprobada por el usuario |
 | 2. Explorar y Ficha de país | Hecha (el usuario pidió pasar a la Fase 3, sin cambios) |
-| 3. Mapa mundial interactivo | Hecha, pendiente de que el usuario la pruebe y apruebe |
-| 4. Juegos (5) | Pendiente (siguiente: ¿De qué país es?, luego Memorama) |
+| 3. Mapa mundial interactivo | Hecha (el usuario aprobó pasar a la Fase 4) |
+| 4. Juegos (5) | En curso: ¿De qué país es? y Memorama hechos (falta que el usuario los pruebe). Faltan Encuentra en el mapa, Rompecabezas, Colorea la bandera |
 | 5. Progreso/pasaporte y PWA offline | Pendiente |
 
-Verificado en la Fase 3: 78 pruebas, `tsc -b`, `npm run lint` y `npm run build` pasan. Recorrido manual en el navegador del panel (375, 768 y escritorio) sin errores de consola.
+Verificado hasta ahora: 101 pruebas, `tsc -b`, `npm run lint` y `npm run build` pasan. Recorrido manual en el navegador del panel (375, 768 y escritorio) sin errores de consola.
 
 ## Decisiones del usuario (no volver a preguntarlas)
 
@@ -67,6 +67,9 @@ src/components/               Layout, Flag, Icons, StateMessage, buttons.ts
 src/features/explore/         ExplorePage, Filters, filter.ts (+test)
 src/features/country/         CountryPage, ColorPalette, MiniMap, SpeakButton
 src/features/worldmap/        WorldMapPage, CountryCard, CountryPicker
+src/games/                    shared/ (GameShell, azar, estrellas), which-country/, memory/ (cada uno logic.ts + test + componente)
+src/features/games/           GamesPage (hub /juegos)
+src/lib/sound.ts              efectos WebAudio y ajuste de sonido
 src/map/world.ts              encuadres, capas del mundo, banderas por zoom (ver CLAUDE.md, "Mapa mundial")
 src/features/notfound/        NotFoundPage
 tests/                        build-data, colors, map-geometry, world
@@ -98,16 +101,17 @@ Atlas infantil de calcomanías: papel crema `#fff8ec`, tinta `#17203d`, un color
 5. Bundle principal 462 kB (por `countries.json` incluido). Revisar en la Fase 5 junto con la PWA.
 6. 119 banderas cumplen "simple para colorear" (≤6 zonas); en la Fase 4 elegir un subconjunto más acotado de franjas.
 7. `.claude/` (skills de antislop) sin versionar; preguntar si quiere commitearlo.
-8. Navegación: el encabezado tiene "Banderas" y "Mapa". Agregar "Juegos" y "Progreso" solo cuando existan las rutas (R-24).
+8. Navegación: el encabezado tiene "Banderas", "Mapa" y "Juegos". Agregar "Progreso" solo cuando exista la ruta (R-24). A 375 px caben tres enlaces; un cuarto obligará a rediseñar el encabezado.
+11. Las voces de speechSynthesis cambian por dispositivo: en el Memorama se dice el nombre al voltear cada carta; probar en el iPad/tablet real.
 9. Mapa: los círculos de países chicos se amontonan en Europa y el Caribe con el zoom del mundo (se separan al acercar); la lista alternativa cubre ese caso.
 10. El mapa solo dibuja los 195 países: Groenlandia, Antártida y territorios aparecen como océano (decisión de alcance).
 
-## Siguiente paso: Fase 4 (Juegos)
+## Siguiente paso: seguir la Fase 4
 
-Empezar por `GameShell` común (niveles Fácil/Medio/Difícil, filtro de continente, retroalimentación positiva, sonido WebAudio con botón de silencio) y el juego 1, "¿De qué país es?" (`src/games/which-country/`: `logic.ts` puro con pruebas + componente, voz con `useSpeech`). Después Memorama. Probar cada juego en el navegador antes del siguiente y agregar "Juegos" a la navegación cuando exista la ruta. El usuario debe aprobar la Fase 3 antes (preguntarle).
+Pedir al usuario que pruebe ¿De qué país es? y Memorama (`npm run dev`, ruta `/juegos`). Luego, en este orden: Encuentra en el mapa (reusar `MapView` con `selectedId` y `onFeatureClick`, sin nombres en el mapa; ojo con países diminutos y los círculos de `buildWorldLayers`), Rompecabezas (2x2/3x3/4x4, Pointer Events, la bandera partida en piezas con el SVG como fondo), Colorea la bandera (elegir un subconjunto de banderas de franjas simples entre las 119 "simples"; verificación al final). Cada juego: `logic.ts` + prueba + componente + página con `GameShell`, y una entrada en `GAMES` y en `src/routes.tsx`.
 
 ## Fases siguientes (del plan aprobado)
 
-**Fase 4, juegos** (la fase 3, el mapa, ya está hecha) (cada uno con `logic.ts` puro y probado + componente; `GameShell` común con niveles Fácil/Medio/Difícil y filtro de continente; retroalimentación positiva, nunca negativa: "¡Casi! Inténtalo otra vez"; sonidos con WebAudio y botón de silencio; `prefers-reduced-motion`): 1) ¿De qué país es? (3 a 4 opciones, voz), 2) Memorama (6/8/12 pares, bandera↔bandera y bandera↔nombre), 3) Encuentra en el mapa, 4) Rompecabezas (2x2/3x3/4x4, Pointer Events), 5) Colorea la bandera (solo banderas simples, verificación al final). Probar cada juego antes del siguiente.
+**Fase 4, juegos** (cada uno con `logic.ts` puro y probado + componente; `GameShell` común con niveles Fácil/Medio/Difícil y filtro de continente; retroalimentación positiva, nunca negativa: "¡Casi! Inténtalo otra vez"; sonidos con WebAudio y botón de silencio; `prefers-reduced-motion`): 1) ¿De qué país es? (3 a 4 opciones, voz), 2) Memorama (6/8/12 pares, bandera↔bandera y bandera↔nombre), 3) Encuentra en el mapa, 4) Rompecabezas (2x2/3x3/4x4, Pointer Events), 5) Colorea la bandera (solo banderas simples, verificación al final). Probar cada juego antes del siguiente.
 
 **Fase 5:** pasaporte con sellos, estrellas totales, reinicio con confirmación para adulto (problema aritmético), `vite-plugin-pwa` (precache de app, flags, JSON y topojson; manifest es-MX; íconos), prueba offline e instalación.
