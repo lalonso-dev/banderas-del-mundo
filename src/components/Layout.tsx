@@ -1,7 +1,7 @@
 import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router-dom'
 
 const navLink = ({ isActive }: { isActive: boolean }) =>
-  `inline-flex min-h-14 items-center rounded-full px-5 text-lg font-extrabold no-underline ${isActive ? 'sticker-flat bg-ink text-paper' : 'sticker-flat bg-white'}`
+  `inline-flex min-h-14 items-center rounded-full px-4 text-lg font-extrabold no-underline sm:px-5 ${isActive ? 'sticker-flat bg-ink text-paper' : 'sticker-flat bg-white'}`
 
 export function Layout() {
   return (
@@ -18,12 +18,15 @@ export function Layout() {
           <Link to="/" className="inline-flex min-h-14 items-center text-2xl font-black tracking-tight sm:text-3xl">
             Banderas del Mundo
           </Link>
-          <nav aria-label="Secciones" className="flex gap-3 pb-2 sm:pb-0">
+          <nav aria-label="Secciones" className="flex gap-2 pb-2 sm:gap-3 sm:pb-0">
             <NavLink to="/" end className={navLink}>
               Banderas
             </NavLink>
             <NavLink to="/mapa" className={navLink}>
               Mapa
+            </NavLink>
+            <NavLink to="/juegos" className={navLink}>
+              Juegos
             </NavLink>
           </nav>
         </div>

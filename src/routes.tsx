@@ -1,8 +1,11 @@
 import { createBrowserRouter } from 'react-router-dom'
 import { Layout } from './components/Layout.tsx'
 import CountryPage from './features/country/CountryPage.tsx'
+import GamesPage from './features/games/GamesPage.tsx'
 import ExplorePage from './features/explore/ExplorePage.tsx'
 import NotFoundPage from './features/notfound/NotFoundPage.tsx'
+import MemoryPage from './games/memory/MemoryPage.tsx'
+import WhichCountryPage from './games/which-country/WhichCountryPage.tsx'
 import WorldMapPage from './features/worldmap/WorldMapPage.tsx'
 
 export const router = createBrowserRouter(
@@ -13,6 +16,9 @@ export const router = createBrowserRouter(
         { index: true, element: <ExplorePage /> },
         { path: 'pais/:iso2', element: <CountryPage /> },
         { path: 'mapa', element: <WorldMapPage /> },
+        { path: 'juegos', element: <GamesPage /> },
+        { path: 'juegos/de-que-pais-es', element: <WhichCountryPage /> },
+        { path: 'juegos/memorama', element: <MemoryPage /> },
         { path: '*', element: <NotFoundPage /> },
       ],
     },
