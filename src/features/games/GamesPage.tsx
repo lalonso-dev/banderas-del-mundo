@@ -5,6 +5,7 @@ import { countryByIso2 } from '../../data/countries.ts'
 import { useDocumentTitle } from '../../lib/useDocumentTitle.ts'
 import { useProgress } from '../../state/progress.ts'
 import type { Country } from '../../types/country.ts'
+import { FIND_ON_MAP_ID } from '../../games/find-on-map/FindOnMapPage.tsx'
 import { MEMORY_ID } from '../../games/memory/MemoryPage.tsx'
 import { WHICH_COUNTRY_ID } from '../../games/which-country/WhichCountryPage.tsx'
 
@@ -35,6 +36,14 @@ const GAMES: GameEntry[] = [
     description: 'Voltea cartas y encuentra las parejas.',
     samples: ['MX', 'FR'],
     color: '#5BBE7A',
+  },
+  {
+    id: FIND_ON_MAP_ID,
+    path: '/juegos/encuentra-en-el-mapa',
+    title: 'Encuentra en el mapa',
+    description: 'Te decimos un país y tú lo buscas en el mapa.',
+    samples: ['EG', 'AU'],
+    color: '#6CC3E8',
   },
 ]
 

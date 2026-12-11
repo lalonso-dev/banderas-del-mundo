@@ -16,6 +16,8 @@ interface GameShellProps {
   title: string
   /** Una línea por nivel, que dice qué cambia. */
   levelHints: Record<Level, string>
+  /** Título del filtro de continente. Por defecto "Banderas de". */
+  continentLegend?: string
   children: (play: { config: GameConfig; finish: (outcome: GameOutcome) => void }) => ReactNode
 }
 
@@ -40,7 +42,7 @@ function Stars({ count, total = 3, size = 'h-14 w-14' }: { count: number; total?
  * Marco común de los juegos: elegir nivel y continente, jugar y ver las estrellas ganadas.
  * Cada juego solo pone la partida (`children`) y avisa con `finish` cuando termina.
  */
-export function GameShell({ gameId, title, levelHints, children }: GameShellProps) {
+export function GameShell({ gameId, title, levelHints, continentLegend = 'Banderas de', children }: GameShellProps) {
   useDocumentTitle(title)
   const [config, setConfig] = useState<GameConfig>({ level: 'facil', continent: null })
   const [phase, setPhase] = useState<Phase>({ kind: 'setup' })
@@ -106,7 +108,7 @@ export function GameShell({ gameId, title, levelHints, children }: GameShellProp
           <ContinentChips
             value={config.continent}
             onChange={(continent) => setConfig({ ...config, continent })}
-            legend="Banderas de"
+            legend={continentLegend}
             allLabel="Todo el mundo"
             layout="scroll"
           />

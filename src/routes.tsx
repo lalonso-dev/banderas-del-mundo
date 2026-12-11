@@ -4,6 +4,7 @@ import CountryPage from './features/country/CountryPage.tsx'
 import GamesPage from './features/games/GamesPage.tsx'
 import ExplorePage from './features/explore/ExplorePage.tsx'
 import NotFoundPage from './features/notfound/NotFoundPage.tsx'
+import FindOnMapPage from './games/find-on-map/FindOnMapPage.tsx'
 import MemoryPage from './games/memory/MemoryPage.tsx'
 import WhichCountryPage from './games/which-country/WhichCountryPage.tsx'
 import WorldMapPage from './features/worldmap/WorldMapPage.tsx'
@@ -19,6 +20,7 @@ export const router = createBrowserRouter(
         { path: 'juegos', element: <GamesPage /> },
         { path: 'juegos/de-que-pais-es', element: <WhichCountryPage /> },
         { path: 'juegos/memorama', element: <MemoryPage /> },
+        { path: 'juegos/encuentra-en-el-mapa', element: <FindOnMapPage /> },
         { path: '*', element: <NotFoundPage /> },
       ],
     },
