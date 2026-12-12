@@ -54,6 +54,12 @@ export function Layout() {
       <main id="contenido" tabIndex={-1} className="mx-auto max-w-6xl px-4 pb-16 pt-6 outline-none sm:px-6">
         <Outlet />
       </main>
+      {/* La licencia ODbL de los datos de países pide atribución visible. Texto plano: la app no enlaza a sitios externos. */}
+      <footer className="mx-auto max-w-6xl px-4 pb-10 text-base text-ink-soft sm:px-6">
+        <p>
+          Datos de países: mledoze/countries (ODbL). Mapas: Natural Earth. Banderas: flag-icons (MIT).
+        </p>
+      </footer>
       {/* Clave por ruta: elegir un país o un filtro cambia la URL pero no debe mandar la página arriba. */}
       <ScrollRestoration getKey={(location) => location.pathname} />
     </>
