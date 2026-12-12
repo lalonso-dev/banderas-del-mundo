@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "data:build": "tsx scripts/build-data.ts",
+    "icons:build": "tsx scripts/build-icons.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc -b"
