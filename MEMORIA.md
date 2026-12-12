@@ -18,7 +18,7 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 
 ## Estado actual
 
-Última actualización: 2026-12-11. Fase 3 lista y commiteada; el último commit está en `git log`.
+Última actualización: 2026-12-12. Fase 3 lista y commiteada; el último commit está en `git log`.
 
 | Fase | Estado |
 |---|---|
@@ -106,13 +106,22 @@ Atlas infantil de calcomanías: papel crema `#fff8ec`, tinta `#17203d`, un color
 9. Mapa: los círculos de países chicos se amontonan en Europa y el Caribe con el zoom del mundo (se separan al acercar); la lista alternativa cubre ese caso.
 10. El mapa solo dibuja los 195 países: Groenlandia, Antártida y territorios aparecen como océano (decisión de alcance).
 
-## Siguiente paso: que el usuario pruebe los juegos y empezar la Fase 5
+## Siguiente paso: Fase 5, Progreso y PWA offline (recién empezada)
 
-Juego 5 (Colorea la bandera) terminado: 28 banderas de franjas completas extraídas del SVG (`src/data/coloring-flags.json`, `npm run data:build`), verificadas contra la bandera real en `tests/stripes.test.ts`. Excluidas por color ambiguo (decisión mía de curaduría, a confirmar con el usuario si quiere incluirlas): Armenia (naranja que parece amarillo) y Estonia, Gabón y Sierra Leona (azul entre azul y celeste). Probado a 375 y 768 px: fácil, medio, difícil con aviso de continente sin banderas (Oceanía), fallo con franjas punteadas, corrección, mirar el modelo, pantalla final y estrellas; 151 pruebas pasan.
+El usuario dijo "Fase 5 ya" (sin probar antes los juegos en su tableta; sigue pendiente que los pruebe, sobre todo el arrastre del Rompecabezas con el dedo, el mapa táctil y las voces). Los cinco juegos están hechos y verificados en navegador (151 pruebas pasan).
 
-**Antes de la Fase 5, pedir al usuario que pruebe los cinco juegos en su tableta** (sobre todo el arrastre del Rompecabezas con el dedo, el mapa táctil y las voces).
+**Decisión nueva del usuario (ícono):** "Ícono sencillo mío": hacer un ícono provisional de una bandera ondeando con la paleta de la app (crema `#fff8ec`, tinta `#17203d` y colores de continente), sin texto. Es provisional y se cambia cuando haya logo. Generarlo como SVG propio y exportar PNG de 192, 512 y maskable (con resvg, ya instalado), sin copiar marcas ajenas.
 
-**Fase 5, Progreso y PWA offline:** pasaporte con sellos (países descubiertos en `progress.discovered` y estrellas por juego), estrellas totales, reinicio con confirmación para adultos (problema aritmético), `vite-plugin-pwa` (precache de app, banderas, JSON y topojson; manifest es-MX; iconos), prueba offline e instalación. Pendientes que entran ahí: logo e ícono de la app (preguntar al usuario antes, R-23), cuarto enlace en la navegación ("Mi progreso": rediseñar el encabezado), peso del bundle (513 kB), `.claude/` sin versionar (preguntar), lista de estrellas en banderas (`flag-features.ts`) sin verificar.
+**Ya leído, listo para usar:** `src/state/progress.ts` (store con `discovered: string[]` de ISO2 visitados en la ficha, `stars: Record<gameId, number>`, `addStars`, `reset`, `useProgress`); ids de juego: `de-que-pais-es`, `memorama`, `encuentra-en-el-mapa`, `rompecabezas`, `colorea-la-bandera` (constantes `*_ID` en cada `*Page.tsx`). `vite.config.ts` solo tiene react y tailwind. `index.html` no tiene manifest ni theme-color. `src/components/Layout.tsx` tiene 3 enlaces (Banderas, Mapa, Juegos) con `px-4 sm:px-5` y `gap-2 sm:gap-3`; el cuarto ("Mi progreso") puede no caber a 375 px: revisar o acortar a "Progreso".
+
+**Plan de la Fase 5:**
+1. Lógica pura con pruebas (`src/features/progress/logic.ts`): total de estrellas, países descubiertos por continente, problema aritmético para el reinicio de adultos (suma o resta simple con `Rng` inyectable, resultado de una cifra o dos, sin negativos).
+2. Pantalla `/progreso` ("Mi progreso"): pasaporte con un sello por país descubierto (bandera en un sello, los no descubiertos como casilla vacía discreta, agrupados por continente con su color), estrellas totales y por juego, estado vacío amable, botón "Borrar mi progreso" que pide resolver el problema aritmético (instrucción para adultos) antes de llamar a `progress.reset()`. Ruta en `src/routes.tsx` y enlace en `Layout.tsx`.
+3. PWA con `vite-plugin-pwa` (v2, compatible con vite 8): manifest es-MX (nombre, `lang`, `display: standalone`, `theme_color`/`background_color`, íconos), precache del app, `public/flags`, `src/data`, `public/geo/world.topo.json`, fuentes; `registerType` con actualización silenciosa; `<meta name="theme-color">` en `index.html`; fallback de navegación SPA. Revisar peso del precache (192 banderas SVG + topojson + bundle ~513 kB, Leaflet en chunk aparte).
+4. Verificar: `npm run build && npm run preview`, ver el service worker activo, cortar red (modo offline en el navegador) y recorrer Banderas, ficha, Mapa y un juego; revisar manifest instalable; sin errores de consola.
+5. Actualizar `CLAUDE.md` (sección Progreso y PWA, estado de fases) y esta memoria; commits pequeños sin trailer.
+
+**Pendientes que entran en la fase:** cuarto enlace de navegación; peso del bundle; `.claude/` sin versionar (preguntar antes de commitear); `flag-features.ts` (lista de banderas con estrellas) sin verificar; confirmar con el usuario las 4 banderas excluidas de Colorea (Armenia, Estonia, Gabón, Sierra Leona).
 
 ## Fases siguientes (del plan aprobado)
 
