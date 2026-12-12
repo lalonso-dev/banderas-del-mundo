@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers con archivos estáticos: sirve la carpeta `dist` generada por `npm run build`.
+  "name": "banderas-del-mundo",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Cualquier ruta que no sea un archivo (por ejemplo /pais/MX) abre index.html y la app la resuelve.
+    "not_found_handling": "single-page-application"
+  }
+}
