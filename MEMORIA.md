@@ -25,7 +25,7 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 | 1. Setup, datos, colores, pruebas | Hecha y aprobada por el usuario |
 | 2. Explorar y Ficha de país | Hecha (el usuario pidió pasar a la Fase 3, sin cambios) |
 | 3. Mapa mundial interactivo | Hecha (el usuario aprobó pasar a la Fase 4) |
-| 4. Juegos (5) | En curso. Hechos y probados en navegador: ¿De qué país es?, Memorama, Encuentra en el mapa y Rompecabezas (el usuario aún debe probarlos). Falta Colorea la bandera |
+| 4. Juegos (5) | Hecha. Los cinco juegos están construidos y probados en navegador; el usuario aún debe probarlos en su tableta |
 | 5. Progreso/pasaporte y PWA offline | Pendiente |
 
 Verificado hasta ahora: 101 pruebas, `tsc -b`, `npm run lint` y `npm run build` pasan. Recorrido manual en el navegador del panel (375, 768 y escritorio) sin errores de consola.
@@ -106,13 +106,13 @@ Atlas infantil de calcomanías: papel crema `#fff8ec`, tinta `#17203d`, un color
 9. Mapa: los círculos de países chicos se amontonan en Europa y el Caribe con el zoom del mundo (se separan al acercar); la lista alternativa cubre ese caso.
 10. El mapa solo dibuja los 195 países: Groenlandia, Antártida y territorios aparecen como océano (decisión de alcance).
 
-## Siguiente paso: juego 5, Colorea la bandera
+## Siguiente paso: que el usuario pruebe los juegos y empezar la Fase 5
 
-Juego 4 (Rompecabezas) terminado y verificado a 375 y 768 px: arrastre con ratón (Pointer Events), tocar pieza y luego casilla, fallo, 3 banderas completas, pantalla final y estrellas guardadas; sin errores de consola ni scroll horizontal; 126 pruebas pasan. **No probado con un dedo real en una tableta**: el arrastre táctil usa los mismos eventos y `touch-none`, pero conviene que el usuario lo pruebe.
+Juego 5 (Colorea la bandera) terminado: 28 banderas de franjas completas extraídas del SVG (`src/data/coloring-flags.json`, `npm run data:build`), verificadas contra la bandera real en `tests/stripes.test.ts`. Excluidas por color ambiguo (decisión mía de curaduría, a confirmar con el usuario si quiere incluirlas): Armenia (naranja que parece amarillo) y Estonia, Gabón y Sierra Leona (azul entre azul y celeste). Probado a 375 y 768 px: fácil, medio, difícil con aviso de continente sin banderas (Oceanía), fallo con franjas punteadas, corrección, mirar el modelo, pantalla final y estrellas; 151 pruebas pasan.
 
-**Decisiones del juego 4:** niveles por cuadrícula (2x2 con guía tenue y 3 banderas, 3x3 y 4x4 con 2 banderas); las piezas idénticas se agrupan con un canvas (`usePieceGroups`, verificado con Alemania, Francia, Polonia, Japón, Nigeria, Italia); el tablero queda fijo arriba en el celular (`sticky`) y las piezas de la bandeja se achican al 90% en 3x3 y 4x4 para que quepan cuatro por fila; al terminar se dice el nombre del país.
+**Antes de la Fase 5, pedir al usuario que pruebe los cinco juegos en su tableta** (sobre todo el arrastre del Rompecabezas con el dedo, el mapa táctil y las voces).
 
-**Siguiente:** Colorea la bandera (solo banderas de franjas simples, elegir un subconjunto de las 119 "simples", usar los colores nombrados de `flag.colors`, verificación al final con la bandera real). Mismo molde: `logic.ts` + prueba + componente + página con `GameShell`, entrada en `GAMES` y en `src/routes.tsx`. Cuando termine: pedir al usuario que pruebe los cinco juegos y pasar a la Fase 5 (Progreso y PWA offline).
+**Fase 5, Progreso y PWA offline:** pasaporte con sellos (países descubiertos en `progress.discovered` y estrellas por juego), estrellas totales, reinicio con confirmación para adultos (problema aritmético), `vite-plugin-pwa` (precache de app, banderas, JSON y topojson; manifest es-MX; iconos), prueba offline e instalación. Pendientes que entran ahí: logo e ícono de la app (preguntar al usuario antes, R-23), cuarto enlace en la navegación ("Mi progreso": rediseñar el encabezado), peso del bundle (513 kB), `.claude/` sin versionar (preguntar), lista de estrellas en banderas (`flag-features.ts`) sin verificar.
 
 ## Fases siguientes (del plan aprobado)
 
