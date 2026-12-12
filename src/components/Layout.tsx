@@ -1,7 +1,24 @@
+import type { ReactNode } from 'react'
 import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router-dom'
+import { FlagIcon, GlobeIcon, PuzzleIcon, StarIcon } from './Icons.tsx'
 
+/**
+ * En teléfono las cuatro secciones son pestañas con ícono y nombre debajo, en una sola fila.
+ * Desde `sm` vuelven a ser píldoras solo con texto.
+ */
 const navLink = ({ isActive }: { isActive: boolean }) =>
-  `inline-flex min-h-14 items-center rounded-full px-4 text-lg font-extrabold no-underline sm:px-5 ${isActive ? 'sticker-flat bg-ink text-paper' : 'sticker-flat bg-white'}`
+  'flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl px-1 text-[0.8rem] leading-none font-extrabold no-underline ' +
+  'sm:inline-flex sm:min-h-14 sm:flex-row sm:rounded-full sm:px-5 sm:text-lg ' +
+  `sticker-flat ${isActive ? 'bg-ink text-paper' : 'bg-white'}`
+
+function NavItem({ to, end, icon, children }: { to: string; end?: boolean; icon: ReactNode; children: string }) {
+  return (
+    <NavLink to={to} end={end} className={navLink}>
+      <span className="sm:hidden">{icon}</span>
+      {children}
+    </NavLink>
+  )
+}
 
 export function Layout() {
   return (
@@ -18,16 +35,19 @@ export function Layout() {
           <Link to="/" className="inline-flex min-h-14 items-center text-2xl font-black tracking-tight sm:text-3xl">
             Banderas del Mundo
           </Link>
-          <nav aria-label="Secciones" className="flex gap-2 pb-2 sm:gap-3 sm:pb-0">
-            <NavLink to="/" end className={navLink}>
+          <nav aria-label="Secciones" className="grid w-full grid-cols-4 gap-2 pb-2 sm:flex sm:w-auto sm:gap-3 sm:pb-0">
+            <NavItem to="/" end icon={<FlagIcon className="h-6 w-6" />}>
               Banderas
-            </NavLink>
-            <NavLink to="/mapa" className={navLink}>
+            </NavItem>
+            <NavItem to="/mapa" icon={<GlobeIcon className="h-6 w-6" />}>
               Mapa
-            </NavLink>
-            <NavLink to="/juegos" className={navLink}>
+            </NavItem>
+            <NavItem to="/juegos" icon={<PuzzleIcon className="h-6 w-6" />}>
               Juegos
-            </NavLink>
+            </NavItem>
+            <NavItem to="/progreso" icon={<StarIcon className="h-6 w-6" />}>
+              Progreso
+            </NavItem>
           </nav>
         </div>
       </header>

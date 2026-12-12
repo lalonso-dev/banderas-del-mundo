@@ -100,3 +100,23 @@ export function ArrowRightIcon({ className }: IconProps) {
     </svg>
   )
 }
+
+/** Globo: la sección del mapa del mundo. */
+export function GlobeIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <circle cx="12" cy="12" r="9" />
+      <ellipse cx="12" cy="12" rx="3.8" ry="9" />
+      <path d="M3 12h18" />
+    </svg>
+  )
+}
+
+/** Pieza de rompecabezas: la sección de juegos. */
+export function PuzzleIcon({ className }: IconProps) {
+  return (
+    <svg {...base} className={className}>
+      <path d="M5 8.5h4.2a2.3 2.3 0 1 1 4.6 0H18v4.2a2.3 2.3 0 1 1 0 4.6V20H5V8.5Z" />
+    </svg>
+  )
+}
