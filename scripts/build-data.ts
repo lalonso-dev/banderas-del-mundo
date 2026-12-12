@@ -1,6 +1,7 @@
 /**
  * Genera los datos de la app a partir de datasets abiertos:
  *   - src/data/countries.json        (world-countries, ODbL-1.0)
+ *   - src/data/coloring-flags.json   (franjas de las banderas simples, para el juego de colorear)
  *   - public/flags/4x3/<iso2>.svg    (flag-icons, MIT)
  *   - public/geo/world.topo.json     (world-atlas 50m, Natural Earth)
  * Uso: npm run data:build
@@ -16,6 +17,9 @@ import { continentOf } from './data/continents.ts'
 import { FLAGS_WITH_STARS } from './data/flag-features.ts'
 import { analyzeFlag } from './lib/flags.ts'
 import { trimTopology } from './lib/geo.ts'
+import type { ColoringFlag } from '../src/types/coloring.ts'
+import { COLORING_EXCLUDE } from './data/coloring-exclude.ts'
+import { extractStripes, toColoringFlag } from './lib/stripes.ts'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(import.meta.url)
@@ -138,6 +142,18 @@ export function buildCountries(raw: RawCountry[], missingPolygon: Set<string>, s
   return { countries, report }
 }
 
+/** Banderas de franjas completas que sirven para el juego de colorear, en orden alfabético por país. */
+export function buildColoringFlags(countries: readonly Country[], svgFor: (iso2: string) => string): ColoringFlag[] {
+  const out: ColoringFlag[] = []
+  for (const c of countries) {
+    if (c.iso2 in COLORING_EXCLUDE) continue
+    const stripes = extractStripes(svgFor(c.iso2))
+    const flag = stripes && toColoringFlag(c.iso2, stripes)
+    if (flag) out.push(flag)
+  }
+  return out
+}
+
 function main() {
   const raw = require('world-countries') as RawCountry[]
   const atlas = require('world-atlas/countries-50m.json') as Topology
@@ -158,6 +174,9 @@ function main() {
   for (const c of countries) copyFileSync(join(flagsSrc, `${c.iso2.toLowerCase()}.svg`), join(flagsOut, `${c.iso2.toLowerCase()}.svg`))
   writeFileSync(join(geoOut, 'world.topo.json'), JSON.stringify(trimmed.topology))
   writeFileSync(join(dataOut, 'countries.json'), JSON.stringify(countries, null, 1) + '\n')
+  const coloring = buildColoringFlags(countries, (iso2) => readFileSync(join(flagsSrc, `${iso2.toLowerCase()}.svg`), 'utf8'))
+  writeFileSync(join(dataOut, 'coloring-flags.json'), JSON.stringify(coloring) + '\n')
+  console.log(`Banderas de franjas para colorear: ${coloring.length}`)
 
   const full: BuildReport = {
     count: countries.length,
