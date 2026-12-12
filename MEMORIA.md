@@ -26,7 +26,7 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 | 2. Explorar y Ficha de país | Hecha (el usuario pidió pasar a la Fase 3, sin cambios) |
 | 3. Mapa mundial interactivo | Hecha (el usuario aprobó pasar a la Fase 4) |
 | 4. Juegos (5) | Hecha. Los cinco juegos están construidos y probados en navegador; el usuario aún debe probarlos en su tableta |
-| 5. Progreso/pasaporte y PWA offline | Pendiente |
+| 5. Progreso/pasaporte y PWA offline | EN CURSO: recién empezada (solo lectura de código y decisión del ícono); ver "Siguiente paso" |
 
 Verificado hasta ahora: 101 pruebas, `tsc -b`, `npm run lint` y `npm run build` pasan. Recorrido manual en el navegador del panel (375, 768 y escritorio) sin errores de consola.
 
