@@ -4,6 +4,7 @@ import CountryPage from './features/country/CountryPage.tsx'
 import GamesPage from './features/games/GamesPage.tsx'
 import ExplorePage from './features/explore/ExplorePage.tsx'
 import NotFoundPage from './features/notfound/NotFoundPage.tsx'
+import ColorFlagPage from './games/color-flag/ColorFlagPage.tsx'
 import FindOnMapPage from './games/find-on-map/FindOnMapPage.tsx'
 import MemoryPage from './games/memory/MemoryPage.tsx'
 import PuzzlePage from './games/puzzle/PuzzlePage.tsx'
@@ -23,6 +24,7 @@ export const router = createBrowserRouter(
         { path: 'juegos/memorama', element: <MemoryPage /> },
         { path: 'juegos/encuentra-en-el-mapa', element: <FindOnMapPage /> },
         { path: 'juegos/rompecabezas', element: <PuzzlePage /> },
+        { path: 'juegos/colorea-la-bandera', element: <ColorFlagPage /> },
         { path: '*', element: <NotFoundPage /> },
       ],
     },

@@ -5,6 +5,7 @@ import { countryByIso2 } from '../../data/countries.ts'
 import { useDocumentTitle } from '../../lib/useDocumentTitle.ts'
 import { useProgress } from '../../state/progress.ts'
 import type { Country } from '../../types/country.ts'
+import { COLOR_FLAG_ID } from '../../games/color-flag/ColorFlagPage.tsx'
 import { FIND_ON_MAP_ID } from '../../games/find-on-map/FindOnMapPage.tsx'
 import { MEMORY_ID } from '../../games/memory/MemoryPage.tsx'
 import { PUZZLE_ID } from '../../games/puzzle/PuzzlePage.tsx'
@@ -53,6 +54,14 @@ const GAMES: GameEntry[] = [
     description: 'Arma la bandera pieza por pieza.',
     samples: ['IT', 'CO'],
     color: '#C3A6F2',
+  },
+  {
+    id: COLOR_FLAG_ID,
+    path: '/juegos/colorea-la-bandera',
+    title: 'Colorea la bandera',
+    description: 'Pinta las franjas con los colores de la bandera.',
+    samples: ['FR', 'NL'],
+    color: '#F28B82',
   },
 ]
 
