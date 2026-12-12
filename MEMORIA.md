@@ -110,7 +110,7 @@ Atlas infantil de calcomanías: papel crema `#fff8ec`, tinta `#17203d`, un color
 
 Las cinco fases están hechas. Lo que sigue lo decide el usuario:
 - Probar en su tableta: los cinco juegos (sobre todo el arrastre del Rompecabezas con el dedo, el mapa táctil y las voces), el pasaporte y la instalación como app (`npm run build && npm run preview`, o desplegar y abrir desde la tableta).
-- Confirmar las 4 banderas excluidas de Colorea (Armenia, Estonia, Gabón, Sierra Leona).
+- (Resuelto) Las 4 banderas excluidas de Colorea (Armenia, Estonia, Gabón, Sierra Leona) se quedan fuera: el usuario lo confirmó el 2026-12-11. No volver a preguntar.
 - Decidir si se versiona `.claude/` (skills de antislop; hoy sin versionar a propósito).
 - Dar el logo definitivo, si lo hay.
 
