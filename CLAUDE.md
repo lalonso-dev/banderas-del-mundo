@@ -28,7 +28,9 @@ Vite + React 19 + TypeScript + Tailwind CSS 4 + React Router. Mapa con Leaflet d
 - `npm run dev`: servidor de desarrollo.
 - `npm run data:build`: regenera `src/data/countries.json`, `public/flags/` y `public/geo/world.topo.json`. Los tres se versionan; correrlo solo si cambia el script, las tablas de `scripts/data/` o las dependencias de datos.
 - `npm test`: Vitest (script de datos, colores y lógica de juegos).
-- `npm run typecheck` y `npm run build`.
+- `npm run icons:build`: regenera `public/icon.svg` y `public/icons/*.png` (se versionan). El ícono es provisional: una bandera ondeando con los seis colores de continente, sin texto; para un logo definitivo basta cambiar `iconSvg` en `scripts/build-icons.ts` o reemplazar los archivos.
+- `npm run typecheck` y `npm run build` (el build genera también el service worker).
+- `npm run preview` sirve el build en el puerto 4173; el service worker solo existe ahí, no en `npm run dev`.
 
 ### Datos
 - Alcance: 195 países (miembros de la ONU según el dataset, que incluye Ciudad del Vaticano, más Palestina). Sin Taiwán, Kosovo ni territorios. Cualquier ambigüedad (territorios, reconocimiento disputado, capitales disputadas) se pregunta al responsable, no se decide solo.
@@ -88,9 +90,17 @@ Design Read: app educativa de banderas para un niño en tableta, estilo atlas in
 - Rompecabezas: fácil 3 banderas de 2x2 con la bandera tenue como guía, medio 2 de 3x3, difícil 2 de 4x4. La bandera SVG se parte con `background-size/position` (sin recortar archivos). Arrastre con Pointer Events (`setPointerCapture`, `touch-none`, umbral de 8 px para distinguir arrastre de toque); la alternativa sin arrastre es tocar o Enter en una pieza y luego en una casilla (todas son `button`). La marca que ignora el clic posterior a un arrastre caduca sola, porque si la pieza se colocó su botón desaparece y ese clic nunca llega. `usePieceGroups` dibuja la bandera en un canvas y agrupa las piezas idénticas (Alemania 3x3 tiene tres iguales por franja): una pieza vale en cualquier casilla de su grupo. Estrellas por piezas puestas sin equivocarse (`firstTry` sobre el total).
 - Colorea la bandera: solo banderas de franjas completas. `scripts/lib/stripes.ts` lee el SVG (rectángulos con ejes, con orden de pintura) y `npm run data:build` escribe `src/data/coloring-flags.json` (28 banderas; descarta franjas de menos de 15%, más de 5 y las de `scripts/data/coloring-exclude.ts`, donde el color cae entre azul y celeste o naranja y amarillo). `tests/stripes.test.ts` dibuja la bandera real con resvg y comprueba que cada franja tenga el color con el nombre que usa el juego. Fácil: 2 o 3 franjas, paleta con solo los colores de la bandera y modelo a la vista; medio: 3 o 4 franjas, 6 colores; difícil: sin modelo (hay un botón "Ver la bandera") y 8 colores. Se elige color y luego franja; "Listo" revisa y marca con línea punteada las franjas equivocadas, sin castigo. Punto por bandera: 1 a la primera y sin mirar, 0.5 si hubo corrección o se miró el modelo. Si el continente no tiene suficientes banderas de franjas (Oceanía no tiene ninguna) se completa con otras y se avisa en pantalla. Colores de la paleta del juego en `paint.ts`.
 
+#### Progreso y PWA
+- `src/features/progress/`: `logic.ts` puro con pruebas (`totalStars`, `stampsByContinent`, `discoveredCount`, `makeResetProblem` con `Rng` inyectable e `isResetAnswerCorrect`), `ProgressPage` (`/progreso`), `Passport` (un sello por país visitado, hueco punteado para los demás, agrupado por continente con su color) y `ResetPanel`.
+- Un país gana su sello al abrir su ficha (`progress.markDiscovered`). Las estrellas por juego se leen de `useProgress().stars`; títulos y rutas de los juegos salen de `src/features/games/catalog.ts` (única fuente, la usan el hub y el progreso).
+- Borrar el progreso pide una suma o resta de dos cifras (instrucción para adultos), sin resultado negativo. Un error no borra nada y no se castiga.
+- Navegación: cuatro secciones (Banderas, Mapa, Juegos, Progreso). En teléfono son pestañas con ícono y nombre en una sola fila (`grid-cols-4`, texto de 0.8rem); desde `sm` vuelven a ser píldoras de solo texto. A 375 px cuatro píldoras con texto no caben.
+- PWA con `vite-plugin-pwa` 2 (`vite.config.ts`): `registerType: 'autoUpdate'` (la versión nueva entra sola, sin avisos), manifest es-MX (`display: standalone`, `theme_color` y `background_color` crema), precache de código, estilos, fuente latina, las 195 banderas, `countries`, íconos y `geo/world.topo.json` (unos 2.8 MiB, 215 entradas), y `navigateFallback: 'index.html'` para que cualquier ruta abra sin internet. Se descartan las fuentes cirílica y vietnamita, que la app no usa.
+- Al publicar una versión nueva, la página abierta se recarga sola cuando el service worker nuevo toma el control.
+
 ### Estado de las fases
 1. Setup, datos, colores y pruebas: hecha.
 2. Explorar y Ficha de país: hecha (filtros en la URL, voz, mini-mapa, vecinos, progreso mínimo en `src/state/progress.ts`).
 3. Mapa mundial: hecha (continentes, banderas por zoom, tarjeta, lista alternativa).
 4. Juegos: Hecha: los cinco juegos (¿De qué país es?, Memorama, Encuentra en el mapa, Rompecabezas y Colorea la bandera), pendiente de que el usuario los pruebe.
-5. Progreso y PWA offline: pendiente.
+5. Progreso y PWA offline: hecha (pasaporte, estrellas, reinicio para adultos, manifest, service worker y prueba sin red en `npm run preview`). Pendiente: probar la instalación en la tableta real.

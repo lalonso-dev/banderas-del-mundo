@@ -18,7 +18,7 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 
 ## Estado actual
 
-Última actualización: 2026-12-12. Fase 3 lista y commiteada; el último commit está en `git log`.
+Última actualización: 2026-12-11. Fase 5 lista y commiteada; el último commit está en `git log`.
 
 | Fase | Estado |
 |---|---|
@@ -26,7 +26,7 @@ Stack: Vite 8, React 19, TypeScript 7, Tailwind 4, React Router 7 (`createBrowse
 | 2. Explorar y Ficha de país | Hecha (el usuario pidió pasar a la Fase 3, sin cambios) |
 | 3. Mapa mundial interactivo | Hecha (el usuario aprobó pasar a la Fase 4) |
 | 4. Juegos (5) | Hecha. Los cinco juegos están construidos y probados en navegador; el usuario aún debe probarlos en su tableta |
-| 5. Progreso/pasaporte y PWA offline | EN CURSO: recién empezada (solo lectura de código y decisión del ícono); ver "Siguiente paso" |
+| 5. Progreso/pasaporte y PWA offline | Hecha y verificada sin red (preview + service worker). El usuario aún debe probar la instalación en su tableta |
 
 Verificado hasta ahora: 101 pruebas, `tsc -b`, `npm run lint` y `npm run build` pasan. Recorrido manual en el navegador del panel (375, 768 y escritorio) sin errores de consola.
 
@@ -94,34 +94,29 @@ Atlas infantil de calcomanías: papel crema `#fff8ec`, tinta `#17203d`, un color
 
 ## Pendientes y deudas
 
-1. **Logo/ícono de la app:** antislop pide confirmar antes de crearlo. Hoy el encabezado usa el nombre como texto. Preguntar al usuario (concepto, colores). Necesario para los íconos de la PWA (Fase 5).
+1. **Logo definitivo:** el ícono de la PWA es provisional (bandera ondeando, `npm run icons:build`) y el encabezado sigue con el nombre en texto. Reemplazar cuando el usuario tenga logo.
 2. Revisar visualmente la lista curada de banderas con estrellas (`flag-features.ts`); no está verificada contra los SVG.
 3. Mini-mapa de Fiyi y Tuvalu muestra el país muy pequeño (sin resolver).
 4. Lector de pantalla sin probar en el mapa ni en el resto de la app. El clic en "Intentar de nuevo" del mapa ya se probó (simulando un fallo de red).
-5. Bundle principal 462 kB (por `countries.json` incluido). Revisar en la Fase 5 junto con la PWA.
+5. Bundle principal 520 kB (gzip 145 kB; incluye `countries.json` y los datos de Colorea). Vite avisa que pasa de 500 kB. Con la PWA solo pesa la primera carga; partirlo en trozos queda como mejora opcional.
 6. 119 banderas cumplen "simple para colorear" (≤6 zonas); en la Fase 4 elegir un subconjunto más acotado de franjas.
 7. `.claude/` (skills de antislop) sin versionar; preguntar si quiere commitearlo.
-8. Navegación: el encabezado tiene "Banderas", "Mapa" y "Juegos". Agregar "Progreso" solo cuando exista la ruta (R-24). A 375 px caben tres enlaces; un cuarto obligará a rediseñar el encabezado.
+8. Navegación resuelta: cuatro secciones; en teléfono son pestañas con ícono y nombre (a 375 px cuatro píldoras no caben). El texto de las pestañas es de 0.8rem, más chico que el resto: revisar en la tableta.
 11. Las voces de speechSynthesis cambian por dispositivo: en el Memorama se dice el nombre al voltear cada carta; probar en el iPad/tablet real.
 9. Mapa: los círculos de países chicos se amontonan en Europa y el Caribe con el zoom del mundo (se separan al acercar); la lista alternativa cubre ese caso.
 10. El mapa solo dibuja los 195 países: Groenlandia, Antártida y territorios aparecen como océano (decisión de alcance).
 
-## Siguiente paso: Fase 5, Progreso y PWA offline (recién empezada)
+## Siguiente paso: pruebas del usuario y cierre
 
-El usuario dijo "Fase 5 ya" (sin probar antes los juegos en su tableta; sigue pendiente que los pruebe, sobre todo el arrastre del Rompecabezas con el dedo, el mapa táctil y las voces). Los cinco juegos están hechos y verificados en navegador (151 pruebas pasan).
+Las cinco fases están hechas. Lo que sigue lo decide el usuario:
+- Probar en su tableta: los cinco juegos (sobre todo el arrastre del Rompecabezas con el dedo, el mapa táctil y las voces), el pasaporte y la instalación como app (`npm run build && npm run preview`, o desplegar y abrir desde la tableta).
+- Confirmar las 4 banderas excluidas de Colorea (Armenia, Estonia, Gabón, Sierra Leona).
+- Decidir si se versiona `.claude/` (skills de antislop; hoy sin versionar a propósito).
+- Dar el logo definitivo, si lo hay.
 
-**Decisión nueva del usuario (ícono):** "Ícono sencillo mío": hacer un ícono provisional de una bandera ondeando con la paleta de la app (crema `#fff8ec`, tinta `#17203d` y colores de continente), sin texto. Es provisional y se cambia cuando haya logo. Generarlo como SVG propio y exportar PNG de 192, 512 y maskable (con resvg, ya instalado), sin copiar marcas ajenas.
+**Fase 5, lo que quedó hecho:** `src/features/progress/` (lógica con 9 pruebas, `ProgressPage`, `Passport`, `ResetPanel`), `src/features/games/catalog.ts` (catálogo compartido), pestañas con ícono en el encabezado para teléfono, `scripts/build-icons.ts` (`npm run icons:build`, con `tests/icons.test.ts`), `vite-plugin-pwa` en `vite.config.ts` (precache de 215 archivos, 2.8 MiB), `index.html` con theme-color, ícono y apple-touch-icon. Verificado con el servidor de preview apagado: ficha de México, mapa con tarjeta de Japón, Memorama (carta con bandera) y Progreso cargan desde el service worker. 163 pruebas pasan.
 
-**Ya leído, listo para usar:** `src/state/progress.ts` (store con `discovered: string[]` de ISO2 visitados en la ficha, `stars: Record<gameId, number>`, `addStars`, `reset`, `useProgress`); ids de juego: `de-que-pais-es`, `memorama`, `encuentra-en-el-mapa`, `rompecabezas`, `colorea-la-bandera` (constantes `*_ID` en cada `*Page.tsx`). `vite.config.ts` solo tiene react y tailwind. `index.html` no tiene manifest ni theme-color. `src/components/Layout.tsx` tiene 3 enlaces (Banderas, Mapa, Juegos) con `px-4 sm:px-5` y `gap-2 sm:gap-3`; el cuarto ("Mi progreso") puede no caber a 375 px: revisar o acortar a "Progreso".
-
-**Plan de la Fase 5:**
-1. Lógica pura con pruebas (`src/features/progress/logic.ts`): total de estrellas, países descubiertos por continente, problema aritmético para el reinicio de adultos (suma o resta simple con `Rng` inyectable, resultado de una cifra o dos, sin negativos).
-2. Pantalla `/progreso` ("Mi progreso"): pasaporte con un sello por país descubierto (bandera en un sello, los no descubiertos como casilla vacía discreta, agrupados por continente con su color), estrellas totales y por juego, estado vacío amable, botón "Borrar mi progreso" que pide resolver el problema aritmético (instrucción para adultos) antes de llamar a `progress.reset()`. Ruta en `src/routes.tsx` y enlace en `Layout.tsx`.
-3. PWA con `vite-plugin-pwa` (v2, compatible con vite 8): manifest es-MX (nombre, `lang`, `display: standalone`, `theme_color`/`background_color`, íconos), precache del app, `public/flags`, `src/data`, `public/geo/world.topo.json`, fuentes; `registerType` con actualización silenciosa; `<meta name="theme-color">` en `index.html`; fallback de navegación SPA. Revisar peso del precache (192 banderas SVG + topojson + bundle ~513 kB, Leaflet en chunk aparte).
-4. Verificar: `npm run build && npm run preview`, ver el service worker activo, cortar red (modo offline en el navegador) y recorrer Banderas, ficha, Mapa y un juego; revisar manifest instalable; sin errores de consola.
-5. Actualizar `CLAUDE.md` (sección Progreso y PWA, estado de fases) y esta memoria; commits pequeños sin trailer.
-
-**Pendientes que entran en la fase:** cuarto enlace de navegación; peso del bundle; `.claude/` sin versionar (preguntar antes de commitear); `flag-features.ts` (lista de banderas con estrellas) sin verificar; confirmar con el usuario las 4 banderas excluidas de Colorea (Armenia, Estonia, Gabón, Sierra Leona).
+**No verificado:** instalación real en tableta o teléfono, flujo de actualización de versión (autoUpdate recarga la página abierta), Safari/iOS, lector de pantalla.
 
 ## Fases siguientes (del plan aprobado)
 

@@ -22,13 +22,16 @@ Revisado en la Fase 1 (diciembre de 2026) contra los paquetes instalados en `nod
 | topojson-client | ISC |
 | tailwindcss, @tailwindcss/vite | MIT |
 | @fontsource-variable/nunito (tipografía Nunito, Vernon Adams y colaboradores) | OFL-1.1, se sirve desde el propio paquete |
+| vite-plugin-pwa y workbox (generan el service worker; en el navegador corre el código de workbox que genera el build) | MIT |
 
 ## Herramientas de desarrollo (no se distribuyen)
 
-vite, @vitejs/plugin-react, vitest, tsx, typescript, oxlint (MIT); `@resvg/resvg-js` (MPL-2.0, solo se usa en el script de datos para medir el área de cada color).
+vite, @vitejs/plugin-react, vitest, tsx, typescript, oxlint (MIT); `@resvg/resvg-js` (MPL-2.0, se usa en el script de datos para medir el área de cada color y en `scripts/build-icons.ts` para exportar los PNG del ícono).
+
+`npm audit` reporta 4 avisos moderados (`glob` y `minimatch` dentro de `workbox-build`, dependencia de `vite-plugin-pwa`). Solo corren al compilar, en la máquina de desarrollo, y no llegan al código que se distribuye. El arreglo que propone npm es bajar a `vite-plugin-pwa` 1.1.0, que no se tomó.
 
 ## Decisiones de licencia
 
 - No se usa `react-leaflet` porque su licencia (Hippocratic-2.1) no es de código abierto según la OSI. Se usa Leaflet directo.
 - Si más adelante se activan los tiles de OpenStreetMap en el mini-mapa, hay que mostrar la atribución "© OpenStreetMap contributors" y respetar su política de uso de tiles.
-- Los iconos de la interfaz son SVG propios del proyecto. Pendiente de la Fase 5: iconos de la PWA.
+- Los iconos de la interfaz son SVG propios del proyecto. El ícono de la PWA también es propio (`scripts/build-icons.ts`: una bandera ondeando con los colores de la app, sin marcas ajenas) y es provisional hasta que exista un logo.
